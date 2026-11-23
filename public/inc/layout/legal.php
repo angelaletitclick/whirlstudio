@@ -8,4 +8,4 @@ page_start(['title' => $title . ' – WhirlStudio Hamburg', 'description' => $ti
     <?= $body ?>
   </div>
 </section>
-<?php page_end(); ?>
+<?php page_end(['legal' => true]); ?>

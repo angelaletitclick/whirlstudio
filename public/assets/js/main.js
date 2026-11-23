@@ -245,7 +245,7 @@
   const setConsent = v => {
     store.set(v);
     banner.hidden = true;
-    if (v === '1') { loadPixel(); window.wsSmoobuAllow && window.wsSmoobuAllow(); }
+    if (v === '1') { loadPixel(); window.wsReelsAllow && window.wsReelsAllow(); }
   };
   window.wsConsent = () => store.get();
   if (banner) {
@@ -268,7 +268,7 @@
     if (el) track(el.dataset.track, el.dataset.label || el.textContent.trim());
   });
 
-  /* ---------- Smoobu: lazy laden, Fallback nach 8 s ---------- */
+  /* ---------- Smoobu: sofort laden, Fallback nach 8 s ---------- */
   let scriptPromise = null;
   const loadScript = src => scriptPromise || (scriptPromise = new Promise((ok, fail) => {
     const s = document.createElement('script');
@@ -276,13 +276,9 @@
     document.head.appendChild(s);
   }));
 
-  /* Smoobu nur mit Einwilligung („Alle akzeptieren“) oder nach Klick auf „Buchungskalender anzeigen“ */
-  let smoobuOk = window.wsConsent && window.wsConsent() === '1';
+  /* Smoobu lädt sofort, ohne Einwilligung (Nutzer 23.11.2026) */
   const initSmoobu = box => {
     if (box.dataset.started) return;
-    const gate = $('[data-smoobu-gate]', box);
-    if (!smoobuOk) { if (gate) gate.hidden = false; return; }
-    if (gate) gate.hidden = true;
     box.dataset.started = '1';
     const { script, base, url, target } = box.dataset;
     const loading = $('[data-smoobu-loading]', box);
@@ -301,24 +297,36 @@
   };
 
   const boxes = $$('[data-smoobu]');
-  const allowSmoobu = () => { smoobuOk = true; boxes.forEach(initSmoobu); };
-  window.wsSmoobuAllow = allowSmoobu;
-  boxes.forEach(b => {
-    const btn = $('[data-smoobu-load]', b);
-    if (btn) btn.addEventListener('click', () => { track('InitiateCheckout', 'Kalender anzeigen'); allowSmoobu(); });
-  });
-  if (boxes.length) {
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(entries => entries.forEach(en => {
-        if (en.isIntersecting) { initSmoobu(en.target); io.unobserve(en.target); }
-      }), { rootMargin: '600px 0px' });
-      const seen = new IntersectionObserver(entries => entries.forEach(en => {
-        if (en.isIntersecting) { track('InitiateCheckout', 'Kalender sichtbar'); seen.unobserve(en.target); }
-      }), { threshold: 0.25 });
-      boxes.forEach(b => { io.observe(b); seen.observe(b); });
-    } else {
-      boxes.forEach(initSmoobu);
-    }
-    if (location.hash === '#kalender') boxes.forEach(initSmoobu);
+  boxes.forEach(initSmoobu);
+  if (boxes.length && 'IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(entries => entries.forEach(en => {
+      if (en.isIntersecting) { track('InitiateCheckout', 'Kalender sichtbar'); seen.unobserve(en.target); }
+    }), { threshold: 0.25 });
+    boxes.forEach(b => seen.observe(b));
+  }
+
+  /* ---------- Instagram-Reels: nur mit Einwilligung oder nach Klick (Zwei-Klick) ---------- */
+  const reels = $('[data-reels]');
+  let reelsOn = false;
+  const loadReels = () => {
+    if (!reels || reelsOn) return;
+    reelsOn = true;
+    $$('[data-reels-gate]', reels).forEach(g => { g.hidden = true; });
+    $$('[data-reel]', reels).forEach(card => {
+      const bq = document.createElement('blockquote');
+      bq.className = 'instagram-media';
+      bq.setAttribute('data-instgrm-permalink', card.dataset.reel);
+      bq.setAttribute('data-instgrm-version', '14');
+      card.replaceChildren(bq);
+    });
+    const s = document.createElement('script');
+    s.src = 'https://www.instagram.com/embed.js'; s.async = true;
+    s.onload = () => window.instgrm && window.instgrm.Embeds.process();
+    document.body.appendChild(s);
+  };
+  window.wsReelsAllow = loadReels;
+  if (reels) {
+    $$('[data-reels-load]', reels).forEach(b => b.addEventListener('click', loadReels));
+    if (window.wsConsent && window.wsConsent() === '1') loadReels();
   }
 })();

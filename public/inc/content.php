@@ -67,6 +67,19 @@ return [
         'meta_pixel_id' => '1159790469712035', // Datensatz „WhirlStudio Website“ (Business-Portfolio Whirlstudio.Hamburg), angelegt 05.11.2026. Leer = Pixel lädt nicht.
     ],
 
+    // Instagram-Reels über dem Footer auf jeder Seite (Nutzer 23.11.2026). Laden nur mit Einwilligung oder per Klick.
+    // Links vom Nutzer 23.11.2026. Leer = Abschnitt wird nicht angezeigt.
+    'reels' => [
+        'title'   => 'WhirlStudio auf Instagram',
+        'profile' => 'https://www.instagram.com/whirlstudio.hamburg/',
+        'items'   => [
+            'https://www.instagram.com/p/Df7lemPjhh_/',
+            'https://www.instagram.com/reel/DbgHZLDAtRh/',
+            'https://www.instagram.com/reel/DbYSQF2gaJi/',
+            'https://www.instagram.com/reel/Df-KcJAnANa/',
+        ],
+    ],
+
     // Trust-Element im Footer: verweist auf die Booking.com-Bewertung von PRETTY (studios.pretty.review)
     'trust' => [
         'title' => 'Auch auf Booking.com',
@@ -78,10 +91,10 @@ return [
 
     'hero' => [
         'eyebrow' => 'Private Spa · Hamburg',
-        // Titelbild der Startseite (Nutzer 18.11.2026), ersetzt den Wechsel VIBE/PRETTY
+        // Titelbild der Startseite (Nutzer 18.11.2026, Foto getauscht 23.11.2026)
         'image'   => 'hero-party',
         'image_m' => 'hero-party-m', // Hochformat-Ausschnitt fürs Handy
-        'image_alt' => 'Party im Whirlpool mit Herzballons, Kerzen und Wunderkerzen',
+        'image_alt' => 'Gast in buntem Party-Outfit im beleuchteten Whirlpool, mit Herzballons, Kerzen und Wunderkerzen',
         'title'   => 'Studios mit Whirlpool in Hamburg',
         'script'  => 'Zeit für euch',
         // Vom Kunden/Agentur geliefert 11.11.2026
