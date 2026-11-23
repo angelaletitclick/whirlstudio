@@ -98,7 +98,11 @@ h1 span { color: var(--c3); }
 
     <footer class="foot">
       <span>WhirlStudio · Mühlendamm 47 · 22087 Hamburg</span>
-      <button type="button" onclick="var i=document.getElementById('impressum');i.hidden=!i.hidden;if(!i.hidden)i.scrollIntoView({behavior:'smooth'})">Impressum</button>
+      <span>
+        <button type="button" onclick="var i=document.getElementById('impressum');i.hidden=!i.hidden;if(!i.hidden)i.scrollIntoView({behavior:'smooth'})">Impressum</button>
+        &nbsp;·&nbsp;
+        <button type="button" onclick="var i=document.getElementById('datenschutz');i.hidden=!i.hidden;if(!i.hidden)i.scrollIntoView({behavior:'smooth'})">Datenschutz</button>
+      </span>
     </footer>
   </div>
 </main>
@@ -110,6 +114,17 @@ h1 span { color: var(--c3); }
     <p>Mobil: <a href="tel:+491709318982">0170 93 18 982</a><br>E-Mail: <a href="mailto:tim.beuermann@gmx.de">tim.beuermann@gmx.de</a></p>
     <p>Wirtschafts-Identifikationsnummer: DE250776034</p>
     <p>Inhaltlich verantwortlich: Tim Beuermann (Anschrift wie oben).</p>
+  </div>
+</section>
+
+<section class="imp" id="datenschutz" hidden>
+  <div>
+    <h2>Datenschutzerklärung</h2>
+    <p><strong>Verantwortlicher:</strong> WhirlStudio, Tim Beuermann, Alstertwiete 1a, 20099 Hamburg, E-Mail: <a href="mailto:tim.beuermann@gmx.de">tim.beuermann@gmx.de</a>, Mobil: <a href="tel:+491709318982">0170 93 18 982</a></p>
+    <p><strong>Hosting und Server-Logfiles:</strong> Diese Seite wird bei der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, gehostet. Beim Aufruf speichert der Server automatisch IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer sowie Browser und Betriebssystem. Das ist für die Auslieferung und Sicherheit der Seite nötig (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach der von IONOS vorgesehenen Frist automatisch gelöscht. Mit IONOS besteht ein Vertrag zur Auftragsverarbeitung.</p>
+    <p><strong>Keine Cookies, kein Tracking:</strong> Diese Seite setzt keine Cookies, speichert nichts in deinem Browser und lädt keine Inhalte von Drittanbietern. Schriften und Bilder kommen von unserem eigenen Server.</p>
+    <p><strong>Links zu Smoobu und Telefon:</strong> Erst wenn du auf „Termin buchen“ klickst, öffnet sich der Buchungskalender der Smoobu GmbH in einem neuen Fenster; dort gilt die Datenschutzerklärung von Smoobu. Daten, die du uns bei einer Buchung oder einem Anruf mitteilst, verarbeiten wir zur Bearbeitung deiner Anfrage bzw. Buchung (Art. 6 Abs. 1 lit. b DSGVO).</p>
+    <p><strong>Deine Rechte:</strong> Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Eine kurze Nachricht an die oben genannten Kontaktdaten genügt. Außerdem kannst du dich bei einer Aufsichtsbehörde beschweren, z. B. beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg.</p>
   </div>
 </section>
 </body>

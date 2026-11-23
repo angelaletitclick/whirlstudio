@@ -245,8 +245,9 @@
   const setConsent = v => {
     store.set(v);
     banner.hidden = true;
-    if (v === '1') loadPixel();
+    if (v === '1') { loadPixel(); window.wsSmoobuAllow && window.wsSmoobuAllow(); }
   };
+  window.wsConsent = () => store.get();
   if (banner) {
     const c = store.get();
     if (c === '1') loadPixel();
@@ -275,11 +276,17 @@
     document.head.appendChild(s);
   }));
 
+  /* Smoobu nur mit Einwilligung („Alle akzeptieren“) oder nach Klick auf „Buchungskalender anzeigen“ */
+  let smoobuOk = window.wsConsent && window.wsConsent() === '1';
   const initSmoobu = box => {
     if (box.dataset.started) return;
+    const gate = $('[data-smoobu-gate]', box);
+    if (!smoobuOk) { if (gate) gate.hidden = false; return; }
+    if (gate) gate.hidden = true;
     box.dataset.started = '1';
     const { script, base, url, target } = box.dataset;
     const loading = $('[data-smoobu-loading]', box);
+    loading.hidden = false;
     const fallback = $('[data-smoobu-fallback]', box);
     const fail = () => { loading.hidden = true; fallback.hidden = false; };
     const timer = setTimeout(() => { if (!$('iframe', box)) fail(); }, 8000);
@@ -294,6 +301,12 @@
   };
 
   const boxes = $$('[data-smoobu]');
+  const allowSmoobu = () => { smoobuOk = true; boxes.forEach(initSmoobu); };
+  window.wsSmoobuAllow = allowSmoobu;
+  boxes.forEach(b => {
+    const btn = $('[data-smoobu-load]', b);
+    if (btn) btn.addEventListener('click', () => { track('InitiateCheckout', 'Kalender anzeigen'); allowSmoobu(); });
+  });
   if (boxes.length) {
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(entries => entries.forEach(en => {

@@ -2,12 +2,45 @@
 require __DIR__ . '/inc/bootstrap.php';
 $title = 'Datenschutzerklärung';
 $path = '/datenschutz';
-// TODO vor Livegang: vollständige Datenschutzerklärung (Hosting IONOS, Meta Pixel mit Einwilligung,
-// Smoobu-Buchungskalender, Google-Maps-Link, Server-Logfiles). Rechtliche Prüfung durch den Kunden.
+// Mindestfassung (Nutzer 23.11.2026), erstellt nach den tatsächlich eingesetzten Diensten:
+// IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src), Meta Pixel mit Einwilligung,
+// Smoobu-Kalender mit Einwilligung/Zwei-Klick, Google-Maps-Link, Telefon/E-Mail.
+// TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
-<p class="notice">Die Datenschutzerklärung wird vor dem Livegang ergänzt.</p>
-<h2>Cookie-Einstellungen</h2>
-<p>Du kannst deine Einwilligung zum Meta Pixel jederzeit ändern oder widerrufen.</p>
+<p>Stand: November 2026</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>WhirlStudio<br>Tim Beuermann<br>Alstertwiete 1a<br>20099 Hamburg<br>
+Mobil: <?= tel_link('Datenschutz Telefon') ?><?php if ($C['contact']['email']): ?><br>E-Mail: <a href="mailto:<?= e($C['contact']['email']) ?>"><?= e($C['contact']['email']) ?></a><?php endif; ?></p>
+<p>Ein Datenschutzbeauftragter ist nicht benannt, da keine gesetzliche Pflicht dazu besteht.</p>
+
+<h2>2. Hosting und Server-Logfiles</h2>
+<p>Diese Website wird bei der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, gehostet. Beim Aufruf der Website speichert der Server automatisch Informationen, die dein Browser übermittelt: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer-URL, Browsertyp und Betriebssystem. Diese Daten sind technisch nötig, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und stabilen Betrieb). Die Logfiles werden nach Ablauf der von IONOS vorgesehenen Frist automatisch gelöscht. Mit IONOS besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO).</p>
+<p>Die Website wird verschlüsselt per HTTPS übertragen. Schriften und Bilder werden von unserem eigenen Server geladen, nicht von Drittanbietern.</p>
+
+<h2>3. Speicherung im Browser (Cookie-Einstellungen)</h2>
+<p>Wir setzen selbst keine Cookies. Damit wir deine Entscheidung im Cookie-Banner nicht bei jedem Besuch erneut abfragen müssen, speichern wir sie im lokalen Speicher deines Browsers (Eintrag <code>ws_consent</code>). Das ist technisch erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO). Nur wenn du einwilligst, speichern wir zusätzlich, über welche Anzeige oder Kampagne du gekommen bist (Eintrag <code>ws_src</code>, z. B. UTM-Parameter), um den Erfolg unserer Werbung zu messen (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p>Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen:</p>
 <p><button type="button" class="btn btn--line" data-consent-open>Cookie-Einstellungen öffnen</button></p>
+<p>Die Einträge kannst du außerdem jederzeit über die Einstellungen deines Browsers löschen.</p>
+
+<h2 id="smoobu">4. Buchungskalender (Smoobu)</h2>
+<p>Für Buchungen nutzen wir den Buchungskalender der Smoobu GmbH. Der Kalender wird erst geladen, wenn du im Cookie-Banner „Alle akzeptieren“ wählst oder auf „Buchungskalender anzeigen“ klickst. Dabei wird deine IP-Adresse an Smoobu übertragen, und Smoobu kann im Kalender eigene Cookies oder ähnliche Techniken einsetzen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG).</p>
+<p>Wenn du über den Kalender buchst, verarbeiten wir die dort eingegebenen Daten (z. B. Name, Kontaktdaten, Reisedaten, Zahlungsangaben) zur Durchführung des Vertrags bzw. vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) und zur Erfüllung gesetzlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Smoobu verarbeitet diese Daten in unserem Auftrag. Weitere Informationen findest du in der Datenschutzerklärung von Smoobu auf <a href="https://www.smoobu.com" target="_blank" rel="noopener">smoobu.com</a>.</p>
+<p>Alternativ kannst du den Kalender über den Button „<?= e($C['book_label']) ?>“ direkt bei Smoobu in einem neuen Fenster öffnen oder telefonisch buchen.</p>
+
+<h2>5. Meta Pixel</h2>
+<p>Nur mit deiner Einwilligung setzen wir den Meta Pixel der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, ein. Damit messen wir, ob Besucher über unsere Anzeigen auf Facebook und Instagram kommen und z. B. den Buchungskalender öffnen oder anrufen. Dabei werden u. a. deine IP-Adresse, Geräte- und Browserinformationen, die besuchten Seiten und diese Aktionen an Meta übertragen. Meta kann die Daten mit deinem Facebook- oder Instagram-Konto verknüpfen und auch für eigene Zwecke nutzen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+<p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Für die gemeinsame Verarbeitung mit Meta besteht eine Vereinbarung nach Art. 26 DSGVO. Mehr in der <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.</p>
+
+<h2>6. Google Maps</h2>
+<p>Auf unserer Website gibt es nur einen Link zu Google Maps. Es werden keine Karten eingebunden. Erst wenn du auf den Link klickst, wirst du zu Google weitergeleitet; dort gelten die Datenschutzbestimmungen von Google.</p>
+
+<h2>7. Kontakt per Telefon oder E-Mail</h2>
+<p>Wenn du uns anrufst oder schreibst, verarbeiten wir deine Angaben (z. B. Name, Telefonnummer, E-Mail-Adresse, Anliegen), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Buchung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+
+<h2>8. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Eine kurze Nachricht an die oben genannten Kontaktdaten genügt.</p>
+<p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg.</p>
 <?php $body = ob_get_clean();
 require __DIR__ . '/inc/layout/legal.php';

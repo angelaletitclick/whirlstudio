@@ -8,7 +8,7 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Jede Ausgabe läuft über `e()` (htmlspecialchars).
 - Jeder Button mit Buchungsziel läuft über `book_btn($trackLabel, $href)` (setzt `data-track="InitiateCheckout"`, `data-label`, Klasse `btn--book`). Text überall gleich aus `$C['book_label']` („Termin buchen“), Farbe überall gleich (`--book`, Standard `--accent`). In keinem Design umfärben. `btn--book` ist der einzige gefüllte Button; alle anderen sind `btn--line`/`btn--ghost` (Umriss in Schriftfarbe), damit Buchen heraussticht (Nutzer 12.11.2026).
 - Telefon-Links bekommen `data-track="Contact"`, am einfachsten über `tel_link()`. Kein WhatsApp (Kundenwunsch 05.11.2026).
-- Der Meta Pixel lädt nur nach Einwilligung (`assets/js/main.js`). Keine weiteren Tracker ohne Consent.
+- Meta Pixel und Smoobu-Kalender laden nur nach Einwilligung („Alle akzeptieren“); Smoobu alternativ per Klick auf „Buchungskalender anzeigen“ (Zwei-Klick, seit 23.11.2026). Logik in `assets/js/main.js`. Keine weiteren Dienste ohne Consent und ohne Eintrag in `datenschutz.php` (und `coming-soon/index.html`).
 - Keine externen Fonts oder CDNs. Die Schriften liegen unter `public/assets/fonts`.
 - Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
 - Keine Zugangsdaten im Repo.
