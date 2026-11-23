@@ -9,6 +9,7 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Jeder Button mit Buchungsziel läuft über `book_btn($trackLabel, $href)` (setzt `data-track="InitiateCheckout"`, `data-label`, Klasse `btn--book`). Text überall gleich aus `$C['book_label']` („Termin buchen“), Farbe überall gleich (`--book`, Standard `--accent`). In keinem Design umfärben. `btn--book` ist der einzige gefüllte Button; alle anderen sind `btn--line`/`btn--ghost` (Umriss in Schriftfarbe), damit Buchen heraussticht (Nutzer 12.11.2026).
 - Telefon-Links bekommen `data-track="Contact"`, am einfachsten über `tel_link()`. Kein WhatsApp (Kundenwunsch 05.11.2026).
 - Der Meta Pixel lädt nur nach Einwilligung (`assets/js/main.js`). Keine weiteren Tracker ohne Consent.
+- Der Smoobu-Kalender lädt nur nach Einwilligung („Alle akzeptieren“) oder nach Klick auf „Buchungskalender anzeigen“ (Zwei-Klick, seit 23.11.2026). Neue Dienste in `datenschutz.php` und in der CSP in `.htaccess` ergänzen.
 - Keine externen Fonts oder CDNs. Die Schriften liegen unter `public/assets/fonts`.
 - Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
 - Keine Zugangsdaten im Repo.
@@ -27,5 +28,6 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 
 ## Befehle
 - Lokal starten: `php -S localhost:8000 -t public tools/router.php`
+- Auf IONOS hochladen: `python -I tools/deploy.py` (`--dry-run` zum Prüfen, `--all` für alles). Zugangsdaten in `.env.local` (Vorlage `.env.example`, per `.gitignore` ausgeschlossen). Ziel: `/public/whirlstudio`. Löscht auf dem Server nichts.
 - Bilder neu erzeugen: `python -I tools/build_images.py "<Fotoordner>" public/img`, danach `python -I tools/build_manifest.py public/img public/inc/images.php`
 - Ohne Python: Fotos lassen sich auch mit PHP-GD umwandeln (`php -d extension=gd`), WebP in 800/1400/2200 px plus Hochformat `-m` fürs Handy; Einträge danach von Hand in `public/inc/images.php`. Originale nie in den Chat ziehen (36-MB-Fotos haben am 18.11.2026 die Sitzung abstürzen lassen), sondern den Ordnerpfad nennen.

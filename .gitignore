@@ -3,3 +3,9 @@ tools/thumbs/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Zugangsdaten (nie ins Repo)
+.env
+.env.*
+!.env.example
+__pycache__/

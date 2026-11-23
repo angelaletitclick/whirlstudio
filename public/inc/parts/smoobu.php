@@ -12,7 +12,13 @@ $sm = $C['smoobu']; ?>
        data-script="<?= e($sm['script']) ?>" data-base="<?= e($sm['base']) ?>"
        data-url="<?= e($url) ?>" data-target="<?= e($id) ?>">
     <div id="<?= e($id) ?>" class="booking__iframe"></div>
-    <div class="booking__loading" data-smoobu-loading>Kalender wird geladen …</div>
+    <div class="booking__loading" hidden data-smoobu-loading>Kalender wird geladen …</div>
+    <?php /* Zwei-Klick-Lösung: Smoobu lädt erst nach Einwilligung (Cookie-Banner) oder nach Klick hier (Nutzer 23.11.2026) */ ?>
+    <div class="booking__fallback" hidden data-smoobu-gate>
+      <p>Der Buchungskalender wird von Smoobu bereitgestellt. Beim Anzeigen wird eure IP-Adresse an Smoobu übertragen. Mehr in der <a href="/datenschutz#smoobu">Datenschutzerklärung</a>.</p>
+      <p><button type="button" class="btn btn--line" data-smoobu-load>Buchungskalender anzeigen</button></p>
+      <p>oder <?= book_btn('Smoobu Gate', $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?></p>
+    </div>
     <div class="booking__fallback" hidden data-smoobu-fallback>
       <p>Der Buchungskalender konnte nicht geladen werden – vielleicht blockiert ein Werbeblocker ihn.</p>
       <?= book_btn('Smoobu Fallback', $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?>

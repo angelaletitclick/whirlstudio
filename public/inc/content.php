@@ -13,10 +13,10 @@ return [
     'book_label' => 'Termin buchen',
 
     'contact' => [
-        // Website/Impressum nutzen 0170, AGB § 1 nennt 0162 9675564. TODO: Kunde bestätigt.
+        // AGB nennen seit 23.11.2026 keine Nummer mehr. TODO: Nutzer möchte evtl. gar keine Nummer veröffentlichen (23.11.2026).
         'phone_display' => '0170 93 18 982',
         'phone_tel'     => '+491709318982',
-        'email'         => '', // TODO: Impressum braucht eine E-Mail-Adresse (§ 5 DDG)
+        'email'         => 'tim.beuermann@gmx.de', // Nutzer 23.11.2026
     ],
 
     'address' => [
@@ -44,12 +44,12 @@ return [
         'extra_note' => 'Preis ab der 5. Person bitte telefonisch anfragen',
     ],
 
-    // TODO: Preise bestätigen (Meta-Beschreibung der alten Preisseite nennt "ab € 379.-")
+    // Ab-Preis 347 € pro Nacht (Nutzer 23.11.2026). TODO: Wochenendpreis 778 € (Fr–So) noch aktuell?
     'prices' => [
-        'from' => 289,
+        'from' => 347,
         'note' => 'für 2 Personen inkl. 7 % MwSt. und HH-Touristensteuer',
         'cards' => [
-            ['amount' => 289, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
+            ['amount' => 347, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
             ['amount' => 778, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
         ],
     ],
@@ -110,9 +110,9 @@ return [
             'title'   => 'Zeit zu zweit – mit eigenem Whirlpool',
             'lead'    => 'Überrasche deinen Lieblingsmenschen: ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.',
             'hero_lead_short' => 'Ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.', // Handy-Kurzfassung, Nutzer 18.11.2026
-            // Bild aus „Whirlstudio Fotos 2“ Nr. 169 (Nutzer 18.11.2026)
-            'image'   => 'romantik-pool',
-            'image_alt' => 'Whirlpool mit Herzballon, Erdbeeren, Sekt und Kerzen',
+            // Pärchen-Silhouette im Whirlpool (Nutzer 23.11.2026), vorher romantik-pool
+            'image'   => 'paare-silhouette',
+            'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
             // Titelbild /paare (Nutzer 18.11.2026)
             'hero'    => 'paare-hero',
             'hero_m'  => 'paare-hero-m', // Hochformat-Ausschnitt fürs Handy
@@ -284,7 +284,7 @@ return [
         'fruehstueck' => ['q' => 'Ist Frühstück inklusive?', 'a' => 'Nein. Im Übernachtungspreis ist kein Frühstück inbegriffen, und es kann auch nicht extra gebucht werden. In fußläufiger Umgebung gibt es Restaurants und Cafés – euer Gästebetreuer berät euch gerne.'],
         'ankunft'     => ['q' => 'Wie läuft die Ankunft?', 'a' => 'Check-in ist von 17 bis 22 Uhr, Check-out bis 10 Uhr am Folgetag. An- und Abreisetag gelten als ein Tag. Bitte teilt uns einen Tag vorher eure Ankunftszeit per SMS mit. Kommt es am Anreisetag zu Verzögerungen, gebt uns bitte ebenfalls kurz Bescheid. Beim Check-in legen alle Gäste gemeinsam ihren Personalausweis vor. Danach gibt es eine kurze Einweisung und den Schlüssel.'],
         'zahlung'     => ['q' => 'Wie bezahle ich?', 'a' => 'Nach der Buchung erhaltet ihr innerhalb von 24 Stunden eine Buchungsbestätigung und die Rechnung per E-Mail. Die Rechnung ist kurzfristig zu begleichen. Barzahlungen werden nicht akzeptiert.'], // TODO: Zahlungsarten
-        'storno'      => ['q' => 'Kann ich stornieren?', 'a' => 'Buchungen sind nicht kostenfrei stornierbar (AGB § 3).'],
+        'storno'      => ['q' => 'Kann ich stornieren?', 'a' => 'Buchungen sind nicht kostenfrei stornierbar (AGB § 4).'],
         'inklusive'   => ['q' => 'Was ist im Preis inklusive?', 'a' => 'Die Nutzung des Whirlpools, Handtücher und Bettwäsche, Kaffee und Tee sowie die normale Endreinigung. Die Preise gelten für 2 Personen inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
         'getraenke'   => ['q' => 'Dürfen wir eigene Getränke mitbringen?', 'a' => 'Ja. Es gibt keine Getränkekarte und keine Getränkepauschale. Gläser, Geschirr und eine Kaffeemaschine sind vorhanden.'],
         'deko'        => ['q' => 'Dürfen wir dekorieren?', 'a' => 'Ja, dekoriert gern nach euren Wünschen. Bitte gebt nichts ins Whirlpool-Wasser – also auch keine Rosenblätter.'],
