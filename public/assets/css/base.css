@@ -696,3 +696,8 @@ mark.hl::after { content: ''; position: absolute; z-index: -1; left: -.08em; rig
   .why__n { transition: transform .5s var(--spring); }
   .why__item:hover .why__n { transform: scale(1.15) rotate(-8deg); }
 }
+
+/* Startseite, Handy: Titelbild leicht nach links verschoben, damit die Dame nicht ganz unter dem Text liegt (Nutzer 23.11.2026) */
+@media (max-width: 700px) and (orientation: portrait) {
+  .hero--home .hero__bg img { width: 125%; max-width: none; margin-left: -25%; }
+}
