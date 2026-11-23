@@ -57,7 +57,9 @@ return [
     'smoobu' => [
         'script' => 'https://login.smoobu.com/js/Settings/BookingToolIframe.js',
         'base'   => 'https://login.smoobu.com',
-        'all'    => 'https://login.smoobu.com/de/booking-tool/iframe/1116243',
+        'all'    => 'https://login.smoobu.com/de/booking-tool/iframe/1116243', // nur fürs Skript (liefert JSON, keine Seite)
+        // Eigenständige Buchungsseite für Links in neuem Tab (aus der Antwort von 'all', 23.11.2026)
+        'page'   => 'https://booking.smoobu.com/9A1116243',
         // TODO: Einzel-Codes je Studio aus dem Smoobu-Konto. Bis dahin der Kalender für alle Unterkünfte.
         'pretty' => null,
         'vibe'   => null,

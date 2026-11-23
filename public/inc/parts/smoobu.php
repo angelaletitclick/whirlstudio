@@ -1,5 +1,6 @@
-<?php /** $url = Smoobu-Iframe-URL, $id = Container-ID */
-$sm = $C['smoobu']; ?>
+<?php /** $url = Smoobu-Iframe-URL (nur fürs Skript), $id = Container-ID */
+$sm = $C['smoobu'];
+$page = $sm['page']; // Buchungsseite für Links in neuem Tab – die Iframe-URL liefert nur JSON ?>
 <div class="booking" id="kalender">
   <?php /* Übersicht direkt am Kalender: Preis, Zeiten, Storno, Kontakt (alles aus content.php) */ ?>
   <div class="booking__info">
@@ -17,11 +18,11 @@ $sm = $C['smoobu']; ?>
     <div class="booking__fallback" hidden data-smoobu-gate>
       <p>Der Buchungskalender wird von Smoobu bereitgestellt. Beim Anzeigen wird eure IP-Adresse an Smoobu übertragen. Mehr in der <a href="/datenschutz#smoobu">Datenschutzerklärung</a>.</p>
       <p><button type="button" class="btn btn--line" data-smoobu-load>Buchungskalender anzeigen</button></p>
-      <p>oder <?= book_btn('Smoobu Gate', $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?></p>
+      <p>oder <?= book_btn('Smoobu Gate', $page, '', ['target' => '_blank', 'rel' => 'noopener']) ?></p>
     </div>
     <div class="booking__fallback" hidden data-smoobu-fallback>
       <p>Der Buchungskalender konnte nicht geladen werden – vielleicht blockiert ein Werbeblocker ihn.</p>
-      <?= book_btn('Smoobu Fallback', $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?>
+      <?= book_btn('Smoobu Fallback', $page, '', ['target' => '_blank', 'rel' => 'noopener']) ?>
     </div>
   </div>
 </div>
