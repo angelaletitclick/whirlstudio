@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 /* ---------- Konfiguration ---------- */
 const SITE_URL = 'https://www.whirlstudio.de';
-// Testphase: noindex. Vor Livegang auf false.
-const STAGING = true;
+// Testphase: noindex. Seit 23.11.2026 live (Nutzer).
+const STAGING = false;
 // Seit Feedback 05.11.2026 ist „bunt“ das Design (Überschriften: Barlow Condensed wie im Logo, Text: DM Sans).
 // Die Testdesigns (editorial, flamingo, lagune, showa, bordeaux, rosasee, impeccable, fotoautomat, bunt-poliert,
 // salon, atelier, nocturne) wurden am 18.11.2026 auf Nutzerwunsch entfernt; sie liegen noch in der Git-Historie.
