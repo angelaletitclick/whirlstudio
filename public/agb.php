@@ -2,6 +2,6 @@
 require __DIR__ . '/inc/bootstrap.php';
 $title = 'Allgemeine Geschäftsbedingungen';
 $path = '/agb';
-// TODO Kunde: finale Fassung. Interne Verweise prüfen (§ 13 → § 18, § 16 fehlt, Telefon § 1).
+// Am 23.11.2026 an die Website angepasst (siehe Kommentar in inc/legal/agb.html). TODO Kunde: rechtlich prüfen lassen.
 $body = file_get_contents(__DIR__ . '/inc/legal/agb.html');
 require __DIR__ . '/inc/layout/legal.php';
