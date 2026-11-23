@@ -3,7 +3,7 @@ require __DIR__ . '/inc/bootstrap.php';
 $title = 'Impressum';
 $path = '/impressum';
 // Angaben von der alten whirlstudio.de/impressum, an § 5 DDG / § 18 MStV angepasst (Nutzer 23.11.2026).
-// Telefon erscheint nur, wenn in content.php eine Nummer steht (Nutzer möchte evtl. keine veröffentlichen).
+// Keine Telefonnummer (Nutzer 23.11.2026); Kontakt per E-Mail.
 // TODO Kunde: Ist DE250776034 die USt-IdNr.? (Format DE + 9 Ziffern = USt-IdNr.; eine Wirtschafts-IdNr. hätte zusätzlich „-00001“.)
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung).
 $ct = $C['contact'];
@@ -13,7 +13,7 @@ ob_start(); ?>
 
 <h2>Kontakt</h2>
 <p><?php if ($ct['email']): ?>E-Mail: <a href="mailto:<?= e($ct['email']) ?>"><?= e($ct['email']) ?></a><?php endif; ?>
-<?php if ($ct['phone_display']): ?><br>Telefon: <?= tel_link('Impressum Telefon') ?><?php endif; ?></p>
+</p>
 
 <h2>Umsatzsteuer-ID</h2>
 <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE250776034</p>

@@ -7,14 +7,14 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Preise, Zeiten und Telefonnummer nie direkt in Templates schreiben.
 - Jede Ausgabe läuft über `e()` (htmlspecialchars).
 - Jeder Button mit Buchungsziel läuft über `book_btn($trackLabel, $href)` (setzt `data-track="InitiateCheckout"`, `data-label`, Klasse `btn--book`). Text überall gleich aus `$C['book_label']` („Termin buchen“), Farbe überall gleich (`--book`, Standard `--accent`). In keinem Design umfärben. `btn--book` ist der einzige gefüllte Button; alle anderen sind `btn--line`/`btn--ghost` (Umriss in Schriftfarbe), damit Buchen heraussticht (Nutzer 12.11.2026).
-- Telefon-Links bekommen `data-track="Contact"`, am einfachsten über `tel_link()`. Kein WhatsApp (Kundenwunsch 05.11.2026).
+- Keine Telefonnummer und keine Telefon-Buttons auf der Website (Nutzer 23.11.2026). Kontakt nur per E-Mail über `mail_link()` (setzt `data-track="Contact"`). Kein WhatsApp (Kundenwunsch 05.11.2026).
 - Smoobu-Kalender lädt sofort, ohne Einwilligung (Nutzer 23.11.2026). Meta Pixel lädt nur nach Einwilligung („Alle akzeptieren“). Instagram-Reels (`parts/reels.php`, über dem Footer auf jeder Seite außer Rechtsseiten, Links in `$C['reels']`) laden nach Einwilligung oder per Klick auf „Reels anzeigen“ (Zwei-Klick). Logik in `assets/js/main.js`. Keine weiteren Dienste ohne Consent und ohne Eintrag in `datenschutz.php`.
 - Keine externen Fonts oder CDNs. Die Schriften liegen unter `public/assets/fonts`.
 - Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
 - Keine Zugangsdaten im Repo.
 
 ## Struktur
-- `public/inc/bootstrap.php`: Konfiguration (`STAGING`, `DESIGN_SWITCH`), Helfer `e()`, `hl()`, `hero_lead()`, `img()`, `book_btn()`, `tel_link()`, `part()`
+- `public/inc/bootstrap.php`: Konfiguration (`STAGING`, `DESIGN_SWITCH`), Helfer `e()`, `hl()`, `hero_lead()`, `img()`, `book_btn()`, `mail_link()`, `part()`
 - `public/inc/content.php`: alle Inhalte
 - `public/inc/images.php`: wird automatisch erzeugt (siehe unten)
 - `public/inc/parts/*`: Bausteine; `public/inc/layout/*`: Kopf, Fuß, Rechtsseiten
@@ -23,7 +23,7 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Bewegung „flippig“ (Nutzer 18.11.2026): federnde Einblendungen, Hero-Überschrift Wort für Wort, wackelnder Buchungs-Button; Block am Ende von `base.css`, Logik in `main.js`. Nur bei `prefers-reduced-motion: no-preference`.
 - Schlüsselwörter (Whirlpool, Private Spa, privates Spa …) werden über `hl()` hervorgehoben: auf Fotos/Dunkel Sonnengelb, auf Hell gelber Marker. Für Überschriften, Hero-Zeilen und Abschnittstitel `hl()` statt `e()` verwenden (escapt selbst).
 - Hero-Untertitel höchstens zwei Zeilen: `hero_lead($lang, $kurz)`; bis 820 px Breite erscheint die Kurzfassung (`lead_short` / `hero_lead_short` in `content.php`), sonst verkleinert `main.js` die Schrift.
-- Titelbilder: Startseite `hero-party`, /paare `paare-hero`, /gruppen `maedelsabend`, PRETTY `pretty-titel` (je mit `-m` Hochformat fürs Handy). Alle Heros haben einen leichten schwarzen Verlauf + Vignette (`.hero .hero__bg::after` am Ende von `base.css`).
+- Titelbilder: Startseite `hero-ballons` (LIC08659, seit 23.11.2026), /paare `paare-hero`, /gruppen `maedelsabend`, PRETTY `pretty-titel`, VIBE `vibe-pool-deko` (je mit `-m` Hochformat fürs Handy). Alle Heros haben einen leichten schwarzen Verlauf + Vignette (`.hero .hero__bg::after` am Ende von `base.css`).
 
 ## Befehle
 - Lokal starten: `php -S localhost:8000 -t public tools/router.php`

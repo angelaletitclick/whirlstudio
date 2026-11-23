@@ -95,14 +95,14 @@ function img(string $name, string $alt, string $sizes = '100vw', array $o = []):
     return '<img ' . $attrs . '>';
 }
 
-/** Telefon-Link mit Tracking. $label = Tracking-Label, $text = sichtbarer Text (Standard: Nummer). */
-function tel_link(string $label, ?string $text = null, string $class = ''): string
+/** E-Mail-Link mit Tracking (ersetzt seit 23.11.2026 die Telefon-Links). $label = Tracking-Label, $text = sichtbarer Text (Standard: Adresse). */
+function mail_link(string $label, ?string $text = null, string $class = ''): string
 {
     global $C;
     return sprintf(
-        '<a%s href="tel:%s" data-track="Contact" data-label="%s">%s</a>',
+        '<a%s href="mailto:%s" data-track="Contact" data-label="%s">%s</a>',
         $class !== '' ? ' class="' . e($class) . '"' : '',
-        e($C['contact']['phone_tel']), e($label), $text ?? e($C['contact']['phone_display'])
+        e($C['contact']['email']), e($label), $text ?? e($C['contact']['email'])
     );
 }
 

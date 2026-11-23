@@ -51,6 +51,9 @@ page_start([
   </div>
 </section>
 
+<?php /* Fotoreihe je Zielgruppe (Nutzer 23.11.2026), Bilder in content.php audiences[...]['strip'] */ ?>
+<?php if (!empty($au['strip'])) part('strip', ['items' => $au['strip']]); ?>
+
 <section class="sec sec--dark" id="studios">
   <div class="wrap">
     <?php part('head', ['title' => $C['studios_intro']['title'], 'text' => $C['studios_intro']['text'], 'center' => true]); ?>

@@ -13,9 +13,7 @@ return [
     'book_label' => 'Termin buchen',
 
     'contact' => [
-        // AGB nennen seit 23.11.2026 keine Nummer mehr. TODO: Nutzer möchte evtl. gar keine Nummer veröffentlichen (23.11.2026).
-        'phone_display' => '0170 93 18 982',
-        'phone_tel'     => '+491709318982',
+        // Keine Telefonnummer auf der Website (Nutzer 23.11.2026). Kontakt nur per E-Mail.
         'email'         => 'tim.beuermann@gmx.de', // Nutzer 23.11.2026
     ],
 
@@ -41,7 +39,7 @@ return [
         'max'   => 6,
         'label' => 'bis zu 6 Personen',
         // Bis der Aufpreis geklärt ist: ehrlich auf Anfrage verweisen. TODO: Kunde nennt Preis ab der 5. Person.
-        'extra_note' => 'Preis ab der 5. Person bitte telefonisch anfragen',
+        'extra_note' => 'Preis ab der 5. Person bitte per E-Mail anfragen',
     ],
 
     // Ab-Preis 289 € pro Nacht (Nutzer 23.11.2026 bestätigt, 347 € war ein Irrtum). Wochenende 778 € (Fr–So) ebenfalls bestätigt.
@@ -91,10 +89,10 @@ return [
 
     'hero' => [
         'eyebrow' => 'Private Spa · Hamburg',
-        // Titelbild der Startseite (Nutzer 18.11.2026, Foto getauscht 23.11.2026)
-        'image'   => 'hero-party',
-        'image_m' => 'hero-party-m', // Hochformat-Ausschnitt fürs Handy
-        'image_alt' => 'Gast in buntem Party-Outfit im beleuchteten Whirlpool, mit Herzballons, Kerzen und Wunderkerzen',
+        // Titelbild der Startseite: LIC08659 (Nutzer 23.11.2026), vorher hero-party (Person im Whirlpool)
+        'image'   => 'hero-ballons',
+        'image_m' => 'hero-ballons-m', // Hochformat-Ausschnitt fürs Handy
+        'image_alt' => 'Whirlpool mit blauer Beleuchtung, Kerzen, Herzballons an der Decke und vielen Ballons auf dem Boden',
         'title'   => 'Studios mit Whirlpool in Hamburg',
         'script'  => 'Zeit für euch',
         // Vom Kunden/Agentur geliefert 11.11.2026
@@ -151,6 +149,13 @@ return [
             // Titelbild /gruppen: „Whirlstudio Fotos 2“ Nr. 86 (Nutzer 18.11.2026 wieder zurück)
             'hero'    => 'gruppen-hero',
             'hero_m'  => 'gruppen-hero-m', // Hochformat-Ausschnitt fürs Handy
+            // Fotoreihe unter „Warum WhirlStudio“ (Nutzer 23.11.2026): „Hero Startseite“, LIC08585, LIC09024, LIC08726
+            'strip'   => [
+                ['hero-party', 'Party im Whirlpool', 'VIBE'],
+                ['party-thron', 'Party-Abend', ''],
+                ['vibe-pool-kerze', 'Whirlpool', 'VIBE'],
+                ['pretty-wohnzimmer-party', 'Wohnzimmer', 'PRETTY'],
+            ],
             'hero_alt' => 'Beleuchteter Whirlpool mit Ballons, Lichterketten und Kerzen',
             // „Junggesellinnenabschied“ seit 12.11.2026 aufgenommen (Freigabe durch die Agentur). Hausregel „keine Partylocation“ gilt weiter.
             'occasions' => ['Mädelsabend', 'Junggesellinnenabschied', 'Geburtstag', 'Freundinnen-Wochenende'],
@@ -179,17 +184,24 @@ return [
             // Titelbild PRETTY: „Whirlstudio Fotos 2“ Nr. 19 (Nutzer 18.11.2026), vorher pretty-3 / pretty-1
             'hero'    => 'pretty-titel',
             'hero_m'  => 'pretty-titel-m', // Hochformat-Ausschnitt fürs Handy
-            'card'    => 'pretty-1',
-            // Fotos von der alten Website (max. 1587 px). TODO: Originale von PRETTY in voller Auflösung anfragen.
+            'card'    => 'pretty-pool-deko', // vorher pretty-1 (unscharf)
+            // Neu zusammengestellt 23.11.2026 (Nutzer: mehr und bessere Fotos; pretty-1 raus, weil unscharf; pretty-titel zuerst).
+            // Shooting „LIC…“ in voller Auflösung, dazu Tageslicht-Fotos pretty-2/-4 (alte Website) und ws-45/ws-60.
+            // TODO Kunde: bestätigen, dass Massageliege, Bad (ws-45), Küche (ws-60) und Flur zu PRETTY gehören.
             'gallery' => [
-                ['pretty-1', 'Whirlpool im Studio PRETTY mit Sekt und Gläsern am Beckenrand', 'Whirlpool'],
-                ['pretty-2', 'Großer Whirlpool mit blauer Beleuchtung im Studio PRETTY', 'Whirlpool'],
                 ['pretty-titel', 'Whirlpool im Studio PRETTY mit Ballons, Kerzen und Spiegelwand', 'Whirlpool'],
+                // Nutzer 23.11.2026: Bild 2, 4 und 11 ersetzt durch LIC08634, LIC08726 und „Whirlstudio (49)“
+                ['pretty-pool-kerze', 'Whirlpool mit blauer Beleuchtung, Kerze und Herzballons im Studio PRETTY', 'Whirlpool'],
+                ['pretty-2', 'Großer Whirlpool mit blauer Beleuchtung im Studio PRETTY', 'Whirlpool'],
+                ['pretty-wohnzimmer-party', 'Wohnzimmer mit Couch, Kerzen und Ballons an der Decke im Studio PRETTY', 'Wohnzimmer'],
                 ['pretty-4', 'Wohnbereich mit dunkler Couch und Whirlpool im Studio PRETTY', 'Wohnzimmer'],
-                ['pretty-7', 'Wohnbereich mit Couch, Pflanzen und Whirlpool', 'Wohnzimmer'],
-                ['pretty-5', 'Esszimmer mit weißen Stühlen, Kronleuchter und TV', 'Esszimmer'],
-                ['pretty-6', 'Gedeckter Esstisch mit roten Rosen im Studio PRETTY', 'Esszimmer'],
-                ['pretty-8', 'Eingangsbereich mit Orchideen und Garderobe', 'Eingang'],
+                ['pretty-esszimmer', 'Esszimmer mit weißen Stühlen, Kronleuchter und Spiegeln', 'Esszimmer'],
+                ['pretty-schlafzimmer', 'Schlafzimmer mit Boxspringbett, Sessel und Herz aus Rosenblättern', 'Schlafzimmer'],
+                ['pretty-schlafzimmer-tv', 'Boxspringbett mit Rosenblättern und großem TV', 'Schlafzimmer'],
+                ['pretty-massage', 'Raum mit Massageliege, Handtuch-Schwänen und Rosenblättern', 'Massageliege'],
+                ['ws-45', 'Duschbad mit Glasdusche und beleuchtetem Spiegel', 'Duschbad'],
+                ['ws-49', 'Zimmer mit Orchideen, Spiegel und Schreibtisch am Fenster', 'Zimmer'],
+                ['pretty-flur', 'Flur mit Kerzen, Lampen und Ballons', 'Flur'],
             ],
             // [Raum, Detail]
             'features' => [
@@ -210,22 +222,27 @@ return [
             'name'    => 'VIBE',
             'tagline' => '… für alle, die es anders mögen',
             'size'    => 'über 100 qm', // TODO: Portale nennen 110 m²
-            'hero'    => 'ws-13',
-            'hero_m'  => 'ws-07',
-            'card'    => 'ws-15',
+            // Titelbild und Galerie erweitert 23.11.2026 (Shooting „LIC…“), vorher Titel ws-13 / ws-07
+            'hero'    => 'vibe-pool-deko',
+            'hero_m'  => 'vibe-pool-deko-m',
+            'card'    => 'vibe-karte', // Studio-Karte Startseite: LIC09014 (Nutzer 23.11.2026), vorher ws-15
             'gallery' => [
+                ['vibe-pool-deko', 'Whirlpool mit Herzballon, Kerzen und Kamin-Bild auf dem TV im Studio VIBE', 'Whirlpool'],
                 ['ws-13', 'Whirlpool mit blauer Beleuchtung im Studio VIBE', 'Whirlpool'],
+                // Nutzer 23.11.2026: Bild 3 und 9 ersetzt durch „Whirlstudio (10)“ und LIC08619, dazu „Whirlstudio (3)“ beim Flur
+                ['ws-10', 'Nahaufnahme der Whirlpool-Düsen mit Nackenkissen und blauem Licht', 'Whirlpool'],
                 ['ws-15', 'Whirlpool mit Stufen in einem Raum mit Spiegelwand', 'Whirlpool'],
-                ['ws-01', 'Sekt und Gläser auf dem Tablett am Whirlpool', 'Whirlpool'],
                 ['ws-17', 'Wohnbereich mit weißer XXL-Couch, Hängesessel und Whirlpool', 'Wohnzimmer'],
                 ['ws-04', 'Hängesessel und Couch vor grauer Wand', 'Wohnzimmer'],
                 ['ws-20', 'Wohnzimmer mit Ecksofa und Couchtisch', 'Wohnzimmer'],
-                ['ws-28', 'Schlafzimmer mit Kronleuchter und blauem Licht', 'Schlafzimmer'],
+                ['vibe-schlafzimmer-deko', 'Schlafzimmer mit Kronleuchter, Rosenblättern und Kamin-Bild auf dem TV', 'Schlafzimmer'],
+                ['vibe-schlafzimmer-kerzen', 'Schlafzimmer mit Kronleuchter, Kerzen und Rosenblättern auf dem Bett', 'Schlafzimmer'],
                 ['ws-35', 'Boxspringbett mit weißer Bettwäsche im Studio VIBE', 'Schlafzimmer'],
                 ['ws-24', 'Schwarze Küche mit LED-Beleuchtung und Bartisch', 'Küche'],
                 ['ws-39', 'Kaffeemaschine mit frischem Espresso', 'Küche'],
                 ['ws-21', 'Duschbad mit Glasdusche und blauem Licht', 'Bad'],
                 ['ws-29', 'Flur mit Pop-Art-Bild und Blick in die Räume', 'Flur'],
+                ['ws-03', 'Flur mit Holzboden, Spiegeln und Pflanze', 'Flur'],
             ],
             'features' => [
                 ['Wohnzimmer', 'XXL-Couch und 65″ TV'],

@@ -22,7 +22,7 @@ $a = $C['address'];
       </div>
       <div>
         <p class="eyebrow">Kontakt</p>
-        <p><?= tel_link('Footer Telefon') ?></p>
+        <p><?= mail_link('Footer E-Mail') ?></p>
       </div>
       <div>
         <p class="eyebrow">Entdecken</p>
@@ -59,7 +59,6 @@ $a = $C['address'];
   <a class="mbar__book" href="<?= $landing ? '#kalender' : '/buchen#kalender' ?>" data-track="InitiateCheckout" data-label="Mobile Leiste">
     <span>ab <?= e(eur($C['prices']['from'])) ?></span><strong><?= e($C['book_label']) ?></strong>
   </a>
-  <?= tel_link('Mobile Telefon', icon('phone') . '<span class="sr">Anrufen</span>', 'mbar__tel') ?>
 </div>
 
 <div class="consent" role="dialog" aria-modal="false" aria-labelledby="consent-t" hidden data-consent>

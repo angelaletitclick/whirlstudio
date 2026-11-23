@@ -266,7 +266,7 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 /* ---------- Bildstreifen mit Beschriftung ---------- */
 .strip { display: grid; grid-template-columns: repeat(4, 1fr); }
 .strip figure { position: relative; }
-.strip img { width: 100%; height: clamp(180px, 28vw, 420px); object-fit: cover; }
+.strip img { width: 100%; height: clamp(180px, 28vw, 420px); object-fit: cover; object-position: 50% 35%; }
 @media (max-width: 640px) { .strip { grid-template-columns: 1fr 1fr; } }
 
 /* ---------- Preise ---------- */
@@ -427,8 +427,6 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .mbar.is-on.is-off { transform: translateY(140%); }
 .mbar__book { flex: 1; display: flex; align-items: center; justify-content: center; gap: 12px; height: 56px; background: var(--book, var(--accent)); color: var(--book-ink, var(--accent-ink)); font: 700 var(--fs-s)/1 var(--f-body); border-radius: 999px; box-shadow: 0 10px 30px -10px rgba(58,15,46,.6); }
 .mbar__book span { font-weight: 400; opacity: .85; }
-.mbar__tel { width: 56px; height: 56px; display: grid; place-items: center; background: var(--c3); color: #2b1630; border-radius: 50%; box-shadow: 0 10px 30px -10px rgba(58,15,46,.6); }
-.mbar__tel .i { width: 24px; height: 24px; }
 @media (min-width: 900px) { .mbar { display: none; } }
 
 /* ---------- Consent ---------- */
