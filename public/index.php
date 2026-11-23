@@ -70,11 +70,7 @@ page_start([
   </div>
 </section>
 
-<div class="strip" data-stamp="<?= e($C['times']['stamp'] . ' · WhirlStudio Hamburg') ?>">
-  <?php foreach ([['ws-17', 'Wohnzimmer', 'VIBE'], ['pretty-5', 'Esszimmer', 'PRETTY'], ['ws-28', 'Schlafzimmer', 'VIBE'], ['ws-24', 'Küche', 'VIBE']] as [$im, $room, $st]): ?>
-    <figure><?= img($im, $room . ' im Studio ' . $st, '(min-width: 640px) 25vw, 50vw') ?><figcaption class="slide__cap"><?= e($room) ?> <span>· <?= e($st) ?></span></figcaption></figure>
-  <?php endforeach; ?>
-</div>
+<?php part('strip', ['items' => [['ws-17', 'Wohnzimmer', 'VIBE'], ['pretty-5', 'Esszimmer', 'PRETTY'], ['ws-28', 'Schlafzimmer', 'VIBE'], ['ws-24', 'Küche', 'VIBE']]]); ?>
 
 <section class="sec sec--sun" id="preise">
   <div class="wrap">
@@ -94,7 +90,7 @@ page_start([
   <div class="wrap split">
     <div>
       <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
-      <p class="muted">Noch eine Frage offen? Ruf uns einfach an: <?= tel_link('FAQ Telefon', null, 'link-u') ?></p>
+      <p class="muted">Noch eine Frage offen? Schreib uns: <?= mail_link('FAQ E-Mail', null, 'link-u') ?></p>
     </div>
     <?php part('faq', ['keys' => ['personen', 'inklusive', 'getraenke', 'deko', 'ankunft', 'zahlung', 'storno', 'fruehstueck', 'hygiene', 'party', 'hunde', 'alter']]); ?>
   </div>

@@ -48,7 +48,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 # Smoobu (Kalender-Iframe + Skript, iframeResizer von cdnjs) und Meta Pixel müssen erlaubt sein. Ohne cdnjs bleibt der Kalender 150 px hoch (23.11.2026)
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://login.smoobu.com https://cdnjs.cloudflare.com https://connect.facebook.net; frame-src https://login.smoobu.com https://*.smoobu.com https://www.facebook.com; img-src 'self' data: https://www.facebook.com https://*.smoobu.com; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://*.smoobu.com; style-src 'self' 'unsafe-inline' https://login.smoobu.com; font-src 'self' https://login.smoobu.com; form-action 'self' https://*.smoobu.com; base-uri 'self'; frame-ancestors 'self'"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://login.smoobu.com https://cdnjs.cloudflare.com https://connect.facebook.net https://www.instagram.com; frame-src https://login.smoobu.com https://*.smoobu.com https://www.facebook.com https://www.instagram.com; img-src 'self' data: https://www.facebook.com https://*.smoobu.com; connect-src 'self' https://www.instagram.com https://www.facebook.com https://connect.facebook.net https://*.smoobu.com; style-src 'self' 'unsafe-inline' https://login.smoobu.com; font-src 'self' https://login.smoobu.com; form-action 'self' https://*.smoobu.com; base-uri 'self'; frame-ancestors 'self'"
 # Nach erfolgreichem HTTPS-Test aktivieren:
 # Header always set Strict-Transport-Security "max-age=31536000"
 </IfModule>

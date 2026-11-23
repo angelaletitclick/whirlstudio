@@ -2,6 +2,8 @@
 $landing = !empty($meta['landing']);
 $a = $C['address'];
 ?>
+<?php /* Instagram-Reels über dem Footer auf jeder Seite außer den Rechtsseiten (Nutzer 23.11.2026) */ ?>
+<?php if (empty($meta['legal'])) part('reels'); ?>
 </main>
 
 <footer class="site-footer" id="kontakt">
@@ -20,7 +22,7 @@ $a = $C['address'];
       </div>
       <div>
         <p class="eyebrow">Kontakt</p>
-        <p><?= tel_link('Footer Telefon') ?></p>
+        <p><?= mail_link('Footer E-Mail') ?></p>
       </div>
       <div>
         <p class="eyebrow">Entdecken</p>
@@ -57,12 +59,11 @@ $a = $C['address'];
   <a class="mbar__book" href="<?= $landing ? '#kalender' : '/buchen#kalender' ?>" data-track="InitiateCheckout" data-label="Mobile Leiste">
     <span>ab <?= e(eur($C['prices']['from'])) ?></span><strong><?= e($C['book_label']) ?></strong>
   </a>
-  <?= tel_link('Mobile Telefon', icon('phone') . '<span class="sr">Anrufen</span>', 'mbar__tel') ?>
 </div>
 
 <div class="consent" role="dialog" aria-modal="false" aria-labelledby="consent-t" hidden data-consent>
   <p class="consent__t" id="consent-t">Darf’s ein Cookie sein?</p>
-  <p>Mit deiner Einwilligung laden wir den <strong>Buchungskalender von Smoobu</strong> und den <strong>Meta Pixel</strong>, mit dem wir messen, ob unsere Anzeigen auf Instagram und Facebook funktionieren (Datenübertragung auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der <a href="/datenschutz">Datenschutzerklärung</a> · <a href="/impressum">Impressum</a>.</p>
+  <p>Mit deiner Einwilligung laden wir den <strong>Meta Pixel</strong>, mit dem wir messen, ob unsere Anzeigen auf Instagram und Facebook funktionieren, und zeigen <strong>Instagram-Reels</strong> an (Datenübertragung jeweils auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der <a href="/datenschutz">Datenschutzerklärung</a> · <a href="/impressum">Impressum</a>.</p>
   <div class="consent__btns">
     <button type="button" class="btn btn--ghost" data-consent-set="0">Nur notwendige</button>
     <button type="button" class="btn btn--ghost" data-consent-set="1">Alle akzeptieren</button>

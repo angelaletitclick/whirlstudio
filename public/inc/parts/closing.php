@@ -6,7 +6,6 @@
     <h2 class="h2"><?= hl($title ?? $C['closing']['title']) ?></h2>
     <div class="btns btns--c">
       <?= book_btn('Abschluss', $book ?? '/buchen#kalender') ?>
-      <?= tel_link('Abschluss Telefon', icon('phone') . ' Frage? Ruf uns an', 'btn btn--ghost') ?>
     </div>
   </div>
 </section>

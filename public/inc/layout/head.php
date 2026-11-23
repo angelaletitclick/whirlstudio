@@ -28,7 +28,7 @@ $canonical = SITE_URL . ($meta['path'] ?? '/');
     '@type' => 'LodgingBusiness',
     'name' => 'WhirlStudio Hamburg',
     'url' => SITE_URL,
-    'telephone' => $C['contact']['phone_tel'],
+    'email' => $C['contact']['email'],
     'address' => [
         '@type' => 'PostalAddress',
         'streetAddress' => $C['address']['street'],
@@ -67,7 +67,6 @@ $canonical = SITE_URL . ($meta['path'] ?? '/');
         <li><a href="/<?= e($st['slug']) ?>"<?= $cur('/' . $st['slug']) ?>>Studio <?= e($st['name']) ?></a></li>
         <?php endforeach; ?>
         <li class="nav__m"><a href="<?= e($bookHref) ?>" data-track="InitiateCheckout" data-label="Menü"<?= $cur('/buchen') ?>><?= e($C['book_label']) ?></a></li>
-        <li class="nav__m"><?= tel_link('Menü Telefon', 'Anrufen: ' . e($C['contact']['phone_display'])) ?></li>
       </ul>
     </nav>
     <div class="site-header__cta">

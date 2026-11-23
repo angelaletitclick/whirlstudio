@@ -4,14 +4,14 @@ $title = 'Datenschutzerklärung';
 $path = '/datenschutz';
 // Mindestfassung (Nutzer 23.11.2026), erstellt nach den tatsächlich eingesetzten Diensten:
 // IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src), Meta Pixel mit Einwilligung,
-// Smoobu-Kalender mit Einwilligung/Zwei-Klick, Google-Maps-Link, Telefon/E-Mail.
+// Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail (keine Telefonnummer seit 23.11.2026).
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
 <p>Stand: November 2026</p>
 
 <h2>1. Verantwortlicher</h2>
 <p>WhirlStudio<br>Tim Beuermann<br>Alstertwiete 1a<br>20099 Hamburg<br>
-Mobil: <?= tel_link('Datenschutz Telefon') ?><?php if ($C['contact']['email']): ?><br>E-Mail: <a href="mailto:<?= e($C['contact']['email']) ?>"><?= e($C['contact']['email']) ?></a><?php endif; ?></p>
+<?php if ($C['contact']['email']): ?>E-Mail: <a href="mailto:<?= e($C['contact']['email']) ?>"><?= e($C['contact']['email']) ?></a><?php endif; ?></p>
 <p>Ein Datenschutzbeauftragter ist nicht benannt, da keine gesetzliche Pflicht dazu besteht.</p>
 
 <h2>2. Hosting und Server-Logfiles</h2>
@@ -25,21 +25,24 @@ Mobil: <?= tel_link('Datenschutz Telefon') ?><?php if ($C['contact']['email']): 
 <p>Die Einträge kannst du außerdem jederzeit über die Einstellungen deines Browsers löschen.</p>
 
 <h2 id="smoobu">4. Buchungskalender (Smoobu)</h2>
-<p>Für Buchungen nutzen wir den Buchungskalender der Smoobu GmbH. Der Kalender wird erst geladen, wenn du im Cookie-Banner „Alle akzeptieren“ wählst oder auf „Buchungskalender anzeigen“ klickst. Dabei wird deine IP-Adresse an Smoobu übertragen; außerdem lädt der Kalender ein Hilfsskript zur Größenanpassung vom Dienst cdnjs (Cloudflare, Inc.), der dadurch ebenfalls deine IP-Adresse erhält. Smoobu kann im Kalender eigene Cookies oder ähnliche Techniken einsetzen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG).</p>
+<p>Für Buchungen nutzen wir den Buchungskalender der Smoobu GmbH. Der Kalender wird auf den Buchungsseiten direkt geladen, damit du freie Termine sehen und buchen kannst. Dabei wird deine IP-Adresse an Smoobu übertragen; außerdem lädt der Kalender ein Hilfsskript zur Größenanpassung vom Dienst cdnjs (Cloudflare, Inc.), der dadurch ebenfalls deine IP-Adresse erhält. Smoobu kann im Kalender eigene Cookies oder ähnliche Techniken einsetzen, soweit sie für die Buchung technisch erforderlich sind. Rechtsgrundlage ist unser berechtigtes Interesse an einer einfachen Online-Buchung sowie die Anbahnung eines Vertrags (Art. 6 Abs. 1 lit. f und lit. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).</p>
 <p>Wenn du über den Kalender buchst, verarbeiten wir die dort eingegebenen Daten (z. B. Name, Kontaktdaten, Reisedaten, Zahlungsangaben) zur Durchführung des Vertrags bzw. vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) und zur Erfüllung gesetzlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Smoobu verarbeitet diese Daten in unserem Auftrag. Weitere Informationen findest du in der Datenschutzerklärung von Smoobu auf <a href="https://www.smoobu.com" target="_blank" rel="noopener">smoobu.com</a>.</p>
-<p>Alternativ kannst du den Kalender über den Button „<?= e($C['book_label']) ?>“ direkt bei Smoobu in einem neuen Fenster öffnen oder telefonisch buchen.</p>
+<p>Alternativ kannst du den Kalender über den Button „<?= e($C['book_label']) ?>“ direkt bei Smoobu in einem neuen Fenster öffnen.</p>
 
 <h2>5. Meta Pixel</h2>
-<p>Nur mit deiner Einwilligung setzen wir den Meta Pixel der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, ein. Damit messen wir, ob Besucher über unsere Anzeigen auf Facebook und Instagram kommen und z. B. den Buchungskalender öffnen oder anrufen. Dabei werden u. a. deine IP-Adresse, Geräte- und Browserinformationen, die besuchten Seiten und diese Aktionen an Meta übertragen. Meta kann die Daten mit deinem Facebook- oder Instagram-Konto verknüpfen und auch für eigene Zwecke nutzen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+<p>Nur mit deiner Einwilligung setzen wir den Meta Pixel der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, ein. Damit messen wir, ob Besucher über unsere Anzeigen auf Facebook und Instagram kommen und z. B. den Buchungskalender öffnen oder uns eine E-Mail schreiben. Dabei werden u. a. deine IP-Adresse, Geräte- und Browserinformationen, die besuchten Seiten und diese Aktionen an Meta übertragen. Meta kann die Daten mit deinem Facebook- oder Instagram-Konto verknüpfen und auch für eigene Zwecke nutzen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
 <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Für die gemeinsame Verarbeitung mit Meta besteht eine Vereinbarung nach Art. 26 DSGVO. Mehr in der <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.</p>
 
-<h2>6. Google Maps</h2>
+<h2 id="instagram">6. Instagram-Reels</h2>
+<p>Am Ende vieler Seiten zeigen wir Videos (Reels) aus unserem Instagram-Kanal. Anbieter ist die Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland. Die Reels werden erst geladen, wenn du im Cookie-Banner „Alle akzeptieren“ wählst oder auf „Reels anzeigen“ klickst. Vorher werden keine Daten an Meta übertragen. Beim Laden erhält Meta u. a. deine IP-Adresse, Geräte- und Browserinformationen und die besuchte Seite; Meta kann Cookies setzen und die Daten mit deinem Instagram- oder Facebook-Konto verknüpfen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Mehr in der <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.</p>
+
+<h2>7. Google Maps</h2>
 <p>Auf unserer Website gibt es nur einen Link zu Google Maps. Es werden keine Karten eingebunden. Erst wenn du auf den Link klickst, wirst du zu Google weitergeleitet; dort gelten die Datenschutzbestimmungen von Google.</p>
 
-<h2>7. Kontakt per Telefon oder E-Mail</h2>
-<p>Wenn du uns anrufst oder schreibst, verarbeiten wir deine Angaben (z. B. Name, Telefonnummer, E-Mail-Adresse, Anliegen), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Buchung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<h2>8. Kontakt per E-Mail</h2>
+<p>Wenn du uns schreibst, verarbeiten wir deine Angaben (z. B. Name, E-Mail-Adresse, Anliegen), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Buchung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 
-<h2>8. Deine Rechte</h2>
+<h2>9. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Eine kurze Nachricht an die oben genannten Kontaktdaten genügt.</p>
 <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg.</p>
 <?php $body = ob_get_clean();

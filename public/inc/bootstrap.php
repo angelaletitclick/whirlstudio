@@ -95,14 +95,14 @@ function img(string $name, string $alt, string $sizes = '100vw', array $o = []):
     return '<img ' . $attrs . '>';
 }
 
-/** Telefon-Link mit Tracking. $label = Tracking-Label, $text = sichtbarer Text (Standard: Nummer). */
-function tel_link(string $label, ?string $text = null, string $class = ''): string
+/** E-Mail-Link mit Tracking (ersetzt seit 23.11.2026 die Telefon-Links). $label = Tracking-Label, $text = sichtbarer Text (Standard: Adresse). */
+function mail_link(string $label, ?string $text = null, string $class = ''): string
 {
     global $C;
     return sprintf(
-        '<a%s href="tel:%s" data-track="Contact" data-label="%s">%s</a>',
+        '<a%s href="mailto:%s" data-track="Contact" data-label="%s">%s</a>',
         $class !== '' ? ' class="' . e($class) . '"' : '',
-        e($C['contact']['phone_tel']), e($label), $text ?? e($C['contact']['phone_display'])
+        e($C['contact']['email']), e($label), $text ?? e($C['contact']['email'])
     );
 }
 
@@ -134,6 +134,7 @@ function icon(string $name): string
         'check' => '<path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
         'prev'  => '<path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
         'next'  => '<path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+        'play'  => '<path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/>',
         'menu'  => '<path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.4"/>',
     ];
     return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' . ($p[$name] ?? '') . '</svg>';
