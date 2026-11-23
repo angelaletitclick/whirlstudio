@@ -44,12 +44,12 @@ return [
         'extra_note' => 'Preis ab der 5. Person bitte telefonisch anfragen',
     ],
 
-    // Ab-Preis 347 € pro Nacht (Nutzer 23.11.2026). TODO: Wochenendpreis 778 € (Fr–So) noch aktuell?
+    // Ab-Preis 289 € pro Nacht (Nutzer 23.11.2026 bestätigt, 347 € war ein Irrtum). TODO: Wochenendpreis 778 € (Fr–So) noch aktuell?
     'prices' => [
-        'from' => 347,
+        'from' => 289,
         'note' => 'für 2 Personen inkl. 7 % MwSt. und HH-Touristensteuer',
         'cards' => [
-            ['amount' => 347, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
+            ['amount' => 289, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
             ['amount' => 778, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
         ],
     ],
