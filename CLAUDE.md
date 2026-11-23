@@ -18,6 +18,7 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - `public/inc/content.php`: alle Inhalte
 - `public/inc/images.php`: wird automatisch erzeugt (siehe unten)
 - `public/inc/parts/*`: Bausteine; `public/inc/layout/*`: Kopf, Fuß, Rechtsseiten
+- `coming-soon/` (Nutzer 23.11.2026): eigenständige statische Platzhalterseite für die Zeit des Domain-Umzugs, wird statt `public/` auf die Domain geladen. Kontakt/Impressum dort von Hand gepflegt, bei Änderungen in `content.php`/`impressum.php` mitziehen.
 - Seiten: `index.php`, `studio.php` (bedient `/pretty` und `/vibe`), `zielgruppe.php` (bedient `/paare` und `/gruppen`), `buchen.php` (Landingpage, `?anlass=`), Rechtsseiten
 - Design: nur noch `bunt` (`assets/css/theme-bunt.css` für Farben, auf Basis von `base.css`). Alle Testdesigns (editorial, flamingo, lagune, showa, bordeaux, rosasee, impeccable, fotoautomat, bunt-poliert, salon, atelier, nocturne) und ihre Schriften wurden am 18.11.2026 auf Nutzerwunsch gelöscht; sie liegen in der Git-Historie. `DESIGN_SWITCH = false`.
 - Bewegung „flippig“ (Nutzer 18.11.2026): federnde Einblendungen, Hero-Überschrift Wort für Wort, wackelnder Buchungs-Button; Block am Ende von `base.css`, Logik in `main.js`. Nur bei `prefers-reduced-motion: no-preference`.

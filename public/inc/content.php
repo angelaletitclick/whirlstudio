@@ -16,7 +16,7 @@ return [
         // Website/Impressum nutzen 0170, AGB § 1 nennt 0162 9675564. TODO: Kunde bestätigt.
         'phone_display' => '0170 93 18 982',
         'phone_tel'     => '+491709318982',
-        'email'         => '', // TODO: Impressum braucht eine E-Mail-Adresse (§ 5 DDG)
+        'email'         => 'tim.beuermann@gmx.de', // Nutzer 23.11.2026
     ],
 
     'address' => [

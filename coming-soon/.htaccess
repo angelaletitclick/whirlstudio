@@ -1,0 +1,23 @@
+# WhirlStudio – Coming-Soon-Seite (Domain-Umzug, 11/2026)
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# HTTPS erzwingen, sobald SSL auf der Domain aktiv ist
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=302]
+
+# Alle Unterseiten (auch alte Jimdo-Adressen) vorübergehend auf die Startseite.
+# 302 = vorübergehend, damit Google nichts dauerhaft umschreibt.
+RewriteCond %{REQUEST_URI} !^/(index\.html)?$
+RewriteCond %{REQUEST_URI} !^/assets/
+RewriteRule ^ / [L,R=302]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header set X-Robots-Tag "noindex"
+</IfModule>
