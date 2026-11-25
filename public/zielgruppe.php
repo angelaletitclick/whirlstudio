@@ -37,6 +37,7 @@ page_start([
     </div>
     <ul class="hero__facts">
       <li>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</li>
+      <li>ab <?= e(eur($C['prices']['from_group'])) ?> pro Nacht für max. <?= e((string) $C['capacity']['max']) ?> Personen</li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>

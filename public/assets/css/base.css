@@ -279,6 +279,8 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .price__label { font-weight: 700; margin: .4em 0 .1em; }
 .price__days { color: var(--ink-soft); font-size: var(--fs-s); margin-bottom: 1.8em; }
 .price .btn { margin-top: auto; }
+.prices__title { text-align: center; font-size: var(--fs-3); margin: 0 0 .8em; }
+.prices + .prices__title { margin-top: clamp(36px, 5vw, 56px); }
 .prices__note { text-align: center; color: var(--ink-soft); font-size: var(--fs-s); margin-top: 2em; }
 
 /* ---------- Ablauf ---------- */
@@ -305,6 +307,10 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 /* ---------- Anfahrt ---------- */
 .loc__addr { display: flex; gap: 16px; font-size: var(--fs-3); line-height: 1.45; }
 .loc__addr .i { color: var(--accent); width: 28px; height: 28px; margin-top: 4px; }
+.loc__map { margin: 0; }
+.loc__map img { width: 100%; height: auto; border-radius: var(--r); box-shadow: var(--shadow); }
+.loc__map figcaption { font-size: var(--fs-s); color: var(--ink-soft); margin-top: .5em; }
+.loc__map figcaption a { color: inherit; }
 
 /* ---------- Abschluss ---------- */
 .closing { position: relative; isolation: isolate; text-align: center; padding: clamp(100px, 14vw, 200px) 0; color: #fff; }

@@ -105,4 +105,5 @@ return [
   'party-thron' => [[800,1422,'party-thron-800.webp'], [1400,2488,'party-thron-1400.webp']],
   'vibe-pool-kerze' => [[800,1200,'vibe-pool-kerze-800.webp'], [1400,2100,'vibe-pool-kerze-1400.webp']],
   'vibe-karte' => [[800,533,'vibe-karte-800.webp'], [1400,933,'vibe-karte-1400.webp'], [2200,1467,'vibe-karte-2200.webp']],
+  'studios-karte' => [[700,476,'studios-karte-700.webp'], [1000,680,'studios-karte-1000.webp']],
 ];

@@ -1,13 +1,16 @@
-<?php /** $book? = Ziel der Buttons */ $P = $C['prices']; ?>
+<?php /** Preise in Gruppen (2 Personen / bis zu 8 Personen, Kundenfeedback 24.11.2026). $book? = Ziel der Buttons */ $P = $C['prices']; $n = 0; ?>
+<?php foreach ($P['groups'] as $g): ?>
+<h3 class="prices__title"><?= e($g['title']) ?></h3>
 <div class="prices">
-<?php foreach ($P['cards'] as $i => $p): ?>
+<?php foreach ($g['cards'] as $p): $n++; ?>
   <div class="price">
     <p class="eyebrow"><?= e($p['tag']) ?></p>
     <p class="price__amount"><?= e(eur($p['amount'])) ?></p>
     <p class="price__label"><?= e($p['label']) ?></p>
     <p class="price__days"><?= e($p['days']) ?></p>
-    <?= book_btn('Preiskarte ' . ($i + 1), $book ?? '/buchen#kalender') ?>
+    <?= book_btn('Preiskarte ' . $n, $book ?? '/buchen#kalender') ?>
   </div>
 <?php endforeach; ?>
 </div>
-<p class="prices__note">Preise <?= e($P['note']) ?>. Buchbar für <?= e($C['capacity']['label']) ?> – <?= e($C['capacity']['extra_note']) ?>: <?= mail_link('Preise E-Mail', null, 'link-u') ?>. Kein Frühstück.</p>
+<?php endforeach; ?>
+<p class="prices__note">Alle Preise <?= e($P['note']) ?>. Buchbar für <?= e($C['capacity']['label']) ?>. Kein Frühstück. Fragen? <?= mail_link('Preise E-Mail', null, 'link-u') ?></p>

@@ -25,6 +25,7 @@ page_start([
     </div>
     <ul class="hero__facts">
       <li>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</li>
+      <li>ab <?= e(eur($C['prices']['from_group'])) ?> pro Nacht für max. <?= e((string) $C['capacity']['max']) ?> Personen</li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>
@@ -92,7 +93,7 @@ page_start([
       <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
       <p class="muted">Noch eine Frage offen? Schreib uns: <?= mail_link('FAQ E-Mail', null, 'link-u') ?></p>
     </div>
-    <?php part('faq', ['keys' => ['personen', 'inklusive', 'getraenke', 'deko', 'ankunft', 'zahlung', 'storno', 'fruehstueck', 'hygiene', 'party', 'hunde', 'alter']]); ?>
+    <?php part('faq', ['keys' => ['personen', 'inklusive', 'getraenke', 'deko', 'ankunft', 'zahlung', 'storno', 'fruehstueck', 'hygiene', 'party', 'parken', 'anreise', 'hunde', 'alter']]); ?>
   </div>
 </section>
 

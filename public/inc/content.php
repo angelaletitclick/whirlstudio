@@ -23,7 +23,15 @@ return [
         'city'   => 'Hamburg',
         'district' => 'Hohenfelde',
         'note'   => 'Beide Studios im Souterrain',
-        'maps'   => 'https://www.google.com/maps/search/?api=1&query=M%C3%BChlendamm+47%2C+22087+Hamburg',
+        // Kundenfeedback 24.11.2026: „Hohenfelde“ aus Überschriften streichen, stattdessen „in Alsternähe“
+        'headline' => 'Mitten in Hamburg – in Alsternähe',
+        'nearby' => 'Beide Studios sind im Souterrain. Restaurants, Cafés, Kiosk, Bäcker und das Szeneviertel „Lange Reihe“ sowie die Außenalster sind fußläufig erreichbar.',
+        // Statischer Kartenausschnitt (OpenStreetMap-Kacheln, lokal gespeichert, kein externer Dienst). Kundenwunsch 24.11.2026
+        'map'     => 'studios-karte',
+        'map_alt' => 'Kartenausschnitt Hamburg: WhirlStudio am Mühlendamm 47 zwischen Außenalster, Lange Reihe und den U-Bahn-Stationen Uhlandstraße und Lübecker Straße',
+        'map_credit' => '© OpenStreetMap-Mitwirkende',
+        'map_credit_url' => 'https://www.openstreetmap.org/copyright',
+        'maps'   =>'https://www.google.com/maps/search/?api=1&query=M%C3%BChlendamm+47%2C+22087+Hamburg',
     ],
 
     'times' => [
@@ -33,22 +41,28 @@ return [
         'stamp'    => '17:00 → 10:00',
     ],
 
-    // Kundenfeedback 05.11.2026: "bis zu 8 Personen buchbar". Korrektur Nutzer 18.11.2026: bis zu 6 Personen, Aufpreis ab der 5. Person.
-    // TODO: Höhe des Aufpreises ab der 5. Person? Gilt das für beide Studios?
+    // Kundenfeedback 24.11.2026 (handschriftlich, Seite 1–4): bis zu 8 Personen für beide Studios, Aufpreis „ab der 5. Person“ entfällt.
     'capacity' => [
-        'max'   => 6,
-        'label' => 'bis zu 6 Personen',
-        // Bis der Aufpreis geklärt ist: ehrlich auf Anfrage verweisen. TODO: Kunde nennt Preis ab der 5. Person.
-        'extra_note' => 'Preis ab der 5. Person bitte per E-Mail anfragen',
+        'max'   => 8,
+        'label' => 'bis zu 8 Personen',
     ],
 
-    // Ab-Preis 289 € pro Nacht (Nutzer 23.11.2026 bestätigt, 347 € war ein Irrtum). Wochenende 778 € (Fr–So) ebenfalls bestätigt.
+    // Kundenfeedback 24.11.2026: 2 Personen 339 € (unter der Woche) / 878 € (Wochenende Fr–So),
+    // 8 Personen 699 € (unter der Woche) / 1.598 € (Wochenende Fr–So). Vorher 289 € / 778 €.
+    // TODO Kunde: Gilt der 8-Personen-Preis schon ab der 3. Person? Bis dahin heißt die Stufe „bis zu 8 Personen“.
     'prices' => [
-        'from' => 289,
-        'note' => 'für 2 Personen inkl. 7 % MwSt. und HH-Touristensteuer',
-        'cards' => [
-            ['amount' => 289, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
-            ['amount' => 778, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
+        'from' => 339,
+        'from_group' => 699, // „Neues Textfeld“ Startseite: ab 699 € pro Nacht für max. 8 Personen
+        'note' => 'inkl. 7 % MwSt. und HH-Touristensteuer',
+        'groups' => [
+            ['title' => 'Für 2 Personen', 'cards' => [
+                ['amount' => 339, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
+                ['amount' => 878, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
+            ]],
+            ['title' => 'Für bis zu 8 Personen', 'cards' => [
+                ['amount' => 699, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
+                ['amount' => 1598, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
+            ]],
         ],
     ],
 
@@ -139,10 +153,10 @@ return [
             'nav'     => 'Mädelsabend & Gruppen',
             'eyebrow' => 'Mädelsabend & Gruppen',
             'title'   => 'Mädelsabend im eigenen Private Spa',
-            'lead'    => 'Mit bis zu 6 Personen: Whirlpool, XXL-Couch, große TVs und eine eigene Küche – und niemand sonst.',
+            'lead'    => 'Mit bis zu 8 Personen: Whirlpool, XXL-Couch, große TVs und eine eigene Küche – und niemand sonst.',
             // Nur für den Hero von /gruppen (Startseite nutzt weiter 'lead'). Vom Kunden/Agentur geliefert 11.11.2026
-            'hero_lead' => 'Whirlpool, XXL-Couch, große TVs und eine eigene Küche. Alles für einen unvergesslichen Abend mit bis zu 6 Personen',
-            'hero_lead_short' => 'Whirlpool, XXL-Couch, große TVs und eigene Küche – für bis zu 6 Personen.', // Handy-Kurzfassung, Nutzer 18.11.2026
+            'hero_lead' => 'Whirlpool, XXL-Couch, große TVs und eine eigene Küche. Alles für einen unvergesslichen Abend mit bis zu 8 Personen',
+            'hero_lead_short' => 'Whirlpool, XXL-Couch, große TVs und eigene Küche – für bis zu 8 Personen.', // Handy-Kurzfassung, Nutzer 18.11.2026
             // Mädelsabend-Motiv mit Silhouetten (Nutzer 18.11.2026): Abschnitt Startseite, „Warum WhirlStudio“ und Abschluss auf /gruppen
             'image'   => 'maedelsabend',
             'image_alt' => 'Wohnzimmer mit Ballons, Kerzen und Sekt – vier Frauen-Silhouetten feiern auf der Couch',
@@ -160,7 +174,7 @@ return [
             // „Junggesellinnenabschied“ seit 12.11.2026 aufgenommen (Freigabe durch die Agentur). Hausregel „keine Partylocation“ gilt weiter.
             'occasions' => ['Mädelsabend', 'Junggesellinnenabschied', 'Geburtstag', 'Freundinnen-Wochenende'],
             // „Warum WhirlStudio“ auf /gruppen: die Liste 'auszeit', diese Punkte zuerst (groß)
-            'first'   => ['Platz für bis zu 6 Personen', 'Getränke nach eurem Geschmack', 'Dekoration nach euren Wünschen', 'Entspannt übernachten'],
+            'first'   => ['Platz für bis zu 8 Personen', 'Getränke nach eurem Geschmack', 'Dekoration nach euren Wünschen', 'Entspannt übernachten'],
             'landing' => 'maedelsabend',
             'faq'     => ['personen', 'party', 'inklusive', 'ankunft'],
         ],
@@ -181,6 +195,7 @@ return [
             'name'    => 'PRETTY',
             'tagline' => '… für alle, die es klassisch mögen',
             'size'    => 'über 100 qm', // TODO: Portale nennen 100 m²
+            'pool'    => 'Riesiger Whirlpool für 6 Personen', // Kundenfeedback 24.11.2026 (Hero-Fakt Studioseite)
             // Titelbild PRETTY: „Whirlstudio Fotos 2“ Nr. 19 (Nutzer 18.11.2026), vorher pretty-3 / pretty-1
             'hero'    => 'pretty-titel',
             'hero_m'  => 'pretty-titel-m', // Hochformat-Ausschnitt fürs Handy
@@ -206,7 +221,7 @@ return [
             // [Raum, Detail]
             'features' => [
                 ['Wohnzimmer', 'XXL-Couch und 65″ TV'],
-                ['Whirlpool', 'groß, mit 75″ TV'],
+                ['Whirlpool', 'riesig, für 6 Personen, mit 75″ TV – keine Wanne, ein richtiger Whirlpool'], // Kundenfeedback 24.11.2026
                 ['Schlafzimmer', 'Boxspringbett und 65″ TV'],
                 ['Küche', 'mit Ofen & Herd'],
                 ['Esszimmer', 'großer Esstisch'],
@@ -222,6 +237,7 @@ return [
             'name'    => 'VIBE',
             'tagline' => '… für alle, die es anders mögen',
             'size'    => 'über 100 qm', // TODO: Portale nennen 110 m²
+            'pool'    => 'Riesiger Whirlpool für 6 Personen', // Kundenfeedback 24.11.2026 (Hero-Fakt Studioseite)
             // Titelbild und Galerie erweitert 23.11.2026 (Shooting „LIC…“), vorher Titel ws-13 / ws-07
             'hero'    => 'vibe-pool-deko',
             'hero_m'  => 'vibe-pool-deko-m',
@@ -246,7 +262,7 @@ return [
             ],
             'features' => [
                 ['Wohnzimmer', 'XXL-Couch und 65″ TV'],
-                ['Whirlpool', 'groß, mit 65″ TV'],
+                ['Whirlpool', 'riesig, für 6 Personen, mit 65″ TV – keine Wanne, ein richtiger Whirlpool'], // Kundenfeedback 24.11.2026
                 ['Schlafzimmer', 'Boxspringbett und 65″ TV'],
                 ['Küche', 'mit Herd (kein Ofen)'],
                 ['Duschbad & WC', ''],
@@ -271,21 +287,26 @@ return [
         'items' => [
             ['title' => 'Entspannt übernachten', 'text' => 'Kein Stundentakt und kein Zeitdruck. Genießt eure gemeinsame Auszeit über Nacht bis zum Check-out am nächsten Morgen.'],
             ['title' => 'Euer privater Rückzugsort', 'text' => 'Keine anderen Gäste, kein Hotelbetrieb – das gesamte Apartment gehört ganz euch.'],
-            ['title' => 'Platz für bis zu 6 Personen', 'text' => 'Ob romantische Auszeit zu zweit, Mädelsabend oder gemeinsamer Kurztrip mit Freunden – hier ist Platz für eure Lieblingsmenschen.'],
+            ['title' => 'Platz für bis zu 8 Personen', 'text' => 'Ob romantische Auszeit zu zweit, Mädelsabend oder gemeinsamer Kurztrip mit Freunden – hier ist Platz für eure Lieblingsmenschen.'],
             ['title' => 'Getränke nach eurem Geschmack', 'text' => 'Bringt eure Lieblingsgetränke einfach selbst mit. Ganz ohne Getränkepauschale oder zusätzliche Kosten.'],
-            ['title' => 'Euer eigener Whirlpool', 'text' => 'Genießt wohltuendes Whirlpool-Wasser bei ca. 37 °C. Für jeden Aufenthalt frisch befüllt und hygienisch aufbereitet.'],
+            // „Riesiger Whirlpool für 6 Personen, keine Wanne, richtiger Whirlpool“: Kundenfeedback 24.11.2026
+            ['title' => 'Euer eigener Whirlpool', 'text' => 'Ein riesiger Whirlpool für 6 Personen – keine Wanne, sondern ein richtiger Whirlpool. Wohltuendes Wasser bei ca. 37 °C, für jeden Aufenthalt frisch befüllt und hygienisch aufbereitet.'],
             ['title' => 'Stilvolle Details', 'text' => 'Liebevoll ausgewählte Dekoration und hochwertige Wohnaccessoires sorgen für ein besonderes Ambiente.'],
             ['title' => 'Dekoration nach euren Wünschen', 'text' => 'Ob romantische Rosen, festliche Ballons oder Girlanden – gestaltet den Raum ganz nach eurem Geschmack. Bitte haltet lediglich das Whirlpool-Wasser frei von Dekoration.'],
             ['title' => 'Voll ausgestattete Küche', 'text' => 'Gläser, Geschirr und Kaffeemaschine stehen bereit. Kaffee und Tee sind für euch inklusive.'],
             ['title' => 'Alles für eine angenehme Nacht', 'text' => 'Frische Handtücher und Bettwäsche liegen für euch bereit. Auch die reguläre Endreinigung ist bereits im Preis enthalten.'],
+            // Neu laut Kundenfeedback 24.11.2026 (Text „z. B.“ vom Kunden, Details aus der Ausstattung)
+            ['title' => 'Ambiente-Licht im ganzen Studio', 'text' => 'Individuelle LED-Beleuchtung und 40 LED-Kerzen sorgen für eine echte Wohlfühl-Atmosphäre.'],
             ['title' => 'Persönlicher Check-in', 'text' => 'Die Schlüsselübergabe erfolgt zwischen 17 und 22 Uhr persönlich vor Ort – inklusive einer kurzen Einweisung.'],
-            ['title' => 'Mitten in Hamburg-Hohenfelde', 'text' => 'Ihr findet uns am Mühlendamm 47. Restaurants, Cafés und weitere Möglichkeiten sind bequem zu Fuß erreichbar.'],
+            // Kundenfeedback 24.11.2026: Titel ohne „Hohenfelde“, „in Alsternähe“; Text wörtlich vom Kunden
+            ['title' => 'Mitten in Hamburg – in Alsternähe', 'text' => 'Ihr findet uns am Mühlendamm 47 im Stadtteil Hohenfelde. Restaurants, Cafés sowie die „Lange Reihe“ (Szeneviertel) und die Außenalster sind bequem zu Fuß erreichbar.'],
+            ['title' => 'Anonym und diskret', 'text' => 'Separater Eingang im Souterrain zum jeweiligen Studio. Auf Wunsch auch ohne persönlichen Check-in. Keine Außenwerbung.'],
         ],
     ],
 
     // "Alles, was ihr für eure Auszeit braucht" – Kundenfeedback 05.11.2026
     'perks' => [
-        ['title' => 'Platz für bis zu 6 Personen', 'text' => 'Ob romantische Auszeit zu zweit, Mädelsabend oder Kurztrip mit Freunden – hier könnt ihr eure gemeinsame Zeit genießen.'],
+        ['title' => 'Platz für bis zu 8 Personen', 'text' => 'Ob romantische Auszeit zu zweit, Mädelsabend oder Kurztrip mit Freunden – hier könnt ihr eure gemeinsame Zeit genießen.'],
         // Texte Deko/Getränke vom Kunden/Agentur geliefert 11.11.2026.
         ['title' => 'Getränke ganz nach eurem Geschmack', 'text' => 'Bringt eure Lieblingsgetränke einfach selbst mit – ganz ohne Getränkepauschale oder zusätzliche Kosten.'],
         ['title' => 'Eine ganze Nacht für euch', 'text' => 'Keine stundenweise Buchung, kein Zeitdruck. Genießt euren Aufenthalt ganz entspannt bis zum Check-out am nächsten Morgen.'],
@@ -295,35 +316,39 @@ return [
 
     'facts' => [
         ['title' => 'Eigener Whirlpool',  'text' => 'Ca. 37 °C, für jeden Gast desinfiziert und mit Frischwasser befüllt.'],
-        ['title' => 'Nur für euch',       'text' => 'Ferienwohnung statt Hotel – kein Empfang, keine anderen Gäste. Buchbar für bis zu 6 Personen.'],
+        ['title' => 'Nur für euch',       'text' => 'Ferienwohnung statt Hotel – kein Empfang, keine anderen Gäste. Buchbar für bis zu 8 Personen.'],
         ['title' => 'Check-in 17–22 Uhr', 'text' => 'Persönliche Schlüsselübergabe mit kurzer Einweisung vor Ort.'],
         ['title' => 'Voll ausgestattete Küche', 'text' => 'Gläser, Geschirr, Kaffeemaschine. Kaffee und Tee sind kostenfrei.'],
         ['title' => 'Handtücher & Bettwäsche', 'text' => 'Alles da. Die normale Endreinigung ist im Preis inbegriffen.'],
-        ['title' => 'Hamburg-Hohenfelde', 'text' => 'Mühlendamm 47. Restaurants und Cafés sind fußläufig erreichbar.'],
+        ['title' => 'In Alsternähe', 'text' => 'Mühlendamm 47. Restaurants, Cafés, die Lange Reihe und die Außenalster sind fußläufig erreichbar.'],
     ],
 
     'steps' => [
         ['title' => 'Online buchen', 'text' => 'Wunschtermin und Studio im Kalender wählen und das Formular vollständig ausfüllen.'],
         ['title' => 'Bezahlen', 'text' => 'Nach der Buchung kommen Bestätigung und Rechnung per E-Mail. Barzahlung ist nicht möglich.'], // TODO: Zahlungsarten klären (PayPal/Rechnung vs. Überweisung)
-        ['title' => 'Ankunftszeit mitteilen', 'text' => 'Bitte teilt uns einen Tag vor Anreise eure geplante Ankunftszeit per SMS mit.'],
+        // Kundenfeedback 24.11.2026: Schritt 3 „per WhatsApp“. Keine Nummer auf der Website (Nutzer 23.11.2026); die Gäste bekommen sie mit der Buchung.
+        // TODO Kunde: bestätigen, dass die WhatsApp-Nummer in der Buchungsbestätigung steht.
+        ['title' => 'Ankunftszeit per WhatsApp', 'text' => 'Bitte teilt uns einen Tag vor Anreise eure geplante Ankunftszeit per WhatsApp mit.'],
         ['title' => 'Ankommen & genießen', 'text' => 'Schlüsselübergabe und Einweisung erfolgen vor Ort durch einen Mitarbeiter von WhirlStudio.'],
     ],
 
     'faq' => [
-        'personen'    => ['q' => 'Für wie viele Personen kann ich buchen?', 'a' => 'Die Studios sind für bis zu 6 Personen buchbar. Die angegebenen Preise gelten für 2 Personen.'], // TODO: Aufpreis ab der 5. Person
+        // FAQ-Änderungen „personen“, „ankunft“, „party“, „parken“, „anreise“: Kundenfeedback 24.11.2026
+        'personen'    => ['q' => 'Für wie viele Personen kann ich buchen?', 'a' => 'Beide Studios sind für bis zu 8 Personen buchbar. Es gibt Preise für 2 Personen und für bis zu 8 Personen – alle Preise findet ihr unter „Preise“.'],
         'fruehstueck' => ['q' => 'Ist Frühstück inklusive?', 'a' => 'Nein. Im Übernachtungspreis ist kein Frühstück inbegriffen, und es kann auch nicht extra gebucht werden. In fußläufiger Umgebung gibt es Restaurants und Cafés – euer Gästebetreuer berät euch gerne.'],
-        'ankunft'     => ['q' => 'Wie läuft die Ankunft?', 'a' => 'Check-in ist von 17 bis 22 Uhr, Check-out bis 10 Uhr am Folgetag. An- und Abreisetag gelten als ein Tag. Bitte teilt uns einen Tag vorher eure Ankunftszeit per SMS mit. Kommt es am Anreisetag zu Verzögerungen, gebt uns bitte ebenfalls kurz Bescheid. Beim Check-in legen alle Gäste gemeinsam ihren Personalausweis vor. Danach gibt es eine kurze Einweisung und den Schlüssel.'],
+        'ankunft'     => ['q' => 'Wie läuft die Ankunft?', 'a' => 'Check-in ist von 17 bis 22 Uhr, Check-out bis 10 Uhr am Folgetag. An- und Abreisetag gelten als ein Tag. Alles Weitere zur Ankunft klären wir per WhatsApp: Bitte teilt uns einen Tag vorher eure Ankunftszeit mit. Kommt es am Anreisetag zu Verzögerungen, gebt uns bitte ebenfalls kurz Bescheid. Beim Check-in legen alle Gäste gemeinsam ihren Personalausweis vor. Danach gibt es eine kurze Einweisung und den Schlüssel. Auf Wunsch ist auch eine Anreise ohne persönlichen Check-in möglich.'],
         'zahlung'     => ['q' => 'Wie bezahle ich?', 'a' => 'Nach der Buchung erhaltet ihr innerhalb von 24 Stunden eine Buchungsbestätigung und die Rechnung per E-Mail. Die Rechnung ist kurzfristig zu begleichen. Barzahlungen werden nicht akzeptiert.'], // TODO: Zahlungsarten
         'storno'      => ['q' => 'Kann ich stornieren?', 'a' => 'Buchungen sind nicht kostenfrei stornierbar (AGB § 4).'],
-        'inklusive'   => ['q' => 'Was ist im Preis inklusive?', 'a' => 'Die Nutzung des Whirlpools, Handtücher und Bettwäsche, Kaffee und Tee sowie die normale Endreinigung. Die Preise gelten für 2 Personen inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+        'inklusive'   => ['q' => 'Was ist im Preis inklusive?', 'a' => 'Die Nutzung des Whirlpools, Handtücher und Bettwäsche, Kaffee und Tee sowie die normale Endreinigung. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
         'getraenke'   => ['q' => 'Dürfen wir eigene Getränke mitbringen?', 'a' => 'Ja. Es gibt keine Getränkekarte und keine Getränkepauschale. Gläser, Geschirr und eine Kaffeemaschine sind vorhanden.'],
         'deko'        => ['q' => 'Dürfen wir dekorieren?', 'a' => 'Ja, dekoriert gern nach euren Wünschen. Bitte gebt nichts ins Whirlpool-Wasser – also auch keine Rosenblätter.'],
         'reinigung'   => ['q' => 'Was gilt bei der Endreinigung?', 'a' => 'Die normale Endreinigung ist im Übernachtungspreis inbegriffen. Bitte hinterlasst insbesondere die Küche und den Whirlpool in einem ordentlichen Zustand. Bei Verschmutzungen über das normale Maß hinaus berechnen wir pro Reinigungsstunde 50 € sowie die anfallenden Kosten externer Dienstleister. Entstehende Mietausfälle stellen wir zu 100 % in Rechnung, zuzüglich der Kosten einer externen Unterbringung der Folgegäste sowie aller weiteren Kosten. Zusätzlich erheben wir eine Bearbeitungspauschale von 100 €. Mehr dazu in den AGB.'],
         'hygiene'     => ['q' => 'Wie sauber ist der Whirlpool?', 'a' => 'Für jede neue Buchung wird der Whirlpool aufwendig desinfiziert und neu mit Frischwasser befüllt. Bitte vor der Nutzung duschen und keine Zusätze wie Shampoo, Badezusätze oder Rosenblätter ins Wasser geben.'],
         'hunde'       => ['q' => 'Dürfen Hunde mit?', 'a' => 'Nein. Das Mitbringen von Hunden oder anderen Haustieren ist nicht gestattet.'],
-        'party'       => ['q' => 'Dürfen wir Besuch haben oder feiern?', 'a' => 'Nein. Die Studios sind Ferienwohnungen und keine Partylocations. Nur die in der Buchung angegebenen Gäste dürfen die Studios betreten. Die Ruhezeiten sind einzuhalten. Bei Verstoß erfolgt ein sofortiges Hausverbot.'], // TODO: Formulierung passt nicht ganz zu "Mädelsabend" – Kunde prüft
+        'party'       => ['q' => 'Dürfen wir Besuch haben oder feiern?', 'a' => 'Feiern ist ausdrücklich erlaubt – nur bitte nicht laut. Nehmt Rücksicht auf die Nachbarn und haltet die Ruhezeiten ein. Die Studios betreten dürfen nur die in der Buchung angegebenen Gäste (bis zu 8 Personen).'],
         'alter'       => ['q' => 'Ab welchem Alter kann ich buchen?', 'a' => 'Wir akzeptieren Gäste ab 18 Jahren.'],
-        // TODO: 'parken' => Kunde liefert Infos zu Parken und ÖPNV
+        'parken'      => ['q' => 'Wo kann ich parken?', 'a' => 'Wir haben keine eigenen Parkplätze am Haus. Kostenpflichtige öffentliche Parkplätze findet ihr direkt an der Straße.'],
+        'anreise'     => ['q' => 'Ist die Anreise per U-Bahn möglich?', 'a' => 'Ja. Beide Studios sind von zwei U-Bahn-Stationen fußläufig in ca. 5 Minuten erreichbar: U1 Lübecker Straße und U3 Uhlandstraße.'],
     ],
 
     // Landingpage: Überschrift je Anzeige über ?anlass=… TODO: Kunde gibt Texte frei.
@@ -333,7 +358,7 @@ return [
         'jahrestag'    => ['title' => 'Euer Jahrestag mit eigenem Whirlpool', 'lead' => 'Zweisamkeit und Entspannung – mitten in Hamburg.'],
         'antrag'       => ['title' => 'Ein Antrag, den ihr nie vergesst', 'lead' => 'Ein romantisches Refugium mit eigenem Whirlpool – mitten in Hamburg.'],
         'auszeit'      => ['title' => 'Eine Nacht nur für euch zwei', 'lead' => 'Die spontane Kinderauszeit mit eigenem Whirlpool – mitten in Hamburg.'],
-        'maedelsabend' => ['title' => 'Euer Mädelsabend mit eigenem Whirlpool', 'lead' => 'Bis zu 6 Personen, ein Private Spa nur für euch – mitten in Hamburg.'],
+        'maedelsabend' => ['title' => 'Euer Mädelsabend mit eigenem Whirlpool', 'lead' => 'Bis zu 8 Personen, ein Private Spa nur für euch – mitten in Hamburg.'],
     ],
 
     // Abschluss der Startseite. Zielgruppen- und Studioseiten nutzen die passende Überschrift aus 'occasions'.
@@ -348,6 +373,6 @@ return [
 
     // Hausregeln unter dem Kalender am 18.11.2026 auf Nutzerwunsch entfernt (stehen weiter in AGB und FAQ „party“).
 
-    // Volle Fassung (FAQ „party“). Wird derzeit nirgends angezeigt.
-    'house_note' => 'Unsere Studios sind Ferienwohnungen und keine Partylocations. Bei Verstoß erfolgt ein sofortiges Hausverbot.',
+    // Wird derzeit nirgends angezeigt. Seit 24.11.2026 laut Kunde: Feiern erlaubt, nur nicht laut.
+    'house_note' => 'Feiern ist erlaubt – nur bitte nicht laut. Die Ruhezeiten sind einzuhalten.',
 ];

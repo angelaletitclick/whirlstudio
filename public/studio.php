@@ -33,6 +33,7 @@ page_start([
       <li>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</li>
       <li><?= e($s['size']) ?></li>
       <li><?= e($C['capacity']['label']) ?></li>
+      <li><?= e($s['pool']) ?></li>
       <li>Check-in <?= e($C['times']['checkin']) ?></li>
     </ul>
   </div>
@@ -79,7 +80,7 @@ page_start([
 <section class="sec">
   <div class="wrap split">
     <?php part('head', ['title' => 'FAQ', 'text' => 'Kurz beantwortet']); ?>
-    <?php part('faq', ['keys' => ['personen', 'ankunft', 'inklusive', 'getraenke', 'fruehstueck', 'storno']]); ?>
+    <?php part('faq', ['keys' => ['personen', 'ankunft', 'inklusive', 'getraenke', 'party', 'parken', 'anreise', 'storno']]); ?>
   </div>
 </section>
 

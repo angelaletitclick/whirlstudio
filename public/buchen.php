@@ -8,7 +8,7 @@ $P = $C['prices'];
 
 page_start([
     'title' => $occ['title'] . ' – WhirlStudio Hamburg',
-    'description' => 'Übernachtung mit eigenem Whirlpool mitten in Hamburg. ' . eur($P['cards'][0]['amount']) . ' pro Nacht für 2, inkl. MwSt. und Touristensteuer. Freie Termine direkt online ansehen.',
+    'description' => 'Übernachtung mit eigenem Whirlpool mitten in Hamburg. ' . eur($P['groups'][0]['cards'][0]['amount']) . ' pro Nacht für 2, inkl. MwSt. und Touristensteuer. Freie Termine direkt online ansehen.',
     'path' => '/buchen',
     'landing' => true,
     'solid' => true,
@@ -32,7 +32,7 @@ page_start([
     <ul class="usp">
       <li><strong>Eigener Whirlpool</strong><span>Für jeden Gast desinfiziert und frisch befüllt</span></li>
       <li><strong>Nur für euch</strong><span>Ferienwohnung statt Hotel, <?= e($C['capacity']['label']) ?></span></li>
-      <li><strong>Mitten in Hamburg</strong><span><?= e($C['address']['street']) ?>, Hohenfelde</span></li>
+      <li><strong>Mitten in Hamburg</strong><span><?= e($C['address']['street']) ?>, in Alsternähe</span></li>
     </ul>
   </div>
 </section>
