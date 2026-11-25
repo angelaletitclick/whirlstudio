@@ -288,11 +288,16 @@
     const timer = setTimeout(() => { if (!$('iframe', box)) fail(); }, 8000);
     loadScript(script).then(() => {
       if (!window.BookingToolIframe) return fail();
-      window.BookingToolIframe.initialize({ url, baseUrl: base, target: '#' + target });
-      const watch = new MutationObserver(() => {
-        if ($('iframe', box)) { loading.hidden = true; clearTimeout(timer); watch.disconnect(); }
-      });
+      // Sobald das Iframe da ist: Ladehinweis und (falls nach 8 s schon gezeigt) Fallback ausblenden
+      const ready = () => {
+        if (!$('iframe', box)) return false;
+        loading.hidden = true; fallback.hidden = true; clearTimeout(timer);
+        return true;
+      };
+      const watch = new MutationObserver(() => { if (ready()) watch.disconnect(); });
       watch.observe(box, { childList: true, subtree: true });
+      window.BookingToolIframe.initialize({ url, baseUrl: base, target: '#' + target });
+      if (ready()) watch.disconnect();
     }).catch(() => { clearTimeout(timer); fail(); });
   };
 

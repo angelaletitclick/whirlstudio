@@ -106,4 +106,7 @@ return [
   'vibe-pool-kerze' => [[800,1200,'vibe-pool-kerze-800.webp'], [1400,2100,'vibe-pool-kerze-1400.webp']],
   'vibe-karte' => [[800,533,'vibe-karte-800.webp'], [1400,933,'vibe-karte-1400.webp'], [2200,1467,'vibe-karte-2200.webp']],
   'studios-karte' => [[700,476,'studios-karte-700.webp'], [1000,680,'studios-karte-1000.webp']],
+  'paare-silhouette' => [[800,533,'paare-silhouette-800.webp'], [1400,933,'paare-silhouette-1400.webp'], [2200,1467,'paare-silhouette-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  'paare-geburtstag' => [[800,533,'paare-geburtstag-800.webp'], [1400,933,'paare-geburtstag-1400.webp'], [2200,1467,'paare-geburtstag-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  'gruppen-whirlpool' => [[800,533,'gruppen-whirlpool-800.webp'], [1400,933,'gruppen-whirlpool-1400.webp'], [2200,1467,'gruppen-whirlpool-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
 ];

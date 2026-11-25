@@ -15,7 +15,7 @@ $sm = $C['smoobu']; ?>
     <div class="booking__loading" hidden data-smoobu-loading>Kalender wird geladen …</div>
     <div class="booking__fallback" hidden data-smoobu-fallback>
       <p>Der Buchungskalender konnte nicht geladen werden – vielleicht blockiert ein Werbeblocker ihn.</p>
-      <?= book_btn('Smoobu Fallback', $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?>
+      <?= book_btn('Smoobu Fallback', $sm['link'] ?? $url, '', ['target' => '_blank', 'rel' => 'noopener']) ?>
     </div>
   </div>
 </div>

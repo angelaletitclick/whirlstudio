@@ -73,6 +73,8 @@ return [
         'script' => 'https://login.smoobu.com/js/Settings/BookingToolIframe.js',
         'base'   => 'https://login.smoobu.com',
         'all'    => 'https://login.smoobu.com/de/booking-tool/iframe/1116243',
+        // Direkter Buchungslink für den Fallback-Button (von Artur auf dem Server gesetzt, übernommen 25.11.2026)
+        'link'   => 'https://booking.smoobu.com/9A1116243',
         // TODO: Einzel-Codes je Studio aus dem Smoobu-Konto. Bis dahin der Kalender für alle Unterkünfte.
         'pretty' => null,
         'vibe'   => null,
@@ -139,8 +141,11 @@ return [
             'lead'    => 'Überrasche deinen Lieblingsmenschen: ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.',
             'hero_lead_short' => 'Ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.', // Handy-Kurzfassung, Nutzer 18.11.2026
             // Bild aus „Whirlstudio Fotos 2“ Nr. 169 (Nutzer 18.11.2026)
-            'image'   => 'romantik-pool',
-            'image_alt' => 'Whirlpool mit Herzballon, Erdbeeren, Sekt und Kerzen',
+            // Bilder von Artur (direkt auf den Server geladen, am 25.11.2026 ins Repo übernommen)
+            'image'   => 'paare-silhouette',
+            'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
+            'why_image' => 'paare-geburtstag',
+            'why_image_alt' => 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen',
             // Titelbild /paare (Nutzer 18.11.2026)
             'hero'    => 'paare-hero',
             'hero_m'  => 'paare-hero-m', // Hochformat-Ausschnitt fürs Handy
@@ -163,6 +168,9 @@ return [
             // Mädelsabend-Motiv mit Silhouetten (Nutzer 18.11.2026): Abschnitt Startseite, „Warum WhirlStudio“ und Abschluss auf /gruppen
             'image'   => 'maedelsabend',
             'image_alt' => 'Wohnzimmer mit Ballons, Kerzen und Sekt – vier Frauen-Silhouetten feiern auf der Couch',
+            // Von Artur (Server), übernommen 25.11.2026: Bild bei „Warum WhirlStudio“ auf /gruppen
+            'why_image' => 'gruppen-whirlpool',
+            'why_image_alt' => 'Vier Frauen-Silhouetten stoßen im beleuchteten Whirlpool mit Sekt an, umgeben von Herzballons, Kerzen und Kaminfeuer',
             // Titelbild /gruppen: „Whirlstudio Fotos 2“ Nr. 86 (Nutzer 18.11.2026 wieder zurück)
             'hero'    => 'gruppen-hero',
             'hero_m'  => 'gruppen-hero-m', // Hochformat-Ausschnitt fürs Handy
