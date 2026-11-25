@@ -120,4 +120,7 @@ return [
   // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-kuss)
   'hero-funken' => [[800,533,'hero-funken-800.webp'], [1400,933,'hero-funken-1400.webp'], [2200,1466,'hero-funken-2200.webp']],
   'hero-funken-m' => [[800,1333,'hero-funken-m-800.webp'], [1400,2333,'hero-funken-m-1400.webp']],
+  // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-funken)
+  'hero-sprudel' => [[800,533,'hero-sprudel-800.webp'], [1400,933,'hero-sprudel-1400.webp'], [2200,1467,'hero-sprudel-2200.webp']],
+  'hero-sprudel-m' => [[800,1333,'hero-sprudel-m-800.webp'], [1400,2333,'hero-sprudel-m-1400.webp']],
 ];
