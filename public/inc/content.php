@@ -109,10 +109,10 @@ return [
     'hero' => [
         'eyebrow' => 'Private Spa · Hamburg',
         // Titelbild der Startseite: LIC08659 (Nutzer 23.11.2026), vorher hero-party (Person im Whirlpool)
-        // Titelbild seit 25.11.2026: Drag-Künstlerin mit Sekt am Whirlpool (Nutzer). Davor kurz hero-drag, davor hero-ballons (LIC08659)
-        'image'   => 'hero-kuss',
-        'image_m' => 'hero-kuss-m', // Hochformat-Ausschnitt fürs Handy
-        'image_alt' => 'Drag-Künstlerin mit pink-blauer Perücke und Sektglas wirft am beleuchteten Whirlpool eine Kusshand, umgeben von Herzballons, Kerzen, Erdbeeren und Champagner',
+        // Titelbild seit 25.11.2026: Drag-Künstlerin im Whirlpool mit Funkenfontänen (Nutzer). Davor kurz hero-kuss und hero-drag, davor hero-ballons (LIC08659)
+        'image'   => 'hero-funken',
+        'image_m' => 'hero-funken-m', // Hochformat-Ausschnitt fürs Handy
+        'image_alt' => 'Drag-Künstlerin mit pink-blauer Perücke steht im beleuchteten Whirlpool, umgeben von Funkenfontänen, Herzballons, Kerzen und Champagner',
         'title'   => 'Studios mit Whirlpool in Hamburg',
         'script'  => 'Zeit für euch',
         // Vom Kunden/Agentur geliefert 11.11.2026
