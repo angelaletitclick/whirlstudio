@@ -113,7 +113,7 @@ return [
   'hero-drag' => [[800,533,'hero-drag-800.webp'], [1400,933,'hero-drag-1400.webp'], [2200,1467,'hero-drag-2200.webp']],
   'hero-drag-m' => [[800,1333,'hero-drag-m-800.webp'], [1400,2333,'hero-drag-m-1400.webp']],
   'intro-drag-pool' => [[800,1200,'intro-drag-pool-800.webp'], [1400,2100,'intro-drag-pool-1400.webp']],
-  'intro-schlafzimmer' => [[800,600,'intro-schlafzimmer-800.webp'], [1400,1050,'intro-schlafzimmer-1400.webp']],
+  'intro-schlafzimmer' => [[800,1000,'intro-schlafzimmer-800.webp'], [1400,1750,'intro-schlafzimmer-1400.webp']], // 4:5, mit Kissen (Nutzer 25.11.2026)
   // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-drag)
   'hero-kuss' => [[800,533,'hero-kuss-800.webp'], [1400,933,'hero-kuss-1400.webp'], [2200,1467,'hero-kuss-2200.webp']],
   'hero-kuss-m' => [[800,1333,'hero-kuss-m-800.webp'], [1400,2333,'hero-kuss-m-1400.webp']],

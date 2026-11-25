@@ -192,12 +192,12 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .intro__grid { display: grid; gap: clamp(48px, 7vw, 100px); grid-template-columns: 1fr; align-items: center; }
 @media (min-width: 900px) { .intro__grid { grid-template-columns: 6fr 5fr; } }
 .intro__text p:not(.eyebrow) { max-width: 56ch; }
-.intro__media { position: relative; padding: 0 0 18% 0; }
+.intro__media { position: relative; padding: 0 0 30% 0; }
 .intro__media img { width: 100%; object-fit: cover; border-radius: var(--r); }
 .intro__img1 { width: 78%; margin-left: auto; }
 .intro__img1 img { aspect-ratio: 3 / 4; }
-.intro__img2 { position: absolute; left: 0; bottom: 0; width: 56%; border: 8px solid var(--bg); border-radius: calc(var(--r) + 8px); transform: rotate(-3deg); }
-.intro__img2 img { aspect-ratio: 4 / 3; }
+.intro__img2 { position: absolute; left: 0; bottom: 0; width: 62%; border: 8px solid var(--bg); border-radius: calc(var(--r) + 8px); transform: rotate(-3deg); }
+.intro__img2 img { aspect-ratio: 4 / 5; } /* Schlafzimmer größer und hochkant, damit Bett und Kissen drin sind (Nutzer 25.11.2026) */
 .intro__media::before { content: ''; position: absolute; width: 38%; aspect-ratio: 1; right: -4%; bottom: 4%; border-radius: 50%; background: var(--c3); z-index: -1; }
 .intro { position: relative; isolation: isolate; }
 

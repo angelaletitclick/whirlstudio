@@ -40,7 +40,7 @@ page_start([
     </div>
     <div class="intro__media">
       <div class="intro__img1"><?= img('intro-drag-pool', 'Drag-Künstlerin lässt im sprudelnden Whirlpool das Wasser spritzen, dahinter Herzballons und Kerzen', '(min-width: 900px) 30vw, 70vw') ?></div>
-      <div class="intro__img2"><?= img('intro-schlafzimmer', 'Schlafzimmer mit Kronleuchter, Kaminfeuer auf dem TV, Kerzen und Rosenblättern auf dem Bett', '(min-width: 900px) 25vw, 60vw') ?></div>
+      <div class="intro__img2"><?= img('intro-schlafzimmer', 'Schlafzimmer mit Kronleuchter, Kaminfeuer auf dem TV, Kerzen und Rosenblättern auf dem Bett', '(min-width: 900px) 28vw, 62vw') ?></div>
     </div>
   </div>
 </section>
