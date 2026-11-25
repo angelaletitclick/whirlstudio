@@ -15,6 +15,9 @@ return [
     'contact' => [
         // Keine Telefonnummer auf der Website (Nutzer 23.11.2026). Kontakt nur per E-Mail.
         'email'         => 'tim.beuermann@gmx.de', // Nutzer 23.11.2026
+        // WhatsApp-Kontakt wieder rein (Nutzer 25.11.2026). Nummer wird nicht angezeigt, nur als wa.me-Link.
+        // TODO Nutzer/Kunde: Nummer bestätigen. Übernommen von der früheren Telefonnummer 0170 93 18 982.
+        'whatsapp'      => '491709318982',
     ],
 
     'address' => [
@@ -23,8 +26,6 @@ return [
         'city'   => 'Hamburg',
         'district' => 'Hohenfelde',
         'note'   => 'Beide Studios im Souterrain',
-        // Kundenfeedback 24.11.2026: „Hohenfelde“ aus Überschriften streichen, stattdessen „in Alsternähe“
-        'headline' => 'Mitten in Hamburg – in Alsternähe',
         'nearby' => 'Beide Studios sind im Souterrain. Restaurants, Cafés, Kiosk, Bäcker und das Szeneviertel „Lange Reihe“ sowie die Außenalster sind fußläufig erreichbar.',
         // Statischer Kartenausschnitt (OpenStreetMap-Kacheln, lokal gespeichert, kein externer Dienst). Kundenwunsch 24.11.2026
         'transit' => 'U1 Lübecker Straße oder U3 Uhlandstraße, jeweils ca. 5 Minuten zu Fuß.', // Kundenfeedback 24.11.2026

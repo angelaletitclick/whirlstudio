@@ -4,7 +4,7 @@ $title = 'Datenschutzerklärung';
 $path = '/datenschutz';
 // Mindestfassung (Nutzer 23.11.2026), erstellt nach den tatsächlich eingesetzten Diensten:
 // IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src), Meta Pixel mit Einwilligung,
-// Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail (keine Telefonnummer seit 23.11.2026).
+// Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail, WhatsApp-Link seit 25.11.2026 (Nummer wird nicht angezeigt).
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
 <p>Stand: November 2026</p>
@@ -39,8 +39,9 @@ ob_start(); ?>
 <h2>7. Google Maps</h2>
 <p>Auf unserer Website gibt es nur einen Link zu Google Maps. Es werden keine Karten eingebunden. Erst wenn du auf den Link klickst, wirst du zu Google weitergeleitet; dort gelten die Datenschutzbestimmungen von Google.</p>
 
-<h2>8. Kontakt per E-Mail</h2>
+<h2>8. Kontakt per E-Mail und WhatsApp</h2>
 <p>Wenn du uns schreibst, verarbeiten wir deine Angaben (z. B. Name, E-Mail-Adresse, Anliegen), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Buchung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<p>Für WhatsApp verlinken wir nur auf den Dienst (wa.me). Beim Laden unserer Seiten werden keine Daten an WhatsApp übertragen. Erst wenn du den Link anklickst und uns schreibst, verarbeitet die WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, deine Daten (z. B. Telefonnummer, Nachrichteninhalte, Metadaten), auch in den USA. Es gelten die Datenschutzhinweise von WhatsApp. Wenn du das nicht möchtest, schreib uns lieber per E-Mail.</p>
 
 <h2>9. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Eine kurze Nachricht an die oben genannten Kontaktdaten genügt.</p>

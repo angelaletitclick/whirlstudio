@@ -3,7 +3,7 @@ $a = $C['address']; ?>
 <section class="sec sec--alt" id="anfahrt">
   <div class="wrap split">
     <div>
-      <?php part('head', ['eyebrow' => 'Anfahrt', 'title' => $a['headline']]); ?>
+      <?php part('head', ['title' => 'Anfahrt']); /* Überschrift „Mitten in Hamburg – in Alsternähe“ entfernt (Nutzer 25.11.2026) */ ?>
       <div class="loc">
         <p class="loc__addr"><?= icon('pin') ?><span>WhirlStudio Hamburg<br><?= e($a['street']) ?><br><?= e($a['zip'] . ' ' . $a['city']) ?></span></p>
         <p class="muted"><?= e($a['nearby']) ?></p>

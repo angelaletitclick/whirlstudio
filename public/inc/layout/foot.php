@@ -22,7 +22,7 @@ $a = $C['address'];
       </div>
       <div>
         <p class="eyebrow">Kontakt</p>
-        <p><?= mail_link('Footer E-Mail') ?></p>
+        <p><?= mail_link('Footer E-Mail') ?><br><?= wa_link('Footer WhatsApp', 'WhatsApp schreiben', 'link') ?></p>
       </div>
       <div>
         <p class="eyebrow">Entdecken</p>

@@ -6,7 +6,7 @@ $sm = $C['smoobu']; ?>
     <p><span class="eyebrow">Preis</span><strong>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</strong>inkl. MwSt. &amp; Touristensteuer</p>
     <p><span class="eyebrow">Ankunft &amp; Abreise</span><strong>Check-in <?= e($C['times']['checkin']) ?></strong>Check-out <?= e($C['times']['checkout']) ?></p>
     <p><span class="eyebrow">Nach der Buchung</span><strong>Bestätigung in 24 Std.</strong>Nicht kostenfrei stornierbar</p>
-    <p><span class="eyebrow">Fragen?</span><strong><?= mail_link('Kalender E-Mail', 'Schreib uns') ?></strong>Buchbar für <?= e($C['capacity']['label']) ?></p>
+    <p><span class="eyebrow">Fragen?</span><strong><?= wa_link('Kalender WhatsApp', 'WhatsApp') ?> · <?= mail_link('Kalender E-Mail', 'E-Mail') ?></strong>Buchbar für <?= e($C['capacity']['label']) ?></p>
   </div>
   <div class="booking__frame" data-smoobu
        data-script="<?= e($sm['script']) ?>" data-base="<?= e($sm['base']) ?>"

@@ -106,6 +106,18 @@ function mail_link(string $label, ?string $text = null, string $class = ''): str
     );
 }
 
+/** WhatsApp-Link mit Tracking (Nutzer 25.11.2026). Nummer aus $C['contact']['whatsapp'], wird nicht als Text angezeigt. */
+function wa_link(string $label, string $text = 'Per WhatsApp', string $class = ''): string
+{
+    global $C;
+    if (empty($C['contact']['whatsapp'])) return '';
+    return sprintf(
+        '<a%s href="https://wa.me/%s" target="_blank" rel="noopener" data-track="Contact" data-label="%s">%s</a>',
+        $class !== '' ? ' class="' . e($class) . '"' : '',
+        e($C['contact']['whatsapp']), e($label), $text
+    );
+}
+
 /** Buchungs-Button mit Tracking. Überall gleicher Text ($C['book_label']) und gleiche Optik (.btn--book).
  *  $trackLabel = Herkunft fürs Tracking, $href = Ziel, $extra = zusätzliche Klassen (z. B. 'btn--sm'),
  *  $attrs = zusätzliche Attribute (z. B. target für den Smoobu-Fallback). */

@@ -88,12 +88,13 @@ page_start([
 </section>
 
 <section class="sec sec--alt" id="faq">
-  <div class="wrap split">
-    <div>
-      <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
-      <p class="muted">Noch eine Frage offen? Schreib uns: <?= mail_link('FAQ E-Mail', null, 'link-u') ?></p>
-    </div>
+  <div class="wrap">
+    <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
+    <?php /* Gruppen nebeneinander, damit die Liste nicht so hoch wird (Nutzer 25.11.2026) */ ?>
     <?php part('faq', ['groups' => $C['faq_groups']]); ?>
+    <p class="faq__contact">Noch eine Frage offen?
+      <?= wa_link('FAQ WhatsApp', 'Per WhatsApp', 'btn btn--line') ?>
+      <?= mail_link('FAQ E-Mail', 'Per E-Mail', 'btn btn--line') ?></p>
   </div>
 </section>
 

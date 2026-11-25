@@ -294,17 +294,21 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .step p { color: var(--ink-soft); margin: 0; }
 
 /* ---------- FAQ ---------- */
-.faq { display: grid; gap: 8px; }
-.faq__group { margin: 1.4em 0 .2em; }
-.faq__group:first-child { margin-top: 0; }
+/* Kompakte FAQ (Nutzer 25.11.2026: Boxen kleiner, Liste weniger hoch). Gruppen ab 900 px nebeneinander. */
+.faq { display: grid; gap: 6px; }
+.faq__col { display: grid; gap: 6px; align-content: start; }
+.faq--groups { gap: 22px; }
+@media (min-width: 900px) { .faq--groups { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+.faq__group { margin: 0 0 .1em; }
 .faq__item { background: #fff; border-radius: var(--r-s); }
 .sec:not(.sec--alt):not(.sec--lilac) .faq__item { background: var(--bg-alt); }
-.faq__item summary { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 18px 22px; cursor: pointer; list-style: none; font-weight: 700; }
+.faq__item summary { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px 14px; cursor: pointer; list-style: none; font-weight: 700; font-size: var(--fs-s); line-height: 1.35; }
 .faq__item summary::-webkit-details-marker { display: none; }
-.faq__item summary .i { transition: transform .3s; color: var(--accent); width: 22px; height: 22px; }
+.faq__item summary .i { transition: transform .3s; color: var(--accent); width: 16px; height: 16px; flex: none; }
 .faq__item[open] summary .i { transform: rotate(45deg); }
-.faq__a { padding: 0 54px 18px 22px; color: var(--ink-soft); }
+.faq__a { padding: 0 14px 12px; color: var(--ink-soft); font-size: var(--fs-s); }
 .faq__a p { margin: 0; }
+.faq__contact { margin-top: 1.6em; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 
 /* ---------- Anfahrt ---------- */
 .loc__addr { display: flex; gap: 16px; font-size: var(--fs-3); line-height: 1.45; }
