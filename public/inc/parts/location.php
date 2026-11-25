@@ -7,8 +7,8 @@ $a = $C['address']; ?>
       <div class="loc">
         <p class="loc__addr"><?= icon('pin') ?><span>WhirlStudio Hamburg<br><?= e($a['street']) ?><br><?= e($a['zip'] . ' ' . $a['city']) ?></span></p>
         <p class="muted"><?= e($a['nearby']) ?></p>
-        <p class="muted"><strong>U-Bahn:</strong> <?= e($C['faq']['anreise']['a']) ?></p>
-        <p class="muted"><strong>Parken:</strong> <?= e($C['faq']['parken']['a']) ?></p>
+        <p class="muted"><strong>U-Bahn:</strong> <?= e($a['transit']) ?></p>
+        <p class="muted"><strong>Parken:</strong> <?= e($a['parking']) ?></p>
         <p><a class="btn btn--line" href="<?= e($a['maps']) ?>" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
       </div>
     </div>

@@ -93,7 +93,7 @@ page_start([
       <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
       <p class="muted">Noch eine Frage offen? Schreib uns: <?= mail_link('FAQ E-Mail', null, 'link-u') ?></p>
     </div>
-    <?php part('faq', ['keys' => ['personen', 'inklusive', 'getraenke', 'deko', 'ankunft', 'zahlung', 'storno', 'fruehstueck', 'hygiene', 'party', 'parken', 'anreise', 'hunde', 'alter']]); ?>
+    <?php part('faq', ['groups' => $C['faq_groups']]); ?>
   </div>
 </section>
 

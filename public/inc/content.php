@@ -27,6 +27,8 @@ return [
         'headline' => 'Mitten in Hamburg – in Alsternähe',
         'nearby' => 'Beide Studios sind im Souterrain. Restaurants, Cafés, Kiosk, Bäcker und das Szeneviertel „Lange Reihe“ sowie die Außenalster sind fußläufig erreichbar.',
         // Statischer Kartenausschnitt (OpenStreetMap-Kacheln, lokal gespeichert, kein externer Dienst). Kundenwunsch 24.11.2026
+        'transit' => 'U1 Lübecker Straße oder U3 Uhlandstraße, jeweils ca. 5 Minuten zu Fuß.', // Kundenfeedback 24.11.2026
+        'parking' => 'Keine eigenen Parkplätze am Haus. Kostenpflichtige öffentliche Parkplätze direkt an der Straße.',
         'map'     => 'studios-karte',
         'map_alt' => 'Kartenausschnitt Hamburg: WhirlStudio am Mühlendamm 47 zwischen Außenalster, Lange Reihe und den U-Bahn-Stationen Uhlandstraße und Lübecker Straße',
         'map_credit' => '© OpenStreetMap-Mitwirkende',
@@ -332,23 +334,27 @@ return [
         ['title' => 'Ankommen & genießen', 'text' => 'Schlüsselübergabe und Einweisung erfolgen vor Ort durch einen Mitarbeiter von WhirlStudio.'],
     ],
 
+    // FAQ gekürzt und zusammengefasst (Nutzer 25.11.2026: „zu viele und zu lang“). Inhalte unverändert, nur knapper.
+    // Getränke + Deko → 'mitbringen', Hunde + Alter → 'regeln', Parken + U-Bahn → 'anfahrt'. Lange Fassungen stehen in den AGB.
+    // Kundenfeedback 24.11.2026: bis 8 Personen, Ankunft per WhatsApp, Feiern erlaubt (nicht laut), Parken, U-Bahn.
     'faq' => [
-        // FAQ-Änderungen „personen“, „ankunft“, „party“, „parken“, „anreise“: Kundenfeedback 24.11.2026
-        'personen'    => ['q' => 'Für wie viele Personen kann ich buchen?', 'a' => 'Beide Studios sind für bis zu 8 Personen buchbar. Es gibt Preise für 2 Personen und für bis zu 8 Personen – alle Preise findet ihr unter „Preise“.'],
-        'fruehstueck' => ['q' => 'Ist Frühstück inklusive?', 'a' => 'Nein. Im Übernachtungspreis ist kein Frühstück inbegriffen, und es kann auch nicht extra gebucht werden. In fußläufiger Umgebung gibt es Restaurants und Cafés – euer Gästebetreuer berät euch gerne.'],
-        'ankunft'     => ['q' => 'Wie läuft die Ankunft?', 'a' => 'Check-in ist von 17 bis 22 Uhr, Check-out bis 10 Uhr am Folgetag. An- und Abreisetag gelten als ein Tag. Alles Weitere zur Ankunft klären wir per WhatsApp: Bitte teilt uns einen Tag vorher eure Ankunftszeit mit. Kommt es am Anreisetag zu Verzögerungen, gebt uns bitte ebenfalls kurz Bescheid. Beim Check-in legen alle Gäste gemeinsam ihren Personalausweis vor. Danach gibt es eine kurze Einweisung und den Schlüssel. Auf Wunsch ist auch eine Anreise ohne persönlichen Check-in möglich.'],
-        'zahlung'     => ['q' => 'Wie bezahle ich?', 'a' => 'Nach der Buchung erhaltet ihr innerhalb von 24 Stunden eine Buchungsbestätigung und die Rechnung per E-Mail. Die Rechnung ist kurzfristig zu begleichen. Barzahlungen werden nicht akzeptiert.'], // TODO: Zahlungsarten
+        'personen'    => ['q' => 'Für wie viele Personen?', 'a' => 'Bis zu 8 Personen. Es gibt Preise für 2 Personen und für bis zu 8 Personen.'],
+        'inklusive'   => ['q' => 'Was ist im Preis inklusive?', 'a' => 'Whirlpool, Handtücher, Bettwäsche, Kaffee, Tee und die Endreinigung. Inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+        'zahlung'     => ['q' => 'Wie bezahle ich?', 'a' => 'Bestätigung und Rechnung kommen innerhalb von 24 Stunden per E-Mail. Barzahlung ist nicht möglich.'], // TODO: Zahlungsarten
         'storno'      => ['q' => 'Kann ich stornieren?', 'a' => 'Buchungen sind nicht kostenfrei stornierbar (AGB § 4).'],
-        'inklusive'   => ['q' => 'Was ist im Preis inklusive?', 'a' => 'Die Nutzung des Whirlpools, Handtücher und Bettwäsche, Kaffee und Tee sowie die normale Endreinigung. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
-        'getraenke'   => ['q' => 'Dürfen wir eigene Getränke mitbringen?', 'a' => 'Ja. Es gibt keine Getränkekarte und keine Getränkepauschale. Gläser, Geschirr und eine Kaffeemaschine sind vorhanden.'],
-        'deko'        => ['q' => 'Dürfen wir dekorieren?', 'a' => 'Ja, dekoriert gern nach euren Wünschen. Bitte gebt nichts ins Whirlpool-Wasser – also auch keine Rosenblätter.'],
-        'reinigung'   => ['q' => 'Was gilt bei der Endreinigung?', 'a' => 'Die normale Endreinigung ist im Übernachtungspreis inbegriffen. Bitte hinterlasst insbesondere die Küche und den Whirlpool in einem ordentlichen Zustand. Bei Verschmutzungen über das normale Maß hinaus berechnen wir pro Reinigungsstunde 50 € sowie die anfallenden Kosten externer Dienstleister. Entstehende Mietausfälle stellen wir zu 100 % in Rechnung, zuzüglich der Kosten einer externen Unterbringung der Folgegäste sowie aller weiteren Kosten. Zusätzlich erheben wir eine Bearbeitungspauschale von 100 €. Mehr dazu in den AGB.'],
-        'hygiene'     => ['q' => 'Wie sauber ist der Whirlpool?', 'a' => 'Für jede neue Buchung wird der Whirlpool aufwendig desinfiziert und neu mit Frischwasser befüllt. Bitte vor der Nutzung duschen und keine Zusätze wie Shampoo, Badezusätze oder Rosenblätter ins Wasser geben.'],
-        'hunde'       => ['q' => 'Dürfen Hunde mit?', 'a' => 'Nein. Das Mitbringen von Hunden oder anderen Haustieren ist nicht gestattet.'],
-        'party'       => ['q' => 'Dürfen wir Besuch haben oder feiern?', 'a' => 'Feiern ist ausdrücklich erlaubt – nur bitte nicht laut. Nehmt Rücksicht auf die Nachbarn und haltet die Ruhezeiten ein. Die Studios betreten dürfen nur die in der Buchung angegebenen Gäste (bis zu 8 Personen).'],
-        'alter'       => ['q' => 'Ab welchem Alter kann ich buchen?', 'a' => 'Wir akzeptieren Gäste ab 18 Jahren.'],
-        'parken'      => ['q' => 'Wo kann ich parken?', 'a' => 'Wir haben keine eigenen Parkplätze am Haus. Kostenpflichtige öffentliche Parkplätze findet ihr direkt an der Straße.'],
-        'anreise'     => ['q' => 'Ist die Anreise per U-Bahn möglich?', 'a' => 'Ja. Beide Studios sind von zwei U-Bahn-Stationen fußläufig in ca. 5 Minuten erreichbar: U1 Lübecker Straße und U3 Uhlandstraße.'],
+        'ankunft'     => ['q' => 'Wie läuft die Ankunft?', 'a' => 'Check-in 17–22 Uhr, Check-out bis 10 Uhr. Eure Ankunftszeit schickt ihr uns einen Tag vorher per WhatsApp. Vor Ort zeigen alle Gäste ihren Ausweis, dann gibt es Schlüssel und kurze Einweisung – auf Wunsch auch ohne persönlichen Check-in.'],
+        'anfahrt'     => ['q' => 'Wie kommen wir hin? Gibt es Parkplätze?', 'a' => 'U1 Lübecker Straße oder U3 Uhlandstraße, jeweils ca. 5 Minuten zu Fuß. Eigene Parkplätze gibt es nicht, aber kostenpflichtige öffentliche Parkplätze direkt an der Straße.'],
+        'mitbringen'  => ['q' => 'Dürfen wir Getränke und Deko mitbringen?', 'a' => 'Ja, beides. Keine Getränkepauschale, Gläser und Geschirr sind da. Nur ins Whirlpool-Wasser bitte nichts geben – auch keine Rosenblätter.'],
+        'party'       => ['q' => 'Dürfen wir feiern?', 'a' => 'Ja, feiern ist ausdrücklich erlaubt – nur bitte nicht laut. Ins Studio dürfen nur die gebuchten Gäste.'],
+        'fruehstueck' => ['q' => 'Gibt es Frühstück?', 'a' => 'Nein. Restaurants, Cafés und Bäcker sind aber fußläufig erreichbar.'],
+        'regeln'      => ['q' => 'Altersgrenze und Haustiere?', 'a' => 'Gäste ab 18 Jahren. Hunde und andere Haustiere sind nicht erlaubt.'],
+    ],
+
+    // FAQ-Gruppen auf der Startseite (Nutzer 25.11.2026: übersichtlicher)
+    'faq_groups' => [
+        'Buchen & Preise'    => ['personen', 'inklusive', 'zahlung', 'storno'],
+        'Ankunft & Anfahrt'  => ['ankunft', 'anfahrt'],
+        'Im Studio'          => ['mitbringen', 'party', 'fruehstueck', 'regeln'],
     ],
 
     // Landingpage: Überschrift je Anzeige über ?anlass=… TODO: Kunde gibt Texte frei.

@@ -80,7 +80,7 @@ page_start([
 <section class="sec">
   <div class="wrap split">
     <?php part('head', ['title' => 'FAQ', 'text' => 'Kurz beantwortet']); ?>
-    <?php part('faq', ['keys' => ['personen', 'ankunft', 'inklusive', 'getraenke', 'party', 'parken', 'anreise', 'storno']]); ?>
+    <?php part('faq', ['keys' => ['personen', 'inklusive', 'ankunft', 'anfahrt', 'mitbringen', 'party', 'storno']]); ?>
   </div>
 </section>
 

@@ -294,7 +294,9 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .step p { color: var(--ink-soft); margin: 0; }
 
 /* ---------- FAQ ---------- */
-.faq { display: grid; gap: 10px; }
+.faq { display: grid; gap: 8px; }
+.faq__group { margin: 1.4em 0 .2em; }
+.faq__group:first-child { margin-top: 0; }
 .faq__item { background: #fff; border-radius: var(--r-s); }
 .sec:not(.sec--alt):not(.sec--lilac) .faq__item { background: var(--bg-alt); }
 .faq__item summary { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 18px 22px; cursor: pointer; list-style: none; font-weight: 700; }
