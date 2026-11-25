@@ -109,4 +109,9 @@ return [
   'paare-silhouette' => [[800,533,'paare-silhouette-800.webp'], [1400,933,'paare-silhouette-1400.webp'], [2200,1467,'paare-silhouette-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
   'paare-geburtstag' => [[800,533,'paare-geburtstag-800.webp'], [1400,933,'paare-geburtstag-1400.webp'], [2200,1467,'paare-geburtstag-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
   'gruppen-whirlpool' => [[800,533,'gruppen-whirlpool-800.webp'], [1400,933,'gruppen-whirlpool-1400.webp'], [2200,1467,'gruppen-whirlpool-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  // Ersatz für die drei Bilder oben auf der Startseite (Kundenfeedback 24.11.2026 „3 Bilder hässlich“, Fotos vom Nutzer 25.11.2026)
+  'hero-drag' => [[800,533,'hero-drag-800.webp'], [1400,933,'hero-drag-1400.webp'], [2200,1467,'hero-drag-2200.webp']],
+  'hero-drag-m' => [[800,1333,'hero-drag-m-800.webp'], [1400,2333,'hero-drag-m-1400.webp']],
+  'intro-drag-pool' => [[800,1200,'intro-drag-pool-800.webp'], [1400,2100,'intro-drag-pool-1400.webp']],
+  'intro-schlafzimmer' => [[800,600,'intro-schlafzimmer-800.webp'], [1400,1050,'intro-schlafzimmer-1400.webp']],
 ];
