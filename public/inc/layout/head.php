@@ -9,8 +9,8 @@ $canonical = SITE_URL . ($meta['path'] ?? '/');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($meta['title']) ?></title>
 <meta name="description" content="<?= e($meta['description']) ?>">
-<?php if (STAGING): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
-<link rel="canonical" href="<?= e($canonical) ?>">
+<?php if (STAGING || !empty($meta['noindex'])): ?><meta name="robots" content="noindex<?= STAGING ? ', nofollow' : '' ?>"><?php endif; ?>
+<?php if (empty($meta['noindex'])): ?><link rel="canonical" href="<?= e($canonical) ?>"><?php endif; ?>
 <meta property="og:type" content="website">
 <meta property="og:title" content="<?= e($meta['title']) ?>">
 <meta property="og:description" content="<?= e($meta['description']) ?>">
@@ -28,6 +28,9 @@ $canonical = SITE_URL . ($meta['path'] ?? '/');
     '@type' => 'LodgingBusiness',
     'name' => 'WhirlStudio Hamburg',
     'url' => SITE_URL,
+    'image' => SITE_URL . '/img/' . $GLOBALS['IMG'][$C['hero']['image']][1][2],
+    'hasMap' => $C['address']['maps'],
+    'geo' => ['@type' => 'GeoCoordinates', 'latitude' => 53.5628, 'longitude' => 10.0245],
     'email' => $C['contact']['email'],
     'address' => [
         '@type' => 'PostalAddress',

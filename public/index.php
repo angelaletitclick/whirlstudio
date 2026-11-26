@@ -7,6 +7,7 @@ page_start([
     'title' => 'WhirlStudio Hamburg – Übernachtung mit eigenem Whirlpool',
     'description' => 'Zwei Studios mit eigenem Whirlpool mitten in Hamburg: PRETTY & VIBE. Für Pärchen, Mädelsabende und Gruppen, ' . $C['capacity']['label'] . '. Ab ' . $C['prices']['from'] . ' € pro Nacht. Check-in ' . $C['times']['checkin'] . '.',
     'path' => '/',
+    'og' => $IMG[$h['image']][1][2],
 ]);
 ?>
 

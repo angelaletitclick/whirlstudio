@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /inc/
+
+Sitemap: https://www.whirlstudio.de/sitemap.xml
