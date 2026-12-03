@@ -34,6 +34,13 @@ RewriteRule ^ / [L,R=301]
 RewriteCond %{THE_REQUEST} \s/+(buchen|impressum|datenschutz|agb)\.php[\s?] [NC]
 RewriteRule ^ /%1 [L,R=301]
 
+# --- Sprachen: /en/, /tr/, /ru/ (Nutzer 03.12.2026). bootstrap.php liest die Sprache aus der Adresse ---
+RewriteRule ^(en|tr|ru)$ /$1/ [L,R=301]
+RewriteRule ^(en|tr|ru)/$ index.php [L]
+RewriteRule ^(en|tr|ru)/(pretty|vibe)/?$ studio.php?s=$2 [QSA,L]
+RewriteRule ^(en|tr|ru)/(paare|gruppen)/?$ zielgruppe.php?z=$2 [QSA,L]
+RewriteRule ^(en|tr|ru)/(buchen|impressum|datenschutz|agb)/?$ $2.php [QSA,L]
+
 # --- saubere URLs ---
 RewriteRule ^(pretty|vibe)/?$ studio.php?s=$1 [QSA,L]
 RewriteRule ^(paare|gruppen)/?$ zielgruppe.php?z=$1 [QSA,L]

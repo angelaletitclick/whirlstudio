@@ -13,4 +13,8 @@
 <?php endforeach; ?>
 </div>
 <?php endforeach; ?>
-<p class="prices__note">Alle Preise <?= e($P['note']) ?>. Buchbar für <?= e($C['capacity']['label']) ?>. Kein Frühstück. Fragen? <?= wa_link('Preise WhatsApp', 'Per WhatsApp', 'link-u') ?> oder <?= mail_link('Preise E-Mail', null, 'link-u') ?></p>
+<p class="prices__note"><?= th('prices_note', [
+    'note' => e($P['note']), 'capacity' => e($C['capacity']['label']),
+    'wa' => wa_link('Preise WhatsApp', e(t('via_wa')), 'link-u'),
+    'mail' => mail_link('Preise E-Mail', null, 'link-u'),
+]) ?></p>

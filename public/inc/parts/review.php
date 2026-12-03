@@ -3,6 +3,9 @@
   <span class="review__score"><?= e($r['score']) ?></span>
   <span class="review__txt">
     <span class="review__stars"><?= str_repeat(icon('star'), 5) ?></span>
-    <span><strong><?= e($r['label']) ?></strong> auf <?= e($r['source']) ?> · <?= (int) $r['count'] ?> Bewertungen<?= !empty($studio) ? ' · Studio ' . e($studio) : '' ?> · Stand <?= e($r['date']) ?></span>
+    <span><?= th('review_meta', [
+      'label' => '<strong>' . e($r['label']) . '</strong>', 'source' => e($r['source']), 'n' => (string) (int) $r['count'],
+      'studio' => !empty($studio) ? ' · ' . e(t('studio')) . ' ' . e($studio) : '', 'date' => e($r['date']),
+    ]) ?></span>
   </span>
 </a>

@@ -1,4 +1,4 @@
-<?php /** FAQ als Akkordeon. $keys? = Auswahl an FAQ-Schlüsseln, $groups? = ['Überschrift' => [Schlüssel, ...]] (Startseite, Nutzer 25.11.2026: Gruppen nebeneinander) */
+<?php /** FAQ als Akkordeon. $keys? = Auswahl an FAQ-Schlüsseln, $groups? = [ui-Schlüssel der Überschrift => [Schlüssel, ...]] (Startseite, Nutzer 25.11.2026: Gruppen nebeneinander) */
 $grouped = !empty($groups);
 $groups = $groups ?? ['' => $keys ?? array_keys($C['faq'])];
 $all = [];
@@ -6,7 +6,7 @@ $all = [];
 <div class="faq<?= $grouped ? ' faq--groups' : '' ?>">
 <?php foreach ($groups as $title => $ks): ?>
   <div class="faq__col">
-  <?php if ($title !== ''): ?><p class="faq__group eyebrow"><?= e($title) ?></p><?php endif; ?>
+  <?php if ($title !== ''): ?><p class="faq__group eyebrow"><?= e(t($title)) ?></p><?php endif; ?>
   <?php foreach ($ks as $k): if (!isset($C['faq'][$k])) continue; $f = $all[] = $C['faq'][$k]; ?>
   <details class="faq__item">
     <summary><span><?= e($f['q']) ?></span><?= icon('plus') ?></summary>

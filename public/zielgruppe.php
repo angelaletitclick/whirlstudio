@@ -9,18 +9,22 @@ if (!is_string($slug) || !isset($C['audiences'][$slug])) {
     exit;
 }
 $au = $C['audiences'][$slug];
+$auDe = $C_DE['audiences'][$slug]; // für Tracking-Labels (bleiben deutsch, egal welche Sprache)
 $bookHref = '/buchen?anlass=' . $au['landing'] . '#kalender';
 
-// "Warum WhirlStudio": die Liste 'auszeit' aus content.php, die Punkte der Zielgruppe ('first') vorn und groß
-$rank = fn(array $it) => ($i = array_search($it['title'], $au['first'], true)) === false ? 99 : $i;
-$items = $C['auszeit']['items'];
-usort($items, fn($x, $y) => $rank($x) <=> $rank($y));
+// "Warum WhirlStudio": die Liste 'auszeit' aus content.php, die Punkte der Zielgruppe ('first') vorn und groß.
+// Sortiert wird über die deutschen Titel, damit es in jeder Sprache gleich ist.
+$deItems = $C_DE['auszeit']['items'];
+$rank = fn(int $k) => ($i = array_search($deItems[$k]['title'], $auDe['first'], true)) === false ? 99 + $k : $i;
+$keys = array_keys($C['auszeit']['items']);
+usort($keys, fn($x, $y) => $rank($x) <=> $rank($y));
+$items = array_map(fn($k) => $C['auszeit']['items'][$k], $keys);
 
 page_start([
     'title' => $au['title'] . ' | WhirlStudio Hamburg',
-    'description' => $au['lead'] . ' Ab ' . $C['prices']['from'] . ' € pro Nacht, Check-in ' . $C['times']['checkin'] . '.',
+    'description' => t('aud_desc', ['lead' => $au['lead'], 'price' => eur($C['prices']['from']), 'checkin' => $C['times']['checkin']]),
     'path' => '/' . $slug,
-    'view' => $au['eyebrow'],
+    'view' => $auDe['eyebrow'],
     'og' => $IMG[$au['hero']][1][2],
 ]);
 ?>
@@ -32,12 +36,12 @@ page_start([
     <h1 class="h1"><?= hl($au['title']) ?></h1>
     <?= hero_lead($au['hero_lead'] ?? $au['lead'], $au['hero_lead_short'] ?? null) ?>
     <div class="btns">
-      <?= book_btn('Zielgruppe Hero ' . $au['eyebrow'], $bookHref) ?>
-      <a class="btn btn--ghost" href="#studios">Studios ansehen</a>
+      <?= book_btn('Zielgruppe Hero ' . $auDe['eyebrow'], $bookHref) ?>
+      <a class="btn btn--ghost" href="#studios"><?= e(t('see_studios')) ?></a>
     </div>
     <ul class="hero__facts">
-      <li>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</li>
-      <li>ab <?= e(eur($C['prices']['from_group'])) ?> pro Nacht für max. <?= e((string) $C['capacity']['max']) ?> Personen</li>
+      <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
+      <li><?= e(t('from_night_group', ['price' => eur($C['prices']['from_group']), 'max' => $C['capacity']['max']])) ?></li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>
@@ -46,7 +50,7 @@ page_start([
 <section class="sec" id="warum">
   <div class="wrap">
     <?php part('why', [
-        'title' => 'Warum WhirlStudio', 'occasions' => $au['occasions'], 'items' => $items,
+        'title' => t('why_title'), 'occasions' => $au['occasions'], 'items' => $items,
         'image' => $au['why_image'] ?? $au['image'], 'image_alt' => $au['why_image_alt'] ?? $au['image_alt'],
     ]); ?>
   </div>
@@ -65,14 +69,14 @@ page_start([
 
 <section class="sec sec--sun">
   <div class="wrap">
-    <?php part('head', ['title' => 'Preise', 'center' => true]); ?>
+    <?php part('head', ['title' => t('prices'), 'center' => true]); ?>
     <?php part('prices', ['book' => $bookHref]); ?>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap split">
-    <?php part('head', ['title' => 'FAQ', 'text' => 'Kurz beantwortet']); ?>
+    <?php part('head', ['title' => t('faq'), 'text' => t('faq_short')]); ?>
     <?php part('faq', ['keys' => $au['faq']]); ?>
   </div>
 </section>

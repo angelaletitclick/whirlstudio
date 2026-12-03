@@ -15,8 +15,23 @@ const DESIGNS = [
 const DESIGNS_ED = [];
 const DEFAULT_DESIGN = 'bunt';
 
-$C   = require __DIR__ . '/content.php';
-$IMG = require __DIR__ . '/images.php';
+/* ---------- Sprachen (Nutzer 03.12.2026) ----------
+   Deutsch ohne Präfix, die anderen unter /en/, /tr/, /ru/ (Regeln in .htaccess und tools/router.php).
+   Deutsch ist die Quelle (content.php); inc/lang/<code>.php überschreibt nur die Texte. */
+const LANGS = [
+    'de' => ['name' => 'Deutsch', 'short' => 'DE', 'locale' => 'de_DE', 'flag' => 'de'],
+    'en' => ['name' => 'English', 'short' => 'EN', 'locale' => 'en_GB', 'flag' => 'gb'],
+    'tr' => ['name' => 'Türkçe',  'short' => 'TR', 'locale' => 'tr_TR', 'flag' => 'tr'],
+    'ru' => ['name' => 'Русский', 'short' => 'RU', 'locale' => 'ru_RU', 'flag' => 'ru'],
+];
+$REQ_PATH = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+$LANG = preg_match('#^/(en|tr|ru)(?:/|$)#', $REQ_PATH, $m) ? $m[1] : 'de';
+// Pfad ohne Sprachpräfix, z. B. /en/pretty → /pretty
+$BASE_PATH = $LANG === 'de' ? $REQ_PATH : (substr($REQ_PATH, 3) ?: '/');
+
+$C_DE = require __DIR__ . '/content.php';
+$C    = $LANG === 'de' ? $C_DE : array_replace_recursive($C_DE, require __DIR__ . '/lang/' . $LANG . '.php');
+$IMG  = require __DIR__ . '/images.php';
 
 /* ---------- Design-Variante (nur Test) ---------- */
 $design = DEFAULT_DESIGN;
@@ -61,7 +76,97 @@ function e(?string $s): string
 
 function eur(int $n): string
 {
-    return number_format($n, 0, ',', '.') . ' €';
+    global $LANG;
+    return $LANG === 'en' ? '€' . number_format($n) : number_format($n, 0, ',', '.') . ' €';
+}
+
+/** Oberflächentext aus $C['ui'] (Deutsch in content.php, Übersetzung in inc/lang/*.php). {name} wird durch $vars ersetzt. Nicht escapt. */
+function t(string $key, array $vars = []): string
+{
+    global $C, $C_DE;
+    $s = $C['ui'][$key] ?? $C_DE['ui'][$key] ?? $key;
+    return $vars ? strtr($s, array_combine(array_map(fn($k) => '{' . $k . '}', array_keys($vars)), array_map('strval', $vars))) : $s;
+}
+
+/** Oberflächentext in einer bestimmten Sprache (Sprachwahl-Dialog) */
+function t_in(string $lang, string $key): string
+{
+    global $C_DE;
+    static $ui = [];
+    $ui[$lang] ??= $lang === 'de' ? $C_DE['ui'] : (require __DIR__ . '/lang/' . $lang . '.php')['ui'] ?? [];
+    return $ui[$lang][$key] ?? $C_DE['ui'][$key] ?? $key;
+}
+
+/** Wie t(), aber escapt; $html setzt fertiges HTML für {name} ein (z. B. Links). */
+function th(string $key, array $html = []): string
+{
+    $s = e(t($key));
+    return $html ? strtr($s, array_combine(array_map(fn($k) => '{' . $k . '}', array_keys($html)), array_values($html))) : $s;
+}
+
+/** Interner Link in der aktuellen Sprache: url('/pretty') → /en/pretty */
+function url(string $path): string
+{
+    global $LANG;
+    if ($LANG === 'de' || !str_starts_with($path, '/') || str_starts_with($path, '//')) return $path;
+    // Schon mit Sprachpräfix (z. B. doppelt über book_btn) – nicht nochmal davorsetzen (sonst /en/en/buchen = 404)
+    if ($path === '/' . $LANG || str_starts_with($path, '/' . $LANG . '/')) return $path;
+    return '/' . $LANG . ($path === '/' ? '/' : $path);
+}
+
+/** Dieselbe Seite in Sprache $lang. $path = Pfad ohne Präfix (Standard: aktuelle Seite inkl. Query). */
+function lang_url(string $lang, ?string $path = null): string
+{
+    global $BASE_PATH;
+    if ($path === null) {
+        $q = $_SERVER['QUERY_STRING'] ?? '';
+        // Interne Parameter aus den Rewrite-Regeln nicht mitnehmen
+        parse_str($q, $qs);
+        unset($qs['s'], $qs['z']);
+        $path = $BASE_PATH . ($qs ? '?' . http_build_query($qs) : '');
+    }
+    return $lang === 'de' ? $path : '/' . $lang . ($path === '/' ? '/' : $path);
+}
+
+/** Raumname (Bildunterschriften) übersetzen; Deutsch ist der Schlüssel. */
+function room(string $de): string
+{
+    global $C;
+    return $C['rooms'][$de] ?? $de;
+}
+
+/** Credit eines Bildes als Text (Instagram-Handle, z. B. „@juliawondershow“) oder '' (Liste in $C['credits']) */
+function credit(string $img): string
+{
+    global $C;
+    foreach ($C['credits'] ?? [] as $c) {
+        if (in_array($img, $c['images'], true)) return $c['name'];
+    }
+    return '';
+}
+
+/** Instagram-Link eines Bildes (aus $C['credits']) oder '' */
+function credit_url(string $img): string
+{
+    global $C;
+    foreach ($C['credits'] ?? [] as $c) {
+        if (in_array($img, $c['images'], true)) return $c['url'];
+    }
+    return '';
+}
+
+/** Credit als Link in neuem Tab (Nutzer 03.12.2026), z. B. in Bildunterschriften */
+function credit_link(string $img): string
+{
+    $name = credit($img);
+    if ($name === '') return '';
+    return '<a class="credit" href="' . e(credit_url($img)) . '" target="_blank" rel="noopener">' . e($name) . '</a>';
+}
+
+/** Flagge als Bild (assets/flags/*.svg, 3:2) */
+function flag(string $lang): string
+{
+    return '<img class="flag" src="/assets/flags/' . e(LANGS[$lang]['flag']) . '.svg" alt="" width="24" height="16">';
 }
 
 function asset(string $path): string
@@ -130,7 +235,7 @@ function book_btn(string $trackLabel, string $href = '/buchen#kalender', string 
     }
     return sprintf(
         '<a class="btn btn--book%s" href="%s" data-track="InitiateCheckout" data-label="%s"%s>%s</a>',
-        $extra !== '' ? ' ' . e($extra) : '', e($href), e($trackLabel), $more, e($C['book_label'])
+        $extra !== '' ? ' ' . e($extra) : '', e(url($href)), e($trackLabel), $more, e($C['book_label'])
     );
 }
 
@@ -147,6 +252,8 @@ function icon(string $name): string
         'prev'  => '<path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
         'next'  => '<path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
         'play'  => '<path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/>',
+        'insta' => '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/>',
+        'web'   => '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="3.6" ry="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 12h17" fill="none" stroke="currentColor" stroke-width="1.6"/>',
         'menu'  => '<path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.4"/>',
     ];
     return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' . ($p[$name] ?? '') . '</svg>';
@@ -155,19 +262,19 @@ function icon(string $name): string
 /** Seitenrahmen */
 function page_start(array $meta): void
 {
-    global $C, $design;
+    global $C, $design, $LANG;
     require __DIR__ . '/layout/head.php';
 }
 
 function page_end(array $meta = []): void
 {
-    global $C, $design;
+    global $C, $design, $LANG;
     require __DIR__ . '/layout/foot.php';
 }
 
 function part(string $name, array $vars = []): void
 {
-    global $C;
+    global $C, $C_DE, $LANG;
     extract($vars, EXTR_SKIP);
     require __DIR__ . '/parts/' . $name . '.php';
 }
@@ -176,11 +283,15 @@ function part(string $name, array $vars = []): void
  *  jeweils mit vorangestelltem „privat…/eigen…“, falls vorhanden. Gibt fertiges, escaptes HTML zurück. */
 function hl(?string $s): string
 {
-    return preg_replace(
-        '/(?<![\p{L}-])((?:privat|eigen)(?:e[mnrs]?)?\s+)?(Whirlpool|Spa)(?![\p{L}-])/iu',
-        '<mark class="hl">$0</mark>',
-        e($s)
-    );
+    global $LANG;
+    // Je Sprache dieselben Begriffe (Whirlpool/Jakuzi/Джакузи, Spa), mit „privat/eigen“ davor, falls vorhanden
+    $re = [
+        'de' => '/(?<![\p{L}-])((?:privat|eigen)(?:e[mnrs]?)?\s+)?(Whirlpool|Spa)(?![\p{L}-])/iu',
+        'en' => '/(?<![\p{L}-])((?:private|own)\s+)?(whirlpool|spa)(?![\p{L}-])/iu',
+        'tr' => '/(?<![\p{L}-])((?:özel|kendi)\s+)?(jakuzi\p{L}*|spa)(?![\p{L}-])/iu',
+        'ru' => '/(?<![\p{L}-])((?:собственн|личн|приватн|частн)\p{L}*\s+)?(джакузи|спа)(?!\p{L})/iu',
+    ];
+    return preg_replace($re[$LANG] ?? $re['de'], '<mark class="hl">$0</mark>', e($s));
 }
 
 /** Hero-Untertitel: höchstens zwei Zeilen. Auf schmalen Bildschirmen die Kurzfassung ($short), falls vorhanden. */

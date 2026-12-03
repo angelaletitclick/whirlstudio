@@ -9,14 +9,14 @@ if (!$r['items']) return; ?>
     <div class="reels__grid">
       <?php foreach ($r['items'] as $url): ?>
       <div class="reels__item" data-reel="<?= e($url) ?>">
-        <a class="reels__ph" href="<?= e($url) ?>" target="_blank" rel="noopener"><?= icon('play') ?><span>Reel auf Instagram ansehen</span></a>
+        <a class="reels__ph" href="<?= e($url) ?>" target="_blank" rel="noopener"><?= icon('play') ?><span><?= e(t('reel_view')) ?></span></a>
       </div>
       <?php endforeach; ?>
     </div>
     <div class="reels__gate" data-reels-gate>
-      <p>Die Reels werden von Instagram (Meta) bereitgestellt. Beim Anzeigen werden Daten wie eure IP-Adresse an Meta übertragen, auch in die USA. Mehr in der <a href="/datenschutz#instagram">Datenschutzerklärung</a>.</p>
-      <p><button type="button" class="btn btn--line" data-reels-load>Reels anzeigen</button>
-        <?php if ($r['profile']): ?><a class="btn btn--ghost" href="<?= e($r['profile']) ?>" target="_blank" rel="noopener">Zum Instagram-Profil</a><?php endif; ?></p>
+      <p><?= th('reels_gate', ['privacy' => '<a href="' . e(url('/datenschutz')) . '#instagram">' . e(t('consent_privacy')) . '</a>']) ?></p>
+      <p><button type="button" class="btn btn--line" data-reels-load><?= e(t('reels_load')) ?></button>
+        <?php if ($r['profile']): ?><a class="btn btn--ghost" href="<?= e($r['profile']) ?>" target="_blank" rel="noopener"><?= e(t('reels_profile')) ?></a><?php endif; ?></p>
     </div>
   </div>
 </section>

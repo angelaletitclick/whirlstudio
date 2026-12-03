@@ -98,6 +98,45 @@ return [
     ],
 
     // Trust-Element im Footer: verweist auf die Booking.com-Bewertung von PRETTY (studios.pretty.review)
+    // Credits (Nutzer 03.12.2026): In Bildunterschriften nur der Handle als Text, verlinkt (neuer Tab) im Footer unter „Instagram“.
+    // 'images' = Bildnamen aus images.php. @juliawondershow ist die Person auf den Party-Fotos (Nutzer 03.12.2026).
+    'credits' => [
+        'juliawondershow' => [
+            'name'   => '@juliawondershow',
+            'url'    => 'https://www.instagram.com/juliawondershow/',
+            'images' => ['hero-party', 'hero-party-m', 'party-thron'],
+        ],
+    ],
+
+    // Gästebewertungen (Nutzer 03.12.2026). Nur echte Bewertungen mit Quelle eintragen, wörtlich, nichts erfinden.
+    // Eintrag: ['text' => '…', 'name' => 'Vorname', 'source' => 'Booking.com', 'date' => 'MM/JJJJ', 'studio' => 'PRETTY'|'VIBE'|'', 'url' => ''].
+    // Übersetzungen in inc/lang/*.php (nur text + translated, gleiche Reihenfolge), mit Hinweis „Übersetzt aus dem Deutschen“. Leer = Abschnitt wird nicht angezeigt.
+    // Quelle (Nutzer 03.12.2026, abgerufen 03.12.2026): Booking PRETTY, Airbnb PRETTY (…1338641255378233219), Airbnb VIBE (…1338914819935334675).
+    // Nur gute Bewertungen ohne Kritik (Nutzer 03.12.2026), nur vollständige Texte, wörtlich (auch Tippfehler). Gekürzte Booking-Auszüge („…“) und Texte ohne Volltext wurden weggelassen.
+    // Booking zeigt kein Datum zu den Auszügen, daher leer. Keine Sterne (Nutzer 03.12.2026). Airbnb „vor 1 Woche“/„vor 3 Tagen“ (Stand 03.12.2026) = 11/2026.
+    'guest_reviews' => [
+        ['text' => 'Wir haben uns bei Tim und in der Unterkunft wirklich sehr wohlgefühlt und absolut nichts zu meckern. Auch die spontane Verlängerung war überhaupt kein Problem, was wir sehr zu schätzen wissen. Wir kommen auf jeden Fall wieder und können die Unterkunft nur weiterempfehlen! 😊',
+         'name' => 'Julia', 'source' => 'Airbnb', 'date' => '11/2026', 'studio' => 'VIBE', 'url' => 'https://www.airbnb.de/rooms/1338914819935334675'],
+        ['text' => 'Sehr große Wohnung, Top eingerichtet, Modern ausgestattet, wir durften auf Anfrage früher anreisen Super angenehm im Whirlpool, Privatsphäre.',
+         'name' => 'Jennifer', 'source' => 'Booking.com', 'date' => '', 'studio' => 'PRETTY', 'url' => 'https://www.booking.com/hotel/de/studio-pretty-hamburg.de.html'],
+        ['text' => 'Top Unterkunft, Dankeschön',
+         'name' => 'Robert', 'source' => 'Airbnb', 'date' => '11/2026', 'studio' => 'VIBE', 'url' => 'https://www.airbnb.de/rooms/1338914819935334675'],
+        ['text' => 'Der Whirlpool war natürlich das Highlight. Einrichtung war auch sehr chic.',
+         'name' => 'Leo', 'source' => 'Booking.com', 'date' => '', 'studio' => 'PRETTY', 'url' => 'https://www.booking.com/hotel/de/studio-pretty-hamburg.de.html'],
+        ['text' => 'Eine tolle Unterkunft, die seines gleichen sucht.',
+         'name' => 'Sven', 'source' => 'Airbnb', 'date' => '10/2025', 'studio' => 'PRETTY', 'url' => 'https://www.airbnb.de/rooms/1338641255378233219'],
+        ['text' => 'Tim ist ein super Gastgeber, wenn es Probleme gab wurden sie super gelöst und man konnte ihn immer erreichen. wir kommen wieder definitiv',
+         'name' => 'Fabian Christoph', 'source' => 'Airbnb', 'date' => '07/2025', 'studio' => 'VIBE', 'url' => 'https://www.airbnb.de/rooms/1338914819935334675'],
+    ],
+
+    // Kooperationen / Partner-Links (Nutzer 03.12.2026). Eintrag: ['name' => '…', 'url' => 'https://…', 'text' => 'kurze Beschreibung'].
+    // Erscheinen im Footer unter „Partner“, öffnen in neuem Tab. Leer = Spalte wird nicht angezeigt.
+    // Stand 03.12.2026 (Nutzer): LIC Media zuerst, dann @juliawondershow. Weitere Partner hier ergänzen.
+    'partners' => [
+        ['name' => 'LIC Media', 'url' => 'https://licmedia.de/', 'text' => ''], // Nutzer 03.12.2026
+        ['name' => '@juliawondershow', 'url' => 'https://www.instagram.com/juliawondershow/', 'text' => ''],
+    ],
+
     'trust' => [
         'title' => 'Auch auf Booking.com',
     ],
@@ -212,11 +251,11 @@ return [
             'hero'    => 'pretty-titel',
             'hero_m'  => 'pretty-titel-m', // Hochformat-Ausschnitt fürs Handy
             'card'    => 'pretty-pool-deko', // vorher pretty-1 (unscharf)
-            // Neu zusammengestellt 23.11.2026 (Nutzer: mehr und bessere Fotos; pretty-1 raus, weil unscharf; pretty-titel zuerst).
+            // Neu zusammengestellt 23.11.2026 (Nutzer: mehr und bessere Fotos; pretty-1 raus, weil unscharf).
+            // 03.12.2026: erstes Bild (= Titelbild) ans Ende verschoben, weil die Fotoreihe jetzt direkt unter dem Titelbild steht (Nutzer). Gilt auch für VIBE.
             // Shooting „LIC…“ in voller Auflösung, dazu Tageslicht-Fotos pretty-2/-4 (alte Website) und ws-45/ws-60.
             // TODO Kunde: bestätigen, dass Massageliege, Bad (ws-45), Küche (ws-60) und Flur zu PRETTY gehören.
             'gallery' => [
-                ['pretty-titel', 'Whirlpool im Studio PRETTY mit Ballons, Kerzen und Spiegelwand', 'Whirlpool'],
                 // Nutzer 23.11.2026: Bild 2, 4 und 11 ersetzt durch LIC08634, LIC08726 und „Whirlstudio (49)“
                 ['pretty-pool-kerze', 'Whirlpool mit blauer Beleuchtung, Kerze und Herzballons im Studio PRETTY', 'Whirlpool'],
                 ['pretty-2', 'Großer Whirlpool mit blauer Beleuchtung im Studio PRETTY', 'Whirlpool'],
@@ -229,6 +268,7 @@ return [
                 ['ws-45', 'Duschbad mit Glasdusche und beleuchtetem Spiegel', 'Duschbad'],
                 ['ws-49', 'Zimmer mit Orchideen, Spiegel und Schreibtisch am Fenster', 'Zimmer'],
                 ['pretty-flur', 'Flur mit Kerzen, Lampen und Ballons', 'Flur'],
+                ['pretty-titel', 'Whirlpool im Studio PRETTY mit Ballons, Kerzen und Spiegelwand', 'Whirlpool'],
             ],
             // [Raum, Detail]
             'features' => [
@@ -241,8 +281,7 @@ return [
                 ['Licht', 'individuelle LED-Beleuchtung, 40 LED-Kerzen'],
                 ['WLAN', ''],
             ],
-            // TODO: url führt nur auf die Bezirksseite Hohenfelde, nicht auf PRETTY. Direkten Booking.com-Link der Unterkunft vom Kunden holen.
-            'review' => ['score' => '9,6', 'label' => 'Exceptional', 'count' => 12, 'source' => 'Booking.com', 'url' => 'https://www.booking.com/district/de/hamburg/hohenfelde.de.html', 'date' => '02.11.2026'],
+            'review' => ['score' => '9,6', 'label' => 'Exceptional', 'count' => 12, 'source' => 'Booking.com', 'url' => 'https://www.booking.com/hotel/de/studio-pretty-hamburg.de.html', 'date' => '03.12.2026'],
         ],
         'vibe' => [
             'slug'    => 'vibe',
@@ -255,7 +294,6 @@ return [
             'hero_m'  => 'vibe-pool-deko-m',
             'card'    => 'vibe-karte', // Studio-Karte Startseite: LIC09014 (Nutzer 23.11.2026), vorher ws-15
             'gallery' => [
-                ['vibe-pool-deko', 'Whirlpool mit Herzballon, Kerzen und Kamin-Bild auf dem TV im Studio VIBE', 'Whirlpool'],
                 ['ws-13', 'Whirlpool mit blauer Beleuchtung im Studio VIBE', 'Whirlpool'],
                 // Nutzer 23.11.2026: Bild 3 und 9 ersetzt durch „Whirlstudio (10)“ und LIC08619, dazu „Whirlstudio (3)“ beim Flur
                 ['ws-10', 'Nahaufnahme der Whirlpool-Düsen mit Nackenkissen und blauem Licht', 'Whirlpool'],
@@ -271,6 +309,7 @@ return [
                 ['ws-21', 'Duschbad mit Glasdusche und blauem Licht', 'Bad'],
                 ['ws-29', 'Flur mit Pop-Art-Bild und Blick in die Räume', 'Flur'],
                 ['ws-03', 'Flur mit Holzboden, Spiegeln und Pflanze', 'Flur'],
+                ['vibe-pool-deko', 'Whirlpool mit Herzballon, Kerzen und Kamin-Bild auf dem TV im Studio VIBE', 'Whirlpool'],
             ],
             'features' => [
                 ['Wohnzimmer', 'XXL-Couch und 65″ TV'],
@@ -281,7 +320,7 @@ return [
                 ['Licht', 'individuelle LED-Beleuchtung, 40 LED-Kerzen'],
                 ['WLAN', ''],
             ],
-            'review' => null, // TODO: Booking 5,3 (3) vs. Airbnb 5,0/5 (6) – Kunde entscheidet
+            'review' => null, // TODO: Stand 03.12.2026 Booking 6,5 (4) vs. Airbnb 5,0/5 (8, Gäste-Favorit) – Kunde entscheidet
         ],
     ],
 
@@ -360,11 +399,11 @@ return [
         'regeln'      => ['q' => 'Altersgrenze und Haustiere?', 'a' => 'Gäste ab 18 Jahren. Hunde und andere Haustiere sind nicht erlaubt.'],
     ],
 
-    // FAQ-Gruppen auf der Startseite (Nutzer 25.11.2026: übersichtlicher)
+    // FAQ-Gruppen auf der Startseite (Nutzer 25.11.2026: übersichtlicher). Schlüssel = Überschrift aus 'ui' (übersetzbar)
     'faq_groups' => [
-        'Buchen & Preise'    => ['personen', 'inklusive', 'zahlung', 'storno'],
-        'Ankunft & Anfahrt'  => ['ankunft', 'anfahrt'],
-        'Im Studio'          => ['mitbringen', 'party', 'fruehstueck', 'regeln'],
+        'faq_g_book'    => ['personen', 'inklusive', 'zahlung', 'storno'],
+        'faq_g_arrival' => ['ankunft', 'anfahrt'],
+        'faq_g_studio'  => ['mitbringen', 'party', 'fruehstueck', 'regeln'],
     ],
 
     // Landingpage: Überschrift je Anzeige über ?anlass=… TODO: Kunde gibt Texte frei.
@@ -391,4 +430,152 @@ return [
 
     // Wird derzeit nirgends angezeigt. Seit 24.11.2026 laut Kunde: Feiern erlaubt, nur nicht laut.
     'house_note' => 'Feiern ist erlaubt – nur bitte nicht laut. Die Ruhezeiten sind einzuhalten.',
+
+    // Raumnamen in Bildunterschriften: Deutsch ist der Schlüssel, Übersetzung in inc/lang/*.php ('rooms')
+    'rooms' => [],
+
+    // Oberflächentexte der Templates (03.12.2026 aus den Templates hierher gezogen, damit sie übersetzbar sind).
+    // {name} = Platzhalter, wird im Template gefüllt. Übersetzungen in inc/lang/en.php, tr.php, ru.php.
+    'ui' => [
+        // Sprachwahl
+        'lang_label'    => 'Sprache',
+        'legal_de_only' => 'Dieser Text ist nur auf Deutsch verfügbar. Die deutsche Fassung ist verbindlich.',
+        // Kopf & Fuß
+        'skip'          => 'Zum Inhalt springen',
+        'home_aria'     => 'WhirlStudio Hamburg – Startseite',
+        'nav_aria'      => 'Hauptmenü',
+        'nav_home'      => 'Startseite',
+        'menu_open'     => 'Menü öffnen',
+        'studio'        => 'Studio',
+        'address'       => 'Adresse',
+        'contact'       => 'Kontakt',
+        'discover'      => 'Entdecken',
+        'maps'          => 'In Google Maps öffnen',
+        'trust_meta'    => '{n} Bewertungen · Studio {studio} · Stand {date}',
+        'legal_aria'    => 'Rechtliches',
+        'imprint'       => 'Impressum',
+        'privacy'       => 'Datenschutz',
+        'terms'         => 'AGB',
+        'cookie_settings' => 'Cookie-Einstellungen',
+        'consent_title' => 'Darf’s ein Cookie sein?',
+        'consent_text'  => 'Mit deiner Einwilligung laden wir den {pixel}, mit dem wir messen, ob unsere Anzeigen auf Instagram und Facebook funktionieren, und zeigen {reels} an (Datenübertragung jeweils auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der {privacy} · {imprint}.',
+        'consent_privacy' => 'Datenschutzerklärung',
+        'consent_needed' => 'Nur notwendige',
+        'consent_all'   => 'Alle akzeptieren',
+        'close'         => 'Schließen',
+        'img_prev'      => 'Vorheriges Bild',
+        'img_next'      => 'Nächstes Bild',
+        // Wiederkehrend
+        'from_night'    => 'ab {price} pro Nacht für 2',
+        'from'          => 'ab {price}',
+        'checkin'       => 'Check-in {time}',
+        'checkout'      => 'Check-out {time}',
+        'see_studios'   => 'Studios ansehen',
+        'prices'        => 'Preise',
+        'faq'           => 'FAQ',
+        'faq_short'     => 'Kurz beantwortet',
+        'more'          => 'Mehr erfahren',
+        'occasions_aria' => 'Anlässe',
+        'also'          => 'Außerdem',
+        'room_in_studio' => '{room} im Studio {studio}',
+        // Startseite
+        'home_title'    => 'WhirlStudio Hamburg – Übernachtung mit eigenem Whirlpool',
+        'home_desc'     => 'Zwei Studios mit eigenem Whirlpool mitten in Hamburg: PRETTY & VIBE. Für Pärchen, Mädelsabende und Gruppen, {capacity}. Ab {price} pro Nacht. Check-in {checkin}.',
+        'alt_strawberries' => 'Erdbeeren, Sektgläser und Kerzen vor dem Whirlpool',
+        'alt_rosebed'   => 'Bett mit einem Herz aus Rosenblättern',
+        'prices_text'   => 'Eure Auszeit im Private Spa',
+        'steps_title'   => 'So einfach geht’s',
+        'steps_text'    => 'Von der Buchung bis zum Whirlpool',
+        'faq_text'      => 'Gut zu wissen',
+        'faq_ask'       => 'Noch eine Frage offen?',
+        // Zielgruppen
+        'aud_desc'      => '{lead} Ab {price} pro Nacht, Check-in {checkin}.',
+        'why_title'     => 'Warum WhirlStudio',
+        // Studioseite
+        'studio_title'  => 'Studio {name} – Apartment mit Whirlpool in Hamburg | WhirlStudio',
+        'studio_desc'   => 'Studio {name} {tagline}: eigener Whirlpool, {size}, mitten in Hamburg-Hohenfelde. Ab {price} pro Nacht für 2.',
+        'studio_alt'    => 'Whirlpool im Studio {name}',
+        'studio_eyebrow' => 'Studio mit Whirlpool · Hamburg',
+        'features_title' => 'Ausstattung',
+        'features_text' => 'Alles, was ihr für eure Auszeit braucht',
+        'free_dates'    => 'Freie Termine',
+        'book_studio'   => 'Studio {name} buchen',
+        'images'        => 'Bilder',
+        'other_studio'  => 'Das andere Studio',
+        'or_rather'     => 'Oder lieber',
+        'view_studio'   => 'Studio ansehen',
+        // Galerie
+        'carousel'      => 'Karussell',
+        'image'         => 'Bild',
+        'img_of'        => '{i} von {n}: {room}',
+        'enlarge'       => 'Bild vergrößern: {alt}',
+        // Buchungsseite
+        'book_title'    => '{title} – WhirlStudio Hamburg',
+        'book_desc'     => 'Übernachtung mit eigenem Whirlpool mitten in Hamburg. {price} pro Nacht für 2, inkl. MwSt. und Touristensteuer. Freie Termine direkt online ansehen.',
+        'usp1_t'        => 'Eigener Whirlpool',
+        'usp1'          => 'Für jeden Gast desinfiziert und frisch befüllt',
+        'usp2_t'        => 'Nur für euch',
+        'usp2'          => 'Ferienwohnung statt Hotel, {capacity}',
+        'usp3_t'        => 'Mitten in Hamburg',
+        'next_title'    => 'So geht es weiter',
+        'next_text'     => 'Nach der Buchung',
+        // Kalender
+        'cal_price'     => 'Preis',
+        'cal_price_note' => 'inkl. MwSt. & Touristensteuer',
+        'cal_times'     => 'Ankunft & Abreise',
+        'cal_after'     => 'Nach der Buchung',
+        'cal_confirm'   => 'Bestätigung in 24 Std.',
+        'cal_storno'    => 'Nicht kostenfrei stornierbar',
+        'cal_questions' => 'Fragen?',
+        'cal_write'     => 'Schreib uns',
+        'cal_loading'   => 'Kalender wird geladen …',
+        'cal_fail'      => 'Der Buchungskalender konnte nicht geladen werden – vielleicht blockiert ein Werbeblocker ihn.',
+        // Preise
+        'prices_note'   => 'Alle Preise {note}. Buchbar für {capacity}. Kein Frühstück. Fragen? {wa} oder {mail}',
+        // Bewertung
+        'review_meta'   => '{label} auf {source} · {n} Bewertungen{studio} · Stand {date}',
+        // Anfahrt
+        'loc_eyebrow'   => 'Anfahrt',
+        'loc_title'     => 'Mitten in Hamburg-{district}',
+        'loc_note'      => '{note}. Restaurants und Cafés sind fußläufig erreichbar.',
+        // Reels
+        'reel_view'     => 'Reel auf Instagram ansehen',
+        'reels_gate'    => 'Die Reels werden von Instagram (Meta) bereitgestellt. Beim Anzeigen werden Daten wie eure IP-Adresse an Meta übertragen, auch in die USA. Mehr in der {privacy}.',
+        'reels_load'    => 'Reels anzeigen',
+        'reels_profile' => 'Zum Instagram-Profil',
+        // 404 & Rechtsseiten
+        'nf_title'      => 'Seite nicht gefunden',
+        'nf_text'       => 'Diese Seite gibt es nicht (mehr). Hier geht’s weiter:',
+        'nf_home'       => 'Zur Startseite',
+        'legal_desc'    => '{title} von WhirlStudio Hamburg.',
+        'imprint_title' => 'Impressum',
+        'privacy_title' => 'Datenschutzerklärung',
+        'terms_title'   => 'Allgemeine Geschäftsbedingungen',
+        // Social, Credits, Bewertungen, Partner (03.12.2026)
+        'instagram'     => 'Instagram',
+        'partners'      => 'Partner',
+        'reviews_eyebrow' => 'Gästebewertungen',
+        'reviews_title' => 'Das sagen unsere Gäste',
+        'reviews_prev'  => 'Vorherige Bewertung',
+        'reviews_next'  => 'Nächste Bewertung',
+        'translated'    => 'Übersetzt aus dem Deutschen',
+        // Strukturierte Daten
+        'price_range'   => 'ab {price} pro Nacht',
+        // Ergänzt beim Zusammenführen 10.12.2026 (Texte aus dem Stand vom 25.11.2026: WhatsApp, Gruppenpreis, Anfahrt, FAQ-Gruppen)
+        'from_night_group' => 'ab {price} pro Nacht für max. {max} Personen',
+        'via_wa'        => 'Per WhatsApp',
+        'via_mail'      => 'Per E-Mail',
+        'wa_write'      => 'WhatsApp schreiben',
+        'email'         => 'E-Mail',
+        'bookable_for'  => 'Buchbar für {capacity}',
+        'usp3'          => 'in Alsternähe',
+        'loc_transit'   => 'U-Bahn',
+        'loc_parking'   => 'Parken',
+        'map_label'     => 'Karte',
+        'alt_intro_pool' => 'Drag-Künstlerin lässt im sprudelnden Whirlpool das Wasser spritzen, dahinter Herzballons und Kerzen',
+        'alt_intro_bed' => 'Schlafzimmer mit Kronleuchter, Kaminfeuer auf dem TV, Kerzen und Rosenblättern auf dem Bett',
+        'faq_g_book'    => 'Buchen & Preise',
+        'faq_g_arrival' => 'Ankunft & Anfahrt',
+        'faq_g_studio'  => 'Im Studio',
+    ],
 ];

@@ -62,7 +62,7 @@ $top = $top ?? 4;
     <li><span class="rs__n"><?= $i + 1 ?>.</span><h3 class="h2"><?= e($it['title']) ?></h3><p><?= e($it['text']) ?></p></li>
   <?php endforeach; ?>
   </ol>
-  <p class="eyebrow rs__more">Außerdem</p>
+  <p class="eyebrow rs__more"><?= e(t('also')) ?></p>
   <ul class="rs rs--small">
   <?php foreach (array_slice($items, $top) as $it): ?>
     <li><strong><?= e($it['title']) ?></strong> <span><?= e($it['text']) ?></span></li>

@@ -1,6 +1,6 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
-$title = 'Impressum';
+$title = t('imprint_title');
 $path = '/impressum';
 // Angaben von der alten whirlstudio.de/impressum, an § 5 DDG / § 18 MStV angepasst (Nutzer 23.11.2026).
 // Keine Telefonnummer (Nutzer 23.11.2026); Kontakt per E-Mail.

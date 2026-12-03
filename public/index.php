@@ -4,8 +4,8 @@ $h = $C['hero'];
 $i = $C['intro'];
 
 page_start([
-    'title' => 'WhirlStudio Hamburg – Übernachtung mit eigenem Whirlpool',
-    'description' => 'Zwei Studios mit eigenem Whirlpool mitten in Hamburg: PRETTY & VIBE. Für Pärchen, Mädelsabende und Gruppen, ' . $C['capacity']['label'] . '. Ab ' . $C['prices']['from'] . ' € pro Nacht. Check-in ' . $C['times']['checkin'] . '.',
+    'title' => t('home_title'),
+    'description' => t('home_desc', ['capacity' => $C['capacity']['label'], 'price' => eur($C['prices']['from']), 'checkin' => $C['times']['checkin']]),
     'path' => '/',
     'og' => $IMG[$h['image']][1][2],
 ]);
@@ -22,11 +22,11 @@ page_start([
     <?= hero_lead($h['lead'], $h['lead_short'] ?? null) ?>
     <div class="btns">
       <?= book_btn('Hero') ?>
-      <a class="btn btn--ghost" href="#studios">Studios ansehen</a>
+      <a class="btn btn--ghost" href="#studios"><?= e(t('see_studios')) ?></a>
     </div>
     <ul class="hero__facts">
-      <li>ab <?= e(eur($C['prices']['from'])) ?> pro Nacht für 2</li>
-      <li>ab <?= e(eur($C['prices']['from_group'])) ?> pro Nacht für max. <?= e((string) $C['capacity']['max']) ?> Personen</li>
+      <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
+      <li><?= e(t('from_night_group', ['price' => eur($C['prices']['from_group']), 'max' => $C['capacity']['max']])) ?></li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>
@@ -40,8 +40,8 @@ page_start([
       <?php foreach ($i['paras'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>
     </div>
     <div class="intro__media">
-      <div class="intro__img1"><?= img('intro-drag-pool', 'Drag-Künstlerin lässt im sprudelnden Whirlpool das Wasser spritzen, dahinter Herzballons und Kerzen', '(min-width: 900px) 30vw, 70vw') ?></div>
-      <div class="intro__img2"><?= img('intro-schlafzimmer', 'Schlafzimmer mit Kronleuchter, Kaminfeuer auf dem TV, Kerzen und Rosenblättern auf dem Bett', '(min-width: 900px) 28vw, 62vw') ?></div>
+      <div class="intro__img1"><?= img('intro-drag-pool', t('alt_intro_pool'), '(min-width: 900px) 30vw, 70vw') ?></div>
+      <div class="intro__img2"><?= img('intro-schlafzimmer', t('alt_intro_bed'), '(min-width: 900px) 28vw, 62vw') ?></div>
     </div>
   </div>
 </section>
@@ -55,6 +55,8 @@ page_start([
     <div class="center"><?php part('review', ['r' => $C['studios']['pretty']['review'], 'studio' => 'PRETTY']); ?></div>
   </div>
 </section>
+
+<?php part('guest-reviews', ['slider' => true]); /* erscheint, sobald $C['guest_reviews'] gefüllt ist */ ?>
 
 <?php $GLOBALS['switch_groups'][] = 'liste';
   // Feste Liste aus content.php ('auszeit'), die ersten drei groß
@@ -76,26 +78,26 @@ page_start([
 
 <section class="sec sec--sun" id="preise">
   <div class="wrap">
-    <?php part('head', ['title' => 'Preise', 'text' => 'Eure Auszeit im Private Spa', 'center' => true]); ?>
+    <?php part('head', ['title' => t('prices'), 'text' => t('prices_text'), 'center' => true]); ?>
     <?php part('prices'); ?>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <?php part('head', ['title' => 'So einfach geht’s', 'text' => 'Von der Buchung bis zum Whirlpool']); ?>
+    <?php part('head', ['title' => t('steps_title'), 'text' => t('steps_text')]); ?>
     <?php part('steps'); ?>
   </div>
 </section>
 
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
-    <?php part('head', ['title' => 'FAQ', 'text' => 'Gut zu wissen']); ?>
+    <?php part('head', ['title' => t('faq'), 'text' => t('faq_text')]); ?>
     <?php /* Gruppen nebeneinander, damit die Liste nicht so hoch wird (Nutzer 25.11.2026) */ ?>
     <?php part('faq', ['groups' => $C['faq_groups']]); ?>
-    <p class="faq__contact">Noch eine Frage offen?
-      <?= wa_link('FAQ WhatsApp', 'Per WhatsApp', 'btn btn--line') ?>
-      <?= mail_link('FAQ E-Mail', 'Per E-Mail', 'btn btn--line') ?></p>
+    <p class="faq__contact"><?= e(t('faq_ask')) ?>
+      <?= wa_link('FAQ WhatsApp', e(t('via_wa')), 'btn btn--line') ?>
+      <?= mail_link('FAQ E-Mail', e(t('via_mail')), 'btn btn--line') ?></p>
   </div>
 </section>
 
