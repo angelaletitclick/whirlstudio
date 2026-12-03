@@ -7,12 +7,12 @@
       <p class="eyebrow"><?= e($au['eyebrow']) ?></p>
       <h2 class="h2"><?= hl($au['title']) ?></h2>
       <p><?= e($au['lead']) ?></p>
-      <ul class="chips" aria-label="Anlässe">
+      <ul class="chips" aria-label="<?= e(t('occasions_aria')) ?>">
         <?php foreach ($au['occasions'] as $o): ?><li><?= e($o) ?></li><?php endforeach; ?>
       </ul>
       <div class="btns">
-        <a class="btn btn--line" href="/<?= e($au['slug']) ?>">Mehr erfahren</a>
-        <?= book_btn('Zielgruppe ' . $au['eyebrow'], '/buchen?anlass=' . $au['landing'] . '#kalender') ?>
+        <a class="btn btn--line" href="<?= e(url('/' . $au['slug'])) ?>"><?= e(t('more')) ?></a>
+        <?= book_btn('Zielgruppe ' . $C_DE['audiences'][$au['slug']]['eyebrow'], '/buchen?anlass=' . $au['landing'] . '#kalender') ?>
       </div>
     </div>
   </div>

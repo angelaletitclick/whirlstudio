@@ -5,6 +5,59 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const body = document.body;
 
+  /* ---------- Sprache (Nutzer 03.12.2026) ----------
+     Wahl wird im Browser gespeichert (localStorage ws_lang, technisch nötig, siehe Datenschutz).
+     Ohne gespeicherte Wahl: Dialog beim ersten Besuch. Mit gespeicherter anderer Sprache: beim Einstieg
+     von außen (Anzeige, Suche, Link) direkt auf dieselbe Seite in dieser Sprache. */
+  const LKEY = 'ws_lang';
+  const pageLang = document.documentElement.lang || 'de';
+  const lget = () => { try { return localStorage.getItem(LKEY); } catch { return null; } };
+  const lset = v => { try { localStorage.setItem(LKEY, v); } catch { /* privat */ } };
+  const langLinks = $$('[data-lang-set]');
+  const hrefFor = code => { const a = langLinks.find(l => l.dataset.langSet === code); return a ? a.href : null; };
+  const storedLang = lget();
+  let fromInside = false;
+  try { fromInside = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch { /* ignore */ }
+  if (storedLang && storedLang !== pageLang && !fromInside && hrefFor(storedLang)) {
+    location.replace(hrefFor(storedLang) + location.hash);
+    return;
+  }
+  let langPending = false;
+  const afterLang = [];
+  const langPick = $('[data-langpick]');
+  const langBtn = $('[data-lang-btn]');
+  const langMenu = $('[data-lang-menu]');
+  const setMenu = open => { if (langMenu) { langMenu.hidden = !open; langBtn.setAttribute('aria-expanded', String(open)); } };
+  langLinks.forEach(a => a.addEventListener('click', e => {
+    lset(a.dataset.langSet);
+    if (a.dataset.langSet === pageLang) {
+      e.preventDefault();
+      setMenu(false);
+      if (langPick && langPick.open) langPick.close();
+    } else if (location.hash) {
+      a.href = a.href.split('#')[0] + location.hash;
+    }
+  }));
+  if (langBtn && langMenu) {
+    langBtn.addEventListener('click', e => { e.stopPropagation(); setMenu(langMenu.hidden); });
+    document.addEventListener('click', e => { if (!e.target.closest('[data-lang]')) setMenu(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !langMenu.hidden) { setMenu(false); langBtn.focus(); } });
+  }
+  if (langPick && !storedLang && typeof langPick.showModal === 'function') {
+    langPending = true;
+    // Browsersprache als Vorschlag fokussieren
+    const prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(l => String(l).slice(0, 2).toLowerCase());
+    const best = prefs.find(l => $(`[data-lang-set="${l}"]`, langPick)) || pageLang;
+    langPick.addEventListener('close', () => {
+      if (!lget()) lset(pageLang); // Esc = aktuelle Sprache behalten
+      langPending = false;
+      afterLang.splice(0).forEach(f => f());
+    });
+    langPick.showModal();
+    const opt = $(`[data-lang-set="${best}"]`, langPick);
+    if (opt) opt.focus();
+  }
+
   /* ---------- Header: transparent über Hero, fest beim Scrollen ---------- */
   const header = $('[data-header]');
   const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 40);
@@ -136,7 +189,16 @@
       idx = (i + list.length) % list.length;
       lbImg.src = list[idx].href;
       lbImg.alt = $('img', list[idx])?.alt || '';
-      if (lbCap) lbCap.textContent = list[idx].dataset.caption || '';
+      if (lbCap) {
+        const d = list[idx].dataset;
+        lbCap.textContent = d.caption || '';
+        // Credit (z. B. @juliawondershow) als Link in neuem Tab
+        if (d.credit && d.creditUrl) {
+          const a = document.createElement('a');
+          a.className = 'credit'; a.href = d.creditUrl; a.target = '_blank'; a.rel = 'noopener'; a.textContent = d.credit;
+          lbCap.append(' · ', a);
+        }
+      }
     };
     const open = (links, i) => { list = links; lastFocus = document.activeElement; show(i); lb.hidden = false; body.classList.add('lb-open'); $('[data-lb-close]', lb).focus(); };
     const close = () => { lb.hidden = true; body.classList.remove('lb-open'); lastFocus && lastFocus.focus(); };
@@ -179,6 +241,30 @@
       thumbs.forEach(x => x.classList.toggle('on', x === th));
     }));
     main.addEventListener('click', e => { e.preventDefault(); links[cur]?.click(); });
+  });
+
+  /* ---------- Bewertungs-Slider (Startseite): Pfeile blättern um eine Karte, am Ende wieder an den Anfang ---------- */
+  $$('[data-rslider]').forEach(sl => {
+    const track = $('[data-rslider-track]', sl);
+    const ui = $('.rslider__ui', sl);
+    if (!track) return;
+    const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    const step = () => { const c = track.firstElementChild; return c ? c.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 16) : track.clientWidth; };
+    const max = () => track.scrollWidth - track.clientWidth;
+    const move = dir => {
+      if (dir > 0 && track.scrollLeft >= max() - 4) return track.scrollTo({ left: 0, behavior: smooth() });
+      if (dir < 0 && track.scrollLeft <= 4) return track.scrollTo({ left: max(), behavior: smooth() });
+      track.scrollBy({ left: dir * step(), behavior: smooth() });
+    };
+    $('[data-rslider-prev]', sl)?.addEventListener('click', () => move(-1));
+    $('[data-rslider-next]', sl)?.addEventListener('click', () => move(1));
+    track.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); move(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); move(1); }
+    });
+    // Pfeile nur, wenn es etwas zu blättern gibt
+    const fit = () => { if (ui) ui.hidden = max() <= 4; };
+    fit(); addEventListener('resize', fit, { passive: true });
   });
 
   /* ---------- Bilder-Slider (Scroll-Snap + Pfeile) ---------- */
@@ -251,14 +337,18 @@
   if (banner) {
     const c = store.get();
     if (c === '1') loadPixel();
-    else if (c === null) banner.hidden = false;
+    else if (c === null) {
+      // Erst nach der Sprachwahl zeigen, sonst liegen zwei Dialoge übereinander
+      const show = () => { banner.hidden = false; };
+      if (langPending) afterLang.push(show); else show();
+    }
     $$('[data-consent-set]', banner).forEach(b => b.addEventListener('click', () => setConsent(b.dataset.consentSet)));
     $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { banner.hidden = false; $('[data-consent-set]', banner).focus(); }));
   }
 
   /* ---------- Events ---------- */
   const track = (event, label) => {
-    const params = { content_name: label, page: location.pathname };
+    const params = { content_name: label, page: location.pathname, lang: pageLang };
     if (pixelOn && window.fbq) window.fbq('track', event, params);
     if (location.hostname === 'localhost' || body.classList.contains('debug')) console.info('[track]', event, params);
   };

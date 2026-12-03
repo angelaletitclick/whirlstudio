@@ -13,8 +13,10 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Instagram-Reels (`parts/reels.php`, über dem Footer außer auf Rechtsseiten) laden nur nach Einwilligung oder Klick auf „Reels anzeigen“ (Zwei-Klick).
 - Neue Dienste in `datenschutz.php` und in der CSP in `.htaccess` ergänzen.
 - Keine externen Fonts oder CDNs. Die Schriften liegen unter `public/assets/fonts`.
-- Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
+- Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026; je `latin` + `latin-ext` für Türkisch, Kyrillisch gibt es für beide nicht, Russisch fällt auf Systemschriften zurück) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
 - Keine Zugangsdaten im Repo.
+- Sprachen (Nutzer 03.12.2026): Deutsch (ohne Präfix), Englisch `/en/`, Türkisch `/tr/`, Russisch `/ru/`. `content.php` bleibt die deutsche Quelle; `inc/lang/<code>.php` überschreibt nur Texte (gleiche Schlüssel, Listen gleich lang und gleich sortiert). Neuer Text = deutsch in `content.php` UND in allen drei Sprachdateien. Oberflächentexte der Templates stehen in `$C['ui']` und laufen über `t()` (bzw. `th()` mit HTML-Platzhaltern); Raumnamen über `room()`. Interne Links immer über `url()`, Sprachwechsel über `lang_url()`. Tracking-Labels und `data-view` bleiben deutsch (`$C_DE`). Rechtstexte (Impressum, Datenschutz, AGB) gibt es nur auf Deutsch, mit Hinweis in der jeweiligen Sprache.
+- Sprachwahl: Dialog beim ersten Besuch, Umschalter mit Flagge oben rechts (`assets/flags/*.svg`), Wahl in `localStorage` `ws_lang` (in `datenschutz.php` erwähnt). Das Cookie-Banner erscheint erst nach der Sprachwahl.
 
 ## Struktur
 - `public/inc/bootstrap.php`: Konfiguration (`STAGING`, `DESIGN_SWITCH`), Helfer `e()`, `hl()`, `hero_lead()`, `img()`, `book_btn()`, `mail_link()`, `part()`
@@ -35,3 +37,5 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Auf IONOS hochladen: `python -I tools/deploy.py` (`--dry-run` zum Prüfen, `--all` für alles). Zugangsdaten in `.env.local` (Vorlage `.env.example`, per `.gitignore` ausgeschlossen). Ziel: `/public/whirlstudio`. Löscht auf dem Server nichts.
 - Bilder neu erzeugen: `python -I tools/build_images.py "<Fotoordner>" public/img`, danach `python -I tools/build_manifest.py public/img public/inc/images.php`
 - Ohne Python: Fotos lassen sich auch mit PHP-GD umwandeln (`php -d extension=gd`), WebP in 800/1400/2200 px plus Hochformat `-m` fürs Handy; Einträge danach von Hand in `public/inc/images.php`. Originale nie in den Chat ziehen (36-MB-Fotos haben am 18.11.2026 die Sitzung abstürzen lassen), sondern den Ordnerpfad nennen.
+- Gästebewertungen (`parts/guest-reviews.php`, Nutzer 03.12.2026): Startseite alle als Slider, Studioseiten nur die des Studios als Raster. Ohne Sterne. EN/TR/RU zeigen Übersetzungen aus `inc/lang/*.php` mit Hinweis „Übersetzt aus dem Deutschen“. Nur gute Bewertungen ohne Kritik, wörtlich, aus `$C['guest_reviews']`. Booking-Hinweis im Footer auf allen Seiten.
+- Footer: Instagram von WhirlStudio unter „Kontakt“, Kooperationen unter „Partner“ (`$C['partners']`, derzeit nur @juliawondershow). Credits an Fotos (`credit_link()`) öffnen das Instagram-Profil in neuem Tab.

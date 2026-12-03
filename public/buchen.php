@@ -7,8 +7,8 @@ $occ = (is_string($key) && isset($C['occasions'][$key])) ? $C['occasions'][$key]
 $P = $C['prices'];
 
 page_start([
-    'title' => $occ['title'] . ' – WhirlStudio Hamburg',
-    'description' => 'Übernachtung mit eigenem Whirlpool mitten in Hamburg. ' . eur($P['cards'][0]['amount']) . ' pro Nacht für 2, inkl. MwSt. und Touristensteuer. Freie Termine direkt online ansehen.',
+    'title' => t('book_title', ['title' => $occ['title']]),
+    'description' => t('book_desc', ['price' => eur($P['cards'][0]['amount'])]),
     'path' => '/buchen',
     'landing' => true,
     'solid' => true,
@@ -19,7 +19,7 @@ page_start([
 <section class="sec sec--alt book-top">
   <div class="wrap">
     <header class="shead shead--c">
-      <p class="eyebrow">Freie Termine · <?= hl($C['claim']) ?></p>
+      <p class="eyebrow"><?= e(t('free_dates')) ?> · <?= hl($C['claim']) ?></p>
       <h1 class="h2"><?= hl($occ['title']) ?></h1>
       <p class="lead"><?= e($occ['lead']) ?></p>
     </header>
@@ -30,16 +30,16 @@ page_start([
 <section class="sec sec--tight">
   <div class="wrap">
     <ul class="usp">
-      <li><strong>Eigener Whirlpool</strong><span>Für jeden Gast desinfiziert und frisch befüllt</span></li>
-      <li><strong>Nur für euch</strong><span>Ferienwohnung statt Hotel, <?= e($C['capacity']['label']) ?></span></li>
-      <li><strong>Mitten in Hamburg</strong><span><?= e($C['address']['street']) ?>, Hohenfelde</span></li>
+      <li><strong><?= e(t('usp1_t')) ?></strong><span><?= e(t('usp1')) ?></span></li>
+      <li><strong><?= e(t('usp2_t')) ?></strong><span><?= e(t('usp2', ['capacity' => $C['capacity']['label']])) ?></span></li>
+      <li><strong><?= e(t('usp3_t')) ?></strong><span><?= e($C['address']['street']) ?>, <?= e($C['address']['district']) ?></span></li>
     </ul>
   </div>
 </section>
 
 <section class="sec sec--sun">
   <div class="wrap">
-    <?php part('head', ['title' => 'Preise', 'center' => true]); ?>
+    <?php part('head', ['title' => t('prices'), 'center' => true]); ?>
     <?php part('prices', ['book' => '#kalender']); ?>
   </div>
 </section>
@@ -49,7 +49,7 @@ page_start([
     <div class="pick">
       <?php foreach ($C['studios'] as $s): ?>
         <figure class="pick__i">
-          <?= img($s['card'], 'Studio ' . $s['name'], '(min-width: 900px) 50vw, 100vw') ?>
+          <?= img($s['card'], t('studio') . ' ' . $s['name'], '(min-width: 900px) 50vw, 100vw') ?>
           <figcaption><strong><?= e($s['name']) ?></strong> <?= e($s['tagline']) ?></figcaption>
         </figure>
       <?php endforeach; ?>
@@ -60,14 +60,14 @@ page_start([
 
 <section class="sec">
   <div class="wrap">
-    <?php part('head', ['title' => 'So geht es weiter', 'text' => 'Nach der Buchung']); ?>
+    <?php part('head', ['title' => t('next_title'), 'text' => t('next_text')]); ?>
     <?php part('steps'); ?>
   </div>
 </section>
 
 <section class="sec sec--lilac">
   <div class="wrap split">
-    <?php part('head', ['title' => 'FAQ', 'text' => 'Kurz beantwortet']); ?>
+    <?php part('head', ['title' => t('faq'), 'text' => t('faq_short')]); ?>
     <?php part('faq', ['keys' => ['personen', 'zahlung', 'ankunft', 'fruehstueck', 'storno']]); ?>
   </div>
 </section>

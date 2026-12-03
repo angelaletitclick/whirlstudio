@@ -1,9 +1,9 @@
 <?php
 require __DIR__ . '/inc/bootstrap.php';
-$title = 'Datenschutzerklärung';
+$title = t('privacy_title');
 $path = '/datenschutz';
 // Mindestfassung (Nutzer 23.11.2026), erstellt nach den tatsächlich eingesetzten Diensten:
-// IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src), Meta Pixel mit Einwilligung,
+// IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src, ws_lang seit 03.12.2026), Meta Pixel mit Einwilligung,
 // Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail (keine Telefonnummer seit 23.11.2026).
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
@@ -20,6 +20,7 @@ ob_start(); ?>
 
 <h2>3. Speicherung im Browser (Cookie-Einstellungen)</h2>
 <p>Wir setzen selbst keine Cookies. Damit wir deine Entscheidung im Cookie-Banner nicht bei jedem Besuch erneut abfragen müssen, speichern wir sie im lokalen Speicher deines Browsers (Eintrag <code>ws_consent</code>). Das ist technisch erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO). Nur wenn du einwilligst, speichern wir zusätzlich, über welche Anzeige oder Kampagne du gekommen bist (Eintrag <code>ws_src</code>, z. B. UTM-Parameter), um den Erfolg unserer Werbung zu messen (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p>Wenn du eine Sprache auswählst, speichern wir diese Wahl ebenfalls im lokalen Speicher deines Browsers (Eintrag <code>ws_lang</code>), damit die Seite beim nächsten Besuch gleich in deiner Sprache erscheint. Auch das ist technisch erforderlich, weil du diese Funktion selbst auswählst (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO).</p>
 <p>Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen:</p>
 <p><button type="button" class="btn btn--line" data-consent-open>Cookie-Einstellungen öffnen</button></p>
 <p>Die Einträge kannst du außerdem jederzeit über die Einstellungen deines Browsers löschen.</p>
@@ -27,7 +28,7 @@ ob_start(); ?>
 <h2 id="smoobu">4. Buchungskalender (Smoobu)</h2>
 <p>Für Buchungen nutzen wir den Buchungskalender der Smoobu GmbH. Der Kalender wird auf den Buchungsseiten direkt geladen, damit du freie Termine sehen und buchen kannst. Dabei wird deine IP-Adresse an Smoobu übertragen; außerdem lädt der Kalender ein Hilfsskript zur Größenanpassung vom Dienst cdnjs (Cloudflare, Inc.), der dadurch ebenfalls deine IP-Adresse erhält. Smoobu kann im Kalender eigene Cookies oder ähnliche Techniken einsetzen, soweit sie für die Buchung technisch erforderlich sind. Rechtsgrundlage ist unser berechtigtes Interesse an einer einfachen Online-Buchung sowie die Anbahnung eines Vertrags (Art. 6 Abs. 1 lit. f und lit. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG).</p>
 <p>Wenn du über den Kalender buchst, verarbeiten wir die dort eingegebenen Daten (z. B. Name, Kontaktdaten, Reisedaten, Zahlungsangaben) zur Durchführung des Vertrags bzw. vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) und zur Erfüllung gesetzlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Smoobu verarbeitet diese Daten in unserem Auftrag. Weitere Informationen findest du in der Datenschutzerklärung von Smoobu auf <a href="https://www.smoobu.com" target="_blank" rel="noopener">smoobu.com</a>.</p>
-<p>Alternativ kannst du den Kalender über den Button „<?= e($C['book_label']) ?>“ direkt bei Smoobu in einem neuen Fenster öffnen.</p>
+<p>Alternativ kannst du den Kalender über den Button „<?= e($C_DE['book_label']) ?>“ direkt bei Smoobu in einem neuen Fenster öffnen.</p>
 
 <h2>5. Meta Pixel</h2>
 <p>Nur mit deiner Einwilligung setzen wir den Meta Pixel der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, ein. Damit messen wir, ob Besucher über unsere Anzeigen auf Facebook und Instagram kommen und z. B. den Buchungskalender öffnen oder uns eine E-Mail schreiben. Dabei werden u. a. deine IP-Adresse, Geräte- und Browserinformationen, die besuchten Seiten und diese Aktionen an Meta übertragen. Meta kann die Daten mit deinem Facebook- oder Instagram-Konto verknüpfen und auch für eigene Zwecke nutzen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert.</p>

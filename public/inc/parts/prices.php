@@ -10,4 +10,7 @@
   </div>
 <?php endforeach; ?>
 </div>
-<p class="prices__note">Preise <?= e($P['note']) ?>. Buchbar für <?= e($C['capacity']['label']) ?> – <?= e($C['capacity']['extra_note']) ?>: <?= mail_link('Preise E-Mail', null, 'link-u') ?>. Kein Frühstück.</p>
+<p class="prices__note"><?= th('prices_note', [
+    'note' => e($P['note']), 'capacity' => e($C['capacity']['label']), 'extra' => e($C['capacity']['extra_note']),
+    'mail' => mail_link('Preise E-Mail', null, 'link-u'),
+]) ?></p>
