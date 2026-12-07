@@ -42,13 +42,13 @@ return [
         'extra_note' => 'Preis ab der 5. Person bitte per E-Mail anfragen',
     ],
 
-    // Ab-Preis 289 € pro Nacht (Nutzer 23.11.2026 bestätigt, 347 € war ein Irrtum). Wochenende 778 € (Fr–So) ebenfalls bestätigt.
+    // Preise laut Smoobu (geprüft 07.12.2026, 2 Personen, PRETTY und VIBE gleich): 339 € pro Nacht unter der Woche, 878 € Fr–So. Vorher 289/778.
     'prices' => [
-        'from' => 289,
+        'from' => 339,
         'note' => 'für 2 Personen inkl. 7 % MwSt. und HH-Touristensteuer',
         'cards' => [
-            ['amount' => 289, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
-            ['amount' => 778, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
+            ['amount' => 339, 'label' => 'für 1 Übernachtung', 'days' => 'So–Mo, Mo–Di, Di–Mi, Mi–Do oder Do–Fr', 'tag' => 'Unter der Woche'],
+            ['amount' => 878, 'label' => 'für 2 Übernachtungen', 'days' => 'Fr–So', 'tag' => 'Wochenende'],
         ],
     ],
 
