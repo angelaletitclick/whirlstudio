@@ -50,6 +50,7 @@ return [
         'label' => 'bis zu 8 Personen',
     ],
 
+    // Von Artur am 07.12.2026 in Smoobu geprüft: 339 € / 878 € für 2 Personen, PRETTY und VIBE gleich.
     // Kundenfeedback 24.11.2026: 2 Personen 339 € (unter der Woche) / 878 € (Wochenende Fr–So),
     // 8 Personen 699 € (unter der Woche) / 1.598 € (Wochenende Fr–So). Vorher 289 € / 778 €.
     // TODO Kunde: Gilt der 8-Personen-Preis schon ab der 3. Person? Bis dahin heißt die Stufe „bis zu 8 Personen“.
