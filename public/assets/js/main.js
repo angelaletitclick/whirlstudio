@@ -7,7 +7,7 @@
 
   /* ---------- Sprache (Nutzer 03.12.2026) ----------
      Wahl wird im Browser gespeichert (localStorage ws_lang, technisch nötig, siehe Datenschutz).
-     Ohne gespeicherte Wahl: Dialog beim ersten Besuch. Mit gespeicherter anderer Sprache: beim Einstieg
+     Gewählt wird über den Umschalter oben rechts (kein Dialog mehr, Nutzer 08.12.2026). Mit gespeicherter anderer Sprache: beim Einstieg
      von außen (Anzeige, Suche, Link) direkt auf dieselbe Seite in dieser Sprache. */
   const LKEY = 'ws_lang';
   const pageLang = document.documentElement.lang || 'de';
@@ -22,9 +22,6 @@
     location.replace(hrefFor(storedLang) + location.hash);
     return;
   }
-  let langPending = false;
-  const afterLang = [];
-  const langPick = $('[data-langpick]');
   const langBtn = $('[data-lang-btn]');
   const langMenu = $('[data-lang-menu]');
   const setMenu = open => { if (langMenu) { langMenu.hidden = !open; langBtn.setAttribute('aria-expanded', String(open)); } };
@@ -33,7 +30,6 @@
     if (a.dataset.langSet === pageLang) {
       e.preventDefault();
       setMenu(false);
-      if (langPick && langPick.open) langPick.close();
     } else if (location.hash) {
       a.href = a.href.split('#')[0] + location.hash;
     }
@@ -42,20 +38,6 @@
     langBtn.addEventListener('click', e => { e.stopPropagation(); setMenu(langMenu.hidden); });
     document.addEventListener('click', e => { if (!e.target.closest('[data-lang]')) setMenu(false); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !langMenu.hidden) { setMenu(false); langBtn.focus(); } });
-  }
-  if (langPick && !storedLang && typeof langPick.showModal === 'function') {
-    langPending = true;
-    // Browsersprache als Vorschlag fokussieren
-    const prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(l => String(l).slice(0, 2).toLowerCase());
-    const best = prefs.find(l => $(`[data-lang-set="${l}"]`, langPick)) || pageLang;
-    langPick.addEventListener('close', () => {
-      if (!lget()) lset(pageLang); // Esc = aktuelle Sprache behalten
-      langPending = false;
-      afterLang.splice(0).forEach(f => f());
-    });
-    langPick.showModal();
-    const opt = $(`[data-lang-set="${best}"]`, langPick);
-    if (opt) opt.focus();
   }
 
   /* ---------- Header: transparent über Hero, fest beim Scrollen ---------- */
@@ -337,11 +319,7 @@
   if (banner) {
     const c = store.get();
     if (c === '1') loadPixel();
-    else if (c === null) {
-      // Erst nach der Sprachwahl zeigen, sonst liegen zwei Dialoge übereinander
-      const show = () => { banner.hidden = false; };
-      if (langPending) afterLang.push(show); else show();
-    }
+    else if (c === null) banner.hidden = false;
     $$('[data-consent-set]', banner).forEach(b => b.addEventListener('click', () => setConsent(b.dataset.consentSet)));
     $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { banner.hidden = false; $('[data-consent-set]', banner).focus(); }));
   }
