@@ -100,17 +100,6 @@ $a = $C['address'];
   <button type="button" class="lightbox__nav lightbox__next" aria-label="<?= e(t('img_next')) ?>" data-lb-next>›</button>
 </div>
 
-<?php /* Sprachwahl beim ersten Besuch (Nutzer 03.12.2026). main.js zeigt den Dialog, solange ws_lang im Browser fehlt. */ ?>
-<dialog class="langpick" aria-labelledby="langpick-t" data-langpick>
-  <p class="logo langpick__logo" aria-hidden="true"><span class="logo__mark"></span></p>
-  <h2 class="h3 langpick__t" id="langpick-t"><?php foreach (LANGS as $code => $L): ?><span lang="<?= e($code) ?>"><?= e(t_in($code, 'lang_label')) ?></span><?php endforeach; ?></h2>
-  <ul class="langpick__list">
-    <?php foreach (LANGS as $code => $L): ?>
-    <li><a class="langpick__opt" href="<?= e(lang_url($code)) ?>" hreflang="<?= e($code) ?>" lang="<?= e($code) ?>" data-lang-set="<?= e($code) ?>"><?= flag($code) ?><span><?= e($L['name']) ?></span></a></li>
-    <?php endforeach; ?>
-  </ul>
-</dialog>
-
 <?php if (DESIGN_SWITCH): ?>
 <div class="dswitch" aria-label="Design-Varianten (nur Testphase)">
   <span>Design</span>
