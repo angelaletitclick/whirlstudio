@@ -247,7 +247,7 @@ return [
         'terms'         => 'Terms',
         'cookie_settings' => 'Cookie settings',
         'consent_title' => 'Fancy a cookie?',
-        'consent_text'  => 'With your consent we load the {pixel}, which helps us measure whether our ads on Instagram and Facebook work, and show {reels} (data is also transferred to the USA in both cases). You can withdraw your consent at any time under “Cookie settings”. More in the {privacy} · {imprint}.',
+        'consent_text'  => 'With your consent we load the {pixel} and {gtm}, which help us measure how our website is used and whether our ads work, and show {reels} (data is also transferred to the USA in each case). You can withdraw your consent at any time under “Cookie settings”. More in the {privacy} · {imprint}.',
         'consent_privacy' => 'privacy policy',
         'consent_needed' => 'Necessary only',
         'consent_all'   => 'Accept all',

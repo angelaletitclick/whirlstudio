@@ -1,4 +1,4 @@
-/* WhirlStudio – Menü, Slider, Lightbox, Consent, Meta Pixel, Smoobu */
+/* WhirlStudio – Menü, Slider, Lightbox, Consent, Meta Pixel, Google Tag Manager, Smoobu */
 (() => {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
@@ -298,6 +298,20 @@
     saveUtm();
   };
 
+  /* Google Tag Manager: nur nach Einwilligung */
+  const gtmId = body.dataset.gtm || '';
+  let gtmOn = false;
+  const loadGtm = () => {
+    if (gtmOn || !gtmId) return;
+    gtmOn = true;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+    document.head.appendChild(s);
+  };
+
   /* UTM/fbclid erst nach Einwilligung speichern (erste Quelle gewinnt) */
   const saveUtm = () => {
     try {
@@ -313,12 +327,12 @@
   const setConsent = v => {
     store.set(v);
     banner.hidden = true;
-    if (v === '1') { loadPixel(); window.wsReelsAllow && window.wsReelsAllow(); }
+    if (v === '1') { loadPixel(); loadGtm(); window.wsReelsAllow && window.wsReelsAllow(); }
   };
   window.wsConsent = () => store.get();
   if (banner) {
     const c = store.get();
-    if (c === '1') loadPixel();
+    if (c === '1') { loadPixel(); loadGtm(); }
     else if (c === null) banner.hidden = false;
     $$('[data-consent-set]', banner).forEach(b => b.addEventListener('click', () => setConsent(b.dataset.consentSet)));
     $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { banner.hidden = false; $('[data-consent-set]', banner).focus(); }));
@@ -328,6 +342,7 @@
   const track = (event, label) => {
     const params = { content_name: label, page: location.pathname, lang: pageLang };
     if (pixelOn && window.fbq) window.fbq('track', event, params);
+    if (gtmOn) window.dataLayer.push({ event, ...params });
     if (location.hostname === 'localhost' || body.classList.contains('debug')) console.info('[track]', event, params);
   };
   window.wsTrack = track;

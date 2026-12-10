@@ -248,7 +248,7 @@ return [
         'terms'         => 'Genel Şartlar',
         'cookie_settings' => 'Çerez ayarları',
         'consent_title' => 'Bir çerez alır mısınız?',
-        'consent_text'  => 'İzninizle, Instagram ve Facebook’taki reklamlarımızın işe yarayıp yaramadığını ölçtüğümüz {pixel}’i yüklüyor ve {reels} gösteriyoruz (her iki durumda da veriler ABD’ye de aktarılır). İzninizi istediğiniz zaman “Çerez ayarları” üzerinden geri alabilirsiniz. Ayrıntılar: {privacy} · {imprint}.',
+        'consent_text'  => 'İzninizle, web sitemizin nasıl kullanıldığını ve reklamlarımızın işe yarayıp yaramadığını ölçtüğümüz {pixel}’i ve {gtm}’ı yüklüyor ve {reels} gösteriyoruz (her durumda veriler ABD’ye de aktarılır). İzninizi istediğiniz zaman “Çerez ayarları” üzerinden geri alabilirsiniz. Ayrıntılar: {privacy} · {imprint}.',
         'consent_privacy' => 'Gizlilik politikası',
         'consent_needed' => 'Sadece gerekli olanlar',
         'consent_all'   => 'Tümünü kabul et',

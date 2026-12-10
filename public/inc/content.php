@@ -83,6 +83,7 @@ return [
 
     'tracking' => [
         'meta_pixel_id' => '1159790469712035', // Datensatz „WhirlStudio Website“ (Business-Portfolio Whirlstudio.Hamburg), angelegt 05.11.2026. Leer = Pixel lädt nicht.
+        'gtm_id' => 'GTM-ML8SZKDH', // Google Tag Manager, vom Nutzer am 10.12.2026 geliefert. Lädt nur nach Einwilligung. Leer = GTM lädt nicht.
     ],
 
     // Instagram-Reels über dem Footer auf jeder Seite (Nutzer 23.11.2026). Laden nur mit Einwilligung oder per Klick.
@@ -459,7 +460,7 @@ return [
         'terms'         => 'AGB',
         'cookie_settings' => 'Cookie-Einstellungen',
         'consent_title' => 'Darf’s ein Cookie sein?',
-        'consent_text'  => 'Mit deiner Einwilligung laden wir den {pixel}, mit dem wir messen, ob unsere Anzeigen auf Instagram und Facebook funktionieren, und zeigen {reels} an (Datenübertragung jeweils auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der {privacy} · {imprint}.',
+        'consent_text'  => 'Mit deiner Einwilligung laden wir den {pixel} und den {gtm}, mit denen wir messen, wie unsere Website genutzt wird und ob unsere Anzeigen funktionieren, und zeigen {reels} an (Datenübertragung jeweils auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der {privacy} · {imprint}.',
         'consent_privacy' => 'Datenschutzerklärung',
         'consent_needed' => 'Nur notwendige',
         'consent_all'   => 'Alle akzeptieren',

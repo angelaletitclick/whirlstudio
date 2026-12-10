@@ -3,7 +3,7 @@ require __DIR__ . '/inc/bootstrap.php';
 $title = t('privacy_title');
 $path = '/datenschutz';
 // Mindestfassung (Nutzer 23.11.2026), erstellt nach den tatsächlich eingesetzten Diensten:
-// IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src, ws_lang seit 03.12.2026), Meta Pixel mit Einwilligung,
+// IONOS-Hosting, Server-Logfiles, localStorage (ws_consent, ws_src, ws_lang seit 03.12.2026), Meta Pixel mit Einwilligung, Google Tag Manager mit Einwilligung (seit 10.12.2026),
 // Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail, WhatsApp-Link seit 25.11.2026 (Nummer wird nicht angezeigt).
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
@@ -34,17 +34,21 @@ ob_start(); ?>
 <p>Nur mit deiner Einwilligung setzen wir den Meta Pixel der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, ein. Damit messen wir, ob Besucher über unsere Anzeigen auf Facebook und Instagram kommen und z. B. den Buchungskalender öffnen oder uns eine E-Mail schreiben. Dabei werden u. a. deine IP-Adresse, Geräte- und Browserinformationen, die besuchten Seiten und diese Aktionen an Meta übertragen. Meta kann die Daten mit deinem Facebook- oder Instagram-Konto verknüpfen und auch für eigene Zwecke nutzen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
 <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Für die gemeinsame Verarbeitung mit Meta besteht eine Vereinbarung nach Art. 26 DSGVO. Mehr in der <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.</p>
 
-<h2 id="instagram">6. Instagram-Reels</h2>
+<h2 id="gtm">6. Google Tag Manager</h2>
+<p>Nur mit deiner Einwilligung setzen wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, ein. Der Tag Manager ist ein Werkzeug, mit dem wir Mess- und Werbedienste auf unserer Website verwalten; er lädt diese Dienste nur, wenn du eingewilligt hast. Beim Laden erhält Google u. a. deine IP-Adresse sowie Geräte- und Browserinformationen. Eine Übertragung in die USA ist möglich; Google ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+<p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Mehr in der <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.</p>
+
+<h2 id="instagram">7. Instagram-Reels</h2>
 <p>Am Ende vieler Seiten zeigen wir Videos (Reels) aus unserem Instagram-Kanal. Anbieter ist die Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland. Die Reels werden erst geladen, wenn du im Cookie-Banner „Alle akzeptieren“ wählst oder auf „Reels anzeigen“ klickst. Vorher werden keine Daten an Meta übertragen. Beim Laden erhält Meta u. a. deine IP-Adresse, Geräte- und Browserinformationen und die besuchte Seite; Meta kann Cookies setzen und die Daten mit deinem Instagram- oder Facebook-Konto verknüpfen. Eine Übertragung in die USA ist möglich; Meta ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Mehr in der <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.</p>
 
-<h2>7. Google Maps</h2>
+<h2>8. Google Maps</h2>
 <p>Auf unserer Website gibt es nur einen Link zu Google Maps. Es werden keine Karten eingebunden. Erst wenn du auf den Link klickst, wirst du zu Google weitergeleitet; dort gelten die Datenschutzbestimmungen von Google.</p>
 
-<h2>8. Kontakt per E-Mail und WhatsApp</h2>
+<h2>9. Kontakt per E-Mail und WhatsApp</h2>
 <p>Wenn du uns schreibst, verarbeiten wir deine Angaben (z. B. Name, E-Mail-Adresse, Anliegen), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Buchung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, wenn sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 <p>Für WhatsApp verlinken wir nur auf den Dienst (wa.me). Beim Laden unserer Seiten werden keine Daten an WhatsApp übertragen. Erst wenn du den Link anklickst und uns schreibst, verarbeitet die WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, deine Daten (z. B. Telefonnummer, Nachrichteninhalte, Metadaten), auch in den USA. Es gelten die Datenschutzhinweise von WhatsApp. Wenn du das nicht möchtest, schreib uns lieber per E-Mail.</p>
 
-<h2>9. Deine Rechte</h2>
+<h2>10. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Eine kurze Nachricht an die oben genannten Kontaktdaten genügt.</p>
 <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg.</p>
 <?php $body = ob_get_clean();

@@ -52,6 +52,7 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
 </head>
 <body class="d-<?= e($design) ?><?= $landing ? ' is-landing' : '' ?>"
       data-pixel="<?= e($C['tracking']['meta_pixel_id']) ?>"
+      data-gtm="<?= e($C['tracking']['gtm_id'] ?? '') ?>"
       <?php if (!empty($meta['view'])): ?>data-view="<?= e($meta['view']) ?>"<?php endif; ?>>
 <a class="skip" href="#main"><?= e(t('skip')) ?></a>
 
