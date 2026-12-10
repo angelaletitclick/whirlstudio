@@ -305,6 +305,9 @@
     if (gtmOn || !gtmId) return;
     gtmOn = true;
     window.dataLayer = window.dataLayer || [];
+    /* Consent Mode v2: GTM lädt nur nach „Alle akzeptieren“, daher alles erteilt */
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     const s = document.createElement('script');
     s.async = true;
