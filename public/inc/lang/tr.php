@@ -374,4 +374,212 @@ return [
         ['text' => 'Eşi benzeri olmayan harika bir yer.', 'translated' => true],
         ['text' => 'Tim harika bir ev sahibi – sorun olduğunda çok iyi çözüldü ve kendisine her zaman ulaşılabildi. Kesinlikle tekrar geleceğiz', 'translated' => true],
     ],
+
+    // Anlassseiten (Übersetzung von content.php → landings, Stand 14.12.2026). Nur Texte; Bilder, Preise, live usw. kommen aus content.php.
+    // Fehlt hier ein slug, gibt es die Seite nur auf Deutsch. Bildlisten: [1 => Alt-Text] in gleicher Reihenfolge.
+    'landings' => [
+        'valentinstag-hamburg' => [
+            'nav'      => 'Sevgililer Günü',
+            'title'    => 'Hamburg’da Sevgililer Günü – kendi jakuzinizle konaklama | WhirlStudio',
+            'description' => 'Hamburg’da Sevgililer Günü 2027: akşamdan ertesi sabaha kadar kendi jakuzisi olan bütün bir daire. 14 Şubat gecesi {price_week}, 12–14 Şubat hafta sonu {price_weekend}.',
+            'eyebrow'  => 'Sevgililer Günü 2027 · Hamburg',
+            'h1'       => 'Hamburg’da kendi jakuzinizle Sevgililer Günü',
+            'lead'     => 'Süre sınırlı masa yok, saatlik spa yok: Sevgililer Günü’nde jakuzili bütün bir daire sizin – akşamdan ertesi sabaha kadar.',
+            'lead_short' => 'Jakuzili bütün bir daire – akşamdan sabaha kadar.',
+            'hero_alt' => 'Gül yapraklı yatakta elleriyle kalp yapan çift silueti, yanında bir çikolata kutusu – avizeli ve şömineli VIBE stüdyosunda',
+            'intro' => [
+                'title' => 'İki kişilik bir akşam yemeğinden fazlası',
+                'paras' => [
+                    'Güller, restoran, hesap – ve akşam saat on birde bitiyor mu? Bu yıl değil. Akşam giriş yapıyorsunuz ve o andan itibaren daire sadece sizin: 100 m²’nin üzerinde alan, yaklaşık 37 °C’lik büyük bir jakuzi, kendi mutfağınız ve bir boxspring yatak. Kimse kapıyı çalmıyor, kimse masayı toplamıyor.',
+                    'Akşamın nasıl geçeceğine siz karar veriyorsunuz: kendi süsünüz, kendi içecekleriniz ve kendi temponuzla. Ertesi sabah da hiçbir yere yetişmeniz gerekmiyor – çıkış {checkout}.',
+                ],
+                'images' => [
+                    [1 => 'Avizeli, mumlu ve yatağında gül yaprakları olan yatak odası'],
+                    [1 => 'Beyaz sandalyeli, avizeli ve aynalı yemek odası'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Sevgililer Günü’nüz için fikirler',
+                'items' => [
+                    ['title' => 'Kendi pişirdiğiniz mum ışığında akşam yemeği', 'text' => 'PRETTY’de avizenin altında büyük bir yemek masası, ayrıca ocaklı ve fırınlı bir mutfak sizi bekliyor (VIBE’da ocak var). En sevdiğiniz yemeği birlikte pişirin – bardaklar ve tabaklar hazır.'],
+                    ['title' => 'Önce yemeğe çıkın, sonra suya dalın', 'text' => 'Yemeği başkası mı yapsın? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz. Giriş {checkin} – sonrasında jakuzi sizi bekliyor.'],
+                    ['title' => 'Sadece ikiniz için süslenmiş', 'text' => 'Kalp balonlar, mumlar, yatakta güller, fotoğraflarınızla bir girland: size uyan her şeyi getirin. Yalnızca jakuzi suyuna hiçbir şey konmaz, gül yaprağı bile.'],
+                    ['title' => 'Sizin köpüklü şarabınız, sizin çikolatalarınız', 'text' => 'En sevdiğiniz köpüklü şarabı, kokteyl malzemelerini ya da çilekleri getirin. İçecek menüsü ve paket ücreti yok.'],
+                    ['title' => 'Jakuzinin yanında şömine ateşi', 'text' => 'Jakuzinin hemen yanında büyük bir TV var (PRETTY’de 75″, VIBE’da 65″). Bir şömine ateşi açın, LED aydınlatmayı sevdiğiniz renge ayarlayın ve 40 LED mumu yakın.'],
+                    ['title' => 'Uyuyun, sonra köşedeki kafede kahvaltı', 'text' => 'Çıkış {checkout}. Bizde kahvaltı yok, ama yakında kafeler var – misafir sorumlunuz önerilerini memnuniyetle paylaşır.'],
+                ],
+                'image_alt' => 'Kalp balonlar, mumlar ve şömine ateşiyle çevrili ışıklı jakuzide kadeh tokuşturan çift silueti',
+            ],
+            'dates' => [
+                'title' => 'Sevgililer Günü 2027 için tarihleriniz',
+                'text'  => '14 Şubat pazar gününe denk geliyor. Seçim sizin: hafta içi fiyatıyla pazardan pazartesiye Sevgililer gecesi ya da öncesindeki bütün hafta sonu – jakuzide iki akşam ve arada Hamburg için bir cumartesi.',
+                'items' => [
+                    ['tag' => 'Sevgililer gecesi', 'when' => 'Pazar 14.02. → Pazartesi 15.02.2027'],
+                    ['tag' => 'Sevgililer hafta sonu', 'when' => 'Cuma 12.02. → Pazar 14.02.2027'],
+                ],
+                'note'  => 'Hafta sonu en az 2 gece rezervasyon yapılabilir. Tarihinizin hâlâ müsait olup olmadığını takvimde görebilirsiniz.',
+            ],
+            'faq_extra' => [
+                ['q' => 'WhirlStudio’da Sevgililer Günü 2027 ne kadar?', 'a' => '14 Şubat 2027 bir pazar günü. Pazardan pazartesiye gece 2 kişi için {price_week}, 12.02. cumadan 14.02. pazara hafta sonu 2 gece için {price_weekend}. Tüm fiyatlara %7 KDV ve Hamburg turist vergisi dahildir.'],
+                ['q' => 'Daireyi önceden gizlice süsleyebilir miyim?', 'a' => 'Bir sürpriz planlıyorsanız bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+            ],
+            'closing' => 'Sevgililer gecenizi şimdi ayırtın',
+        ],
+
+        'private-spa-hamburg' => [
+            'nav'      => 'Gece boyu özel spa',
+            'title'    => 'Hamburg’da gece boyu özel spa – kendi jakuzinizle | WhirlStudio',
+            'description' => 'Hamburg’da birkaç saat yerine bütün bir gece özel spa: kendi jakuziniz, sadece size ait 100 m²’nin üzerinde alan, çıkış {checkout}. 2 kişi için {price_week}’dan başlayan fiyatlarla.',
+            'eyebrow'  => 'Özel spa · Hamburg',
+            'h1'       => 'Hamburg’da özel spa – bütün gece sizin',
+            'lead'     => 'Saatlik dilim yok, saate bakmak yok: kendi jakuzisi olan bütün bir daire, akşamdan ertesi sabaha kadar.',
+            'lead_short' => 'Kendi jakuziniz – bütün gece, saatlik dilim olmadan.',
+            'hero_alt' => 'VIBE stüdyosunda kalp balonlu, mumlu ve TV’de şömine görüntüsü olan jakuzi',
+            'intro' => [
+                'title' => 'Neden sadece iki saat?',
+                'paras' => [
+                    'Özel spa genellikle birkaç saatliğine ayrılır. Daha yeni ısınmışken saate bakmaya başlarsınız. Bizde bütün bir gece ayırtıyorsunuz – ve jakuzi bunun sadece bir parçası.',
+                    'Akşam giriş yapıyorsunuz (giriş {checkin}) ve 100 m²’nin üzerinde alan sizin: jakuzi, XXL koltuklu oturma odası, mutfak, duşlu banyo ve boxspring yataklı bir yatak odası. Suya girin, koltuğa uzanın, yine suya. Yorulduğunuzda yatak sadece birkaç adım ötede.',
+                ],
+                'images' => [
+                    [1 => 'VIBE stüdyosunda mumlu, kalp balonlu ve TV’de şömine ateşi olan ışıklı jakuzi'],
+                    [1 => 'Beyaz XXL koltuklu, asma sandalyeli ve jakuzili oturma alanı'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Gece boyu özel spanız',
+                'items' => [
+                    ['title' => 'İstediğiniz kadar suya girin', 'text' => 'Dolan bir zaman dilimi yok. Jakuzi yaklaşık 37 °C ve girişten çıkışa kadar sizin.'],
+                    ['title' => 'Her rezervasyon için temiz su', 'text' => 'Her konaklamadan önce jakuzi dezenfekte edilir ve temiz suyla yeniden doldurulur. Asla önceki misafirlerin suyuna girmezsiniz.'],
+                    ['title' => 'Tek bir oda yerine bütün bir daire', 'text' => 'Hamburg-Hohenfelde’nin tam ortasında sadece size ait 100 m²’nin üzerinde alan: oturma odası, yatak odası, mutfak ve duşlu banyo. Resepsiyon yok, başka misafir yok.'],
+                    ['title' => 'İstediğiniz atmosfer', 'text' => 'Kişiye özel LED aydınlatma, 40 LED mum ve jakuzinin hemen yanında şömine ateşinin titrediği büyük bir TV.'],
+                    ['title' => 'İki kişi ya da arkadaşlarla', 'text' => 'Stüdyolar {capacity} için ayırtılabilir. Hem iki kişilik bir spa randevusu hem de sevdiklerinizle bir wellness akşamı için ideal.'],
+                    ['title' => 'Atıştırmalık ve içecekleri getirin', 'text' => 'İçecek menüsü yok, paket ücreti yok. Bardaklar, tabaklar ve kahve makinesi hazır, kahve ve çay dahildir.'],
+                ],
+                'image_alt' => 'PRETTY stüdyosunda mavi aydınlatmalı, mumlu ve kalp balonlu jakuzi',
+            ],
+            'faq_extra' => [
+                ['q' => 'Jakuzi ne kadar temiz?', 'a' => 'Her yeni rezervasyon için jakuzi özenle dezenfekte edilir ve temiz suyla yeniden doldurulur. Lütfen kullanmadan önce duş alın ve suya şampuan, banyo katkısı veya gül yaprağı gibi hiçbir şey eklemeyin.'],
+                ['q' => 'Özel spayı sadece birkaç saatliğine ayırtabilir miyiz?', 'a' => 'Hayır. Bizde saatlik rezervasyon yok: her zaman bütün bir gece ayırtıyorsunuz, giriş {checkin}, ertesi sabah çıkış {checkout}.'],
+            ],
+            'closing' => 'Bütün gece için özel spanız',
+        ],
+
+        'junggesellinnenabschied-hamburg' => [
+            'nav'      => 'Bekârlığa veda partisi',
+            'title'    => 'Hamburg’da bekârlığa veda partisi – jakuzili özel spa | WhirlStudio',
+            'description' => 'Hamburg’da bekârlığa veda: 8 kişiye kadar dev jakuzili bütün bir daire, kendi içecekleriniz ve süsleriniz serbest. Bütün grup için gecelik {price_group}’dan başlayan fiyatlarla.',
+            'eyebrow'  => 'Bekârlığa veda · Hamburg',
+            'h1'       => 'Hamburg’da kendi jakuzinizle bekârlığa veda partisi',
+            'lead'     => 'Gelin, kızları ve sadece size ait bütün bir daire: dev jakuzi, XXL koltuk ve 8 kişiye kadar yer – akşamdan ertesi sabaha kadar.',
+            'lead_short' => 'Jakuzili bütün bir daire – 8 kişiye kadar.',
+            'hero_alt' => 'Silüetler: duvaklı gelin ve üç arkadaşı jakuzinin önünde konfeti içinde dans ediyor, etrafta balonlar – PRETTY stüdyosunda',
+            'intro' => [
+                'title' => 'Herkesin uzun süre konuşacağı bekârlığa veda',
+                'paras' => [
+                    'Kalabalık kulüp yok, kendi sesinizi duyamadığınız bar yok. WhirlStudio’da bekârlığa veda partisinde 100 m²’nin üzerinde alan sadece sizin: 6 kişinin aynı anda sığdığı dev bir jakuzi, XXL koltuk, büyük TV’ler ve kendi mutfağınız.',
+                    'Kutlamak açıkça serbest, yalnızca lütfen yüksek sesle değil. İçecekleri, atıştırmalıkları ve süsleri paket ücreti olmadan kendiniz getiriyorsunuz. Sonradan dışarı çıkmak isteyenler için: Lange Reihe ve Dış Alster yürüme mesafesinde.',
+                ],
+                'images' => [
+                    [1 => 'Silüetler: duvaklı gelin ve arkadaşları koltukta köpüklü şarapla kadeh tokuşturuyor – PRETTY stüdyosunda balonlu ve mumlu oturma odası'],
+                    [1 => 'Silüetler: VIBE stüdyosunda avizenin altında büyük yatakta köpüklü şarap ve yastıklarla dört arkadaş'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Bekârlığa veda partiniz için fikirler',
+                'items' => [
+                    ['title' => 'Jakuzide köpüklü karşılama', 'text' => 'Varır varmaz gelinin şerefine kadeh kaldırın – 6 kişinin aynı anda sığdığı yaklaşık 37 °C’lik jakuzide. Bardaklar hazır, köpüklü şarabı siz getirin.'],
+                    ['title' => 'Her şey gelin temalı', 'text' => 'Kuşak, balonlar, girlandlar, bir fotoğraf duvarı: gelin için planladığınız her şeyi getirin ve bütün stüdyoyu süsleyin. Yalnızca jakuzi suyuna hiçbir şey konmaz.'],
+                    ['title' => 'XXL koltuk etrafında oyunlar', 'text' => 'Gelini ne kadar iyi tanıyorsunuz? Bilgi yarışması, tombala ya da tuvalet kâğıdından gelinlik – XXL koltukta ve etrafında hepinize yer var.'],
+                    ['title' => 'Pizza, atıştırmalık ya da ev yemeği', 'text' => 'Yemek sipariş edin ya da birlikte pişirin: PRETTY’de büyük bir yemek masası, ocak ve fırın, VIBE’da ocaklı ve bar masalı bir mutfak var.'],
+                    ['title' => 'Sonra şehre çıkın', 'text' => 'Lange Reihe ve Dış Alster yürüme mesafesinde, metroya yaklaşık 5 dakika. Döndüğünüzde jakuzi sizi bekliyor.'],
+                    ['title' => 'Ya da bütün hafta sonu', 'text' => 'Cumadan pazara iki gece {price_group_weekend}, 8 kişiye kadar – arada Hamburg için koca bir cumartesiyle.'],
+                ],
+                'image_alt' => 'Kalp balonlar, mumlar ve şömine ateşiyle çevrili ışıklı jakuzide köpüklü şarapla kadeh tokuşturan dört kadın silueti',
+            ],
+            'faq_extra' => [
+                ['q' => 'WhirlStudio’da bekârlığa veda partisi ne kadar?', 'a' => '8 kişiye kadar hafta içi bir gece {price_group}, cumadan pazara hafta sonu 2 gece için {price_group_weekend}. Hafta içi 8 kişide kişi başı yaklaşık {price_group_pp} eder. Tüm fiyatlara %7 KDV ve Hamburg turist vergisi dahildir.'],
+                ['q' => 'Herkes jakuziye sığar mı?', 'a' => 'Jakuzi 6 kişi için yapılmıştır. Sekiz kişiyseniz sırayla girin.'],
+            ],
+            'closing' => 'Gelini kendi jakuzinizle kutlayın',
+            'closing_alt' => 'XXL koltuklu, mumlu ve tavanında balonlar olan oturma odası',
+        ],
+
+        'heiratsantrag-hamburg' => [
+            'nav'      => 'Evlilik teklifi',
+            'title'    => 'Hamburg’da evlilik teklifi – kendi jakuzili özel spada | WhirlStudio',
+            'description' => 'Hamburg’da seyircisiz evlilik teklifi: jakuzili bütün bir daire, mum ışığı ve kendi süsleriniz – bütün gece sadece ikiniz için. Gecelik {price_week}’dan başlayan fiyatlarla.',
+            'eyebrow'  => 'Evlilik teklifi · Hamburg',
+            'h1'       => 'Hamburg’da evlilik teklifi – seyircisiz',
+            'lead'     => 'Herkesin izlediği bir restoran yok: teklifinizi sadece ikinizin olduğu yerde yapın – mum ışığında, kendi jakuzinizle ve bütün gece sizin.',
+            'lead_short' => 'Mum ışığında teklifiniz – jakuziyle, seyircisiz.',
+            'hero_alt' => 'Silüetler: elinde yüzükle diz çökmüş erkek, şaşkınlıkla ellerini yüzüne götüren kadın – balonlu ve mumlu oturma odasında',
+            'intro' => [
+                'title' => 'Bu an sadece sizin',
+                'paras' => [
+                    'Dolu bir restoranda evlilik teklifi mi? Bazıları için bir hayal, çoğu için bir kâbus. WhirlStudio’da tamamen baş başasınız: bütün bir daire, başka misafir yok ve yanlış anda köşeden çıkan kimse yok.',
+                    'Her şeyi hayal ettiğiniz gibi hazırlıyorsunuz – mumlar, güller, çalma listeniz, yüzük. Ve “evet”ten sonra öylece kalıyorsunuz: jakuzide köpüklü şarapla, ertesi sabah da acele etmeden, çıkış {checkout}.',
+                ],
+                'images' => [
+                    [1 => 'Avizeli, gül yapraklı ve TV’de şömine görüntüsü olan yatak odası'],
+                    [1 => 'Gül yapraklarından kalp olan yatak'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Teklifinizi böyle planlayın',
+                'items' => [
+                    ['title' => 'Sürprizi hazırlamak', 'text' => 'Teklif sürpriz olacaksa bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+                    ['title' => 'Bir ışık denizi', 'text' => 'Kişiye özel LED aydınlatma ve 40 LED mum zaten hazır. Yanına güller, kalp balonlar ya da sorunuzun yazdığı bir ışık zinciri getirin.'],
+                    ['title' => 'Doğru anı beklemek', 'text' => 'Yemek masasında mum ışığında akşam yemeğinde, XXL koltukta ya da jakuzide – bütün gece sizin. İpucu: yüzüğü suya sokmamak daha iyi.'],
+                    ['title' => 'Güller yatağa, suya değil', 'text' => 'Yatakta gül yapraklarından bir kalp harika görünür. Lütfen jakuzi suyuna hiçbir şey koymayın, gül yaprağı bile.'],
+                    ['title' => '“Evet”ten sonra kadeh kaldırın', 'text' => 'En sevdiğiniz köpüklü şarabı getirin. Bardaklar hazır, içecek paketi yok.'],
+                    ['title' => 'Eve dönüş yok, taksi yok', 'text' => 'Bütün gece kalıyorsunuz. Ertesi sabah kafeler ve fırınlar yürüme mesafesinde – nişanlı olarak ilk kahvaltınız için.'],
+                ],
+                'image_alt' => 'Kalp balonlar, mumlar ve şömine ateşiyle çevrili ışıklı jakuzide kadeh tokuşturan çift silueti',
+            ],
+            'faq_extra' => [
+                ['q' => 'Teklif için bir gece ne kadar?', 'a' => '2 kişi için hafta içi bir gece {price_week}, cumadan pazara hafta sonu 2 gece için {price_weekend}. Tüm fiyatlara %7 KDV ve Hamburg turist vergisi dahildir.'],
+                ['q' => 'Tekliften önce stüdyoyu tek başıma hazırlayabilir miyim?', 'a' => 'Bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+            ],
+            'closing' => 'Kendi jakuzinizle “evet”iniz',
+        ],
+
+        'geburtstag-hamburg' => [
+            'nav'      => 'Doğum günü',
+            'title'    => 'Hamburg’da doğum günü kutlayın – jakuzili özel spa | WhirlStudio',
+            'description' => 'Hamburg’da farklı bir doğum günü: kendi jakuzisi olan bütün bir daire, iki kişi ya da 8 kişiye kadar. Kendi içecekleriniz, pastanız ve süsleriniz serbest. Gecelik {price_week}’dan başlayan fiyatlarla.',
+            'eyebrow'  => 'Doğum günü · Hamburg',
+            'h1'       => 'Hamburg’da doğum günü kutlayın – kendi jakuzinizle',
+            'lead'     => 'İki kişilik bir sürpriz ya da sevdiklerinizle: jakuzili bütün bir daire, sizin pastanız, sizin süsünüz – ve kutlamak için bütün gece.',
+            'lead_short' => 'İki kişi ya da 8 kişiye kadar – jakuzili bütün bir daire.',
+            'hero_alt' => 'Silüetler: jakuzinin önünde pasta ve köpüklü şarapla kutlama yapan dört arkadaş, etrafta balonlar ve mumlar – PRETTY stüdyosunda',
+            'intro' => [
+                'title' => 'Paketlenemeyen bir hediye',
+                'paras' => [
+                    'Bir parfüm daha, bir restoran hediye çeki daha? Bunun yerine uzun süre konuşulacak bir gece hediye edin: 100 m²’nin üzerinde bütün bir daire, yaklaşık 37 °C’lik dev bir jakuzi ve tüm stüdyoda ambiyans ışığı.',
+                    'İster iki kişilik romantik bir gece, ister arkadaşlarla parti – stüdyo {capacity} için ayırtılabilir. Kutlamak açıkça serbest, yalnızca lütfen yüksek sesle değil.',
+                ],
+                'images' => [
+                    [1 => 'Çift siluetleri: kadın maytaplı bir pasta getiriyor, erkek sevinçle kollarını kaldırıyor – jakuzinin önünde, etrafta balonlar ve mumlar'],
+                    [1 => 'Silüetler: erkek koltukta kadına bir hediye veriyor, kadın seviniyor – PRETTY stüdyosunda balonlu ve mumlu oturma odası'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Doğum gününüz için fikirler',
+                'items' => [
+                    ['title' => 'Gece yarısı pasta', 'text' => 'Pastayı getirin, mutfakta saklayın ve tam saat 00:00’da mumları yakın. Tabaklar, bardaklar ve kahve makinesi hazır.'],
+                    ['title' => 'Doğum günü renklerinde stüdyo', 'text' => 'Rakam balonları, girlandlar, serpantinler: doğum günü sahibinin seveceği şekilde süsleyin. Yalnızca jakuzi suyuna hiçbir şey konmaz.'],
+                    ['title' => 'İki kişi: sürpriz gece', 'text' => 'Sadece “bir çanta hazırla” deyin – gerisini stüdyo halleder: jakuzi, boxspring yatak ve çıkış ancak {checkout}.'],
+                    ['title' => 'Arkadaşlarla: özel spada parti', 'text' => '8 kişiye kadar, 6’sı aynı anda jakuzide. İçecekleri ve atıştırmalıkları paket ücreti olmadan kendiniz getiriyorsunuz.'],
+                    ['title' => 'Kendi yaptığınız doğum günü yemeği', 'text' => 'PRETTY’de avizeli büyük bir yemek masası, ayrıca ocak ve fırın sizi bekliyor. VIBE’da ocaklı ve bar masalı bir mutfak var.'],
+                    ['title' => 'Ertesi sabah', 'text' => 'Fırınlar ve kafeler yürüme mesafesinde – bir akşamdan uzun süren bir doğum günü için.'],
+                ],
+                'image_alt' => 'VIBE stüdyosunda çilekli, köpüklü şaraplı, mumlu ve kalp balonlu jakuzi',
+            ],
+            'faq_extra' => [
+                ['q' => 'Bir doğum günü gecesi ne kadar?', 'a' => 'Hafta içi 2 kişi için {price_week} ya da 8 kişiye kadar {price_group}. Hafta sonu (cumadan pazara, 2 gece) {price_weekend} veya {price_group_weekend}. Tüm fiyatlara %7 KDV ve Hamburg turist vergisi dahildir.'],
+            ],
+            'closing' => 'Doğum gününüzü kendi jakuzinizle kutlayın',
+        ],
+    ],
 ];

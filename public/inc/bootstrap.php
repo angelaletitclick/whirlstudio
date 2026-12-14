@@ -157,11 +157,13 @@ function landing_pages(): array
  *  $audience = nur die für /paare bzw. /gruppen, $menuOnly = nur die mit 'menu' => true. */
 function landing_links(?string $audience = null, bool $menuOnly = false): array
 {
-    global $C, $LANG;
+    global $C, $C_DE, $LANG;
     $out = [];
     $pages = landing_pages();
     if (LOCAL_PREVIEW) {
-        foreach ($C['landings'] ?? [] as $slug => $_) $pages[$slug] ??= ['de'];
+        foreach ($C_DE['landings'] ?? [] as $slug => $_) {
+            $pages[$slug] ??= array_values(array_filter(array_keys(LANGS), fn($c) => $c === 'de' || isset(lang_data($c)['landings'][$slug])));
+        }
     }
     foreach ($pages as $slug => $langs) {
         $L = $C['landings'][$slug];
