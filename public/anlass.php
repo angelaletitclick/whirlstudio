@@ -26,6 +26,7 @@ $fill = fn(string $s) => strtr($s, [
     '{price_weekend}' => eur($cards[1]['amount'] ?? $cards[0]['amount']),
     '{price_group}' => eur($gcards[0]['amount']),
     '{price_group_weekend}' => eur($gcards[1]['amount'] ?? $gcards[0]['amount']),
+    '{price_group_pp}' => eur((int) ceil($gcards[0]['amount'] / max(1, $C['capacity']['max']))),
     '{capacity}' => $C['capacity']['label'],
     '{checkin}' => $C['times']['checkin'],
     '{checkout}' => $C['times']['checkout'],

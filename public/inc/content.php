@@ -451,8 +451,8 @@ return [
     //   dates (optional: Termine mit Preis statt der allgemeinen Preiskarten, gleiche Stelle; 'card' = Index in prices.cards),
     //   faq (Schlüssel), faq_extra, closing,
     //   closing_image/closing_alt (optional, sonst Titelbild).
-    // Noch offen (Fahrplan): junggesellinnenabschied-hamburg (Personenzahl 8 und Gruppenpreis jetzt bekannt, siehe 'prices'),
-    //   heiratsantrag-hamburg, geburtstag-hamburg (Februar). Neue Seite = Block kopieren, eigene Texte (keine Merkmale-Liste), nur Fakten aus dieser Datei.
+    // {price_group_pp} = Gruppenpreis unter der Woche geteilt durch capacity.max (aufgerundet).
+    // Neue Seite = Block kopieren, eigene Texte (keine Merkmale-Liste), nur Fakten aus dieser Datei.
     'landings' => [
         // ENTWURF 10.12.2026, Texte neu geschrieben (Nutzer 10.12.2026: eigene Texte, echte Ideen statt der üblichen Merkmale).
         // Nur Fakten aus dieser Datei (Ausstattung, Zeiten, Regeln), Preise aus Smoobu (geprüft 10.12.2026).
@@ -560,6 +560,147 @@ return [
                 ['q' => 'Können wir das Private Spa auch nur für ein paar Stunden buchen?', 'a' => 'Nein. Bei uns gibt es keine stundenweise Buchung: Ihr bucht immer eine ganze Nacht, Check-in {checkin}, Check-out am nächsten Morgen {checkout}.'],
             ],
             'closing' => 'Euer Private Spa für die ganze Nacht',
+        ],
+
+        // ENTWURF 14.12.2026 (Nutzer: Seiten für JGA, Heiratsantrag und Geburtstag anlegen). Nur Fakten aus dieser Datei.
+        // TODO Kunde: Texte freigeben. Ziel laut Fahrplan: JGA bis Ende Januar, Antrag und Geburtstag im Februar 2027.
+        'junggesellinnenabschied-hamburg' => [
+            'live'     => false,
+            'menu'     => false,
+            'audience' => ['gruppen'],
+            'nav'      => 'Junggesellinnenabschied',
+            'title'    => 'Junggesellinnenabschied in Hamburg – Private Spa mit Whirlpool | WhirlStudio',
+            'description' => 'JGA in Hamburg: ein ganzes Apartment mit riesigem Whirlpool für bis zu 8 Personen, eigene Getränke und Deko erlaubt. Ab {price_group} pro Nacht für die ganze Gruppe.',
+            'eyebrow'  => 'Junggesellinnenabschied · Hamburg',
+            'h1'       => 'Junggesellinnenabschied in Hamburg mit eigenem Whirlpool',
+            'lead'     => 'Die Braut, ihre Mädels und ein ganzes Apartment nur für euch: riesiger Whirlpool, XXL-Couch und Platz für bis zu 8 – vom Abend bis zum nächsten Morgen.',
+            'lead_short' => 'Ein ganzes Apartment mit Whirlpool – für bis zu 8 Personen.',
+            'hero'     => 'hero-party',
+            'hero_m'   => 'hero-party-m',
+            'hero_alt' => 'Party im beleuchteten Whirlpool mit Ballons und Kerzen',
+            'intro' => [
+                'title' => 'Der JGA, über den alle noch lange reden',
+                'paras' => [
+                    'Kein überfüllter Club, keine Bar, in der ihr euer eigenes Wort nicht versteht. Beim JGA im WhirlStudio habt ihr über 100 qm nur für euch: einen riesigen Whirlpool, in dem 6 von euch gleichzeitig Platz haben, eine XXL-Couch, große TVs und eine eigene Küche.',
+                    'Feiern ist ausdrücklich erlaubt, nur bitte nicht laut. Getränke, Snacks und Deko bringt ihr selbst mit, ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
+                ],
+                'images' => [
+                    ['party-thron', 'Partygast im Glitzer-Outfit auf einem Thron-Sessel in pinkem Licht'],
+                    ['party-wohnzimmer', 'Wohnzimmer mit XXL-Couch, Kerzen und Ballons an der Decke'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Ideen für euren JGA',
+                'items' => [
+                    ['title' => 'Sektempfang im Whirlpool', 'text' => 'Stoßt gleich nach der Ankunft auf die Braut an – im Whirlpool mit rund 37 °C, in dem 6 von euch gleichzeitig Platz haben. Gläser sind da, den Sekt bringt ihr mit.'],
+                    ['title' => 'Alles im Bride-Style', 'text' => 'Schärpe, Ballons, Girlanden, eine Fotowand: Bringt mit, was ihr für die Braut geplant habt, und dekoriert das ganze Studio. Nur ins Whirlpool-Wasser kommt nichts.'],
+                    ['title' => 'Spiele rund um die XXL-Couch', 'text' => 'Wie gut kennt ihr die Braut? Quiz, Bingo oder ein Brautkleid aus Klopapier – auf und rund um die XXL-Couch habt ihr alle Platz.'],
+                    ['title' => 'Pizza, Fingerfood oder selbst gekocht', 'text' => 'Lasst euch Essen liefern oder kocht zusammen: Im PRETTY gibt es einen großen Esstisch, Herd und Ofen, im VIBE eine Küche mit Herd und Bartisch.'],
+                    ['title' => 'Später noch raus in die Stadt', 'text' => 'Die Lange Reihe und die Außenalster erreicht ihr zu Fuß, zur U-Bahn sind es ca. 5 Minuten. Und wenn ihr zurückkommt, wartet der Whirlpool.'],
+                    ['title' => 'Oder gleich das ganze Wochenende', 'text' => 'Zwei Nächte von Freitag bis Sonntag für {price_group_weekend}, für bis zu 8 Personen – mit einem ganzen Samstag für Hamburg dazwischen.'],
+                ],
+                'image' => 'gruppen-whirlpool',
+                'image_alt' => 'Vier Frauen-Silhouetten stoßen im beleuchteten Whirlpool mit Sekt an, umgeben von Herzballons, Kerzen und Kaminfeuer',
+            ],
+            'faq' => ['personen', 'party', 'mitbringen', 'ankunft', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Was kostet ein JGA im WhirlStudio?', 'a' => 'Für bis zu 8 Personen kostet eine Nacht unter der Woche {price_group}, das Wochenende von Freitag bis Sonntag {price_group_weekend} für 2 Nächte. Unter der Woche sind das bei 8 Personen rund {price_group_pp} pro Person. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+                ['q' => 'Passen alle in den Whirlpool?', 'a' => 'Der Whirlpool ist für 6 Personen gemacht. Seid ihr zu acht, wechselt ihr euch einfach ab.'],
+            ],
+            'closing' => 'Feiert die Braut mit eigenem Whirlpool',
+            'closing_image' => 'maedelsabend',
+            'closing_alt' => 'Wohnzimmer mit Ballons, Kerzen und Sekt – vier Frauen-Silhouetten feiern auf der Couch',
+        ],
+
+        // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
+        'heiratsantrag-hamburg' => [
+            'live'     => false,
+            'menu'     => false,
+            'audience' => ['paare'],
+            'nav'      => 'Heiratsantrag',
+            'title'    => 'Heiratsantrag in Hamburg – im Private Spa mit eigenem Whirlpool | WhirlStudio',
+            'description' => 'Heiratsantrag in Hamburg ohne Publikum: ein ganzes Apartment mit Whirlpool, Kerzenlicht und eurer Deko – die ganze Nacht nur für euch zwei. Ab {price_week} pro Nacht.',
+            'eyebrow'  => 'Heiratsantrag · Hamburg',
+            'h1'       => 'Heiratsantrag in Hamburg – ganz ohne Publikum',
+            'lead'     => 'Kein Restaurant, in dem alle zuschauen: Macht euren Antrag dort, wo nur ihr zwei seid – bei Kerzenlicht, mit eigenem Whirlpool und der ganzen Nacht für euch.',
+            'lead_short' => 'Euer Antrag bei Kerzenlicht – mit Whirlpool, ganz ohne Publikum.',
+            'hero'     => 'romantik-pool',
+            'hero_alt' => 'Whirlpool mit Erdbeeren, Sekt, Kerzen und Herzballon',
+            'intro' => [
+                'title' => 'Der Moment gehört nur euch',
+                'paras' => [
+                    'Ein Antrag im vollen Restaurant? Für manche ein Traum, für viele ein Albtraum. Im WhirlStudio seid ihr ganz unter euch: ein ganzes Apartment, keine anderen Gäste und niemand, der im falschen Moment um die Ecke kommt.',
+                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja bleibt ihr einfach da: mit Sekt im Whirlpool und am nächsten Morgen ohne Eile, Check-out ist {checkout}.',
+                ],
+                'images' => [
+                    ['vibe-schlafzimmer-deko', 'Schlafzimmer mit Kronleuchter, Rosenblättern und Kamin-Bild auf dem TV'],
+                    ['rosenbett', 'Bett mit einem Herz aus Rosenblättern'],
+                ],
+            ],
+            'why' => [
+                'title' => 'So plant ihr euren Antrag',
+                'items' => [
+                    ['title' => 'Die Überraschung vorbereiten', 'text' => 'Soll der Antrag eine Überraschung werden, schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+                    ['title' => 'Ein Meer aus Lichtern', 'text' => 'Individuelle LED-Beleuchtung und 40 LED-Kerzen sind schon da. Bringt dazu Rosen, Herzballons oder eine Lichterkette mit eurer Frage mit.'],
+                    ['title' => 'Den richtigen Moment abwarten', 'text' => 'Beim Candle-Light-Dinner am Esstisch, auf der XXL-Couch oder im Whirlpool – ihr habt die ganze Nacht. Tipp: Den Ring lieber nicht mit ins Wasser nehmen.'],
+                    ['title' => 'Rosen aufs Bett, nicht ins Wasser', 'text' => 'Ein Herz aus Rosenblättern auf dem Bett sieht wunderschön aus. Ins Whirlpool-Wasser kommt bitte nichts, auch keine Rosenblätter.'],
+                    ['title' => 'Anstoßen nach dem Ja', 'text' => 'Bringt euren Lieblingssekt mit. Gläser sind da, eine Getränkepauschale gibt es nicht.'],
+                    ['title' => 'Kein Heimweg, kein Taxi', 'text' => 'Ihr bleibt die ganze Nacht. Am nächsten Morgen findet ihr Cafés und Bäcker zu Fuß – für das erste Frühstück als Verlobte.'],
+                ],
+                'image' => 'paare-silhouette',
+                'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
+            ],
+            'faq' => ['mitbringen', 'ankunft', 'inklusive', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Was kostet eine Nacht für den Antrag?', 'a' => 'Für 2 Personen kostet eine Nacht unter der Woche {price_week}, das Wochenende von Freitag bis Sonntag {price_weekend} für 2 Nächte. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+                ['q' => 'Kann ich das Studio vor dem Antrag allein vorbereiten?', 'a' => 'Schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+            ],
+            'closing' => 'Euer Ja mit eigenem Whirlpool',
+        ],
+
+        // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
+        'geburtstag-hamburg' => [
+            'live'     => false,
+            'menu'     => false,
+            'audience' => ['paare', 'gruppen'],
+            'nav'      => 'Geburtstag',
+            'title'    => 'Geburtstag in Hamburg feiern – Private Spa mit Whirlpool | WhirlStudio',
+            'description' => 'Geburtstag in Hamburg mal anders: ein ganzes Apartment mit eigenem Whirlpool, zu zweit oder mit bis zu 8 Personen. Eigene Getränke, Torte und Deko erlaubt. Ab {price_week} pro Nacht.',
+            'eyebrow'  => 'Geburtstag · Hamburg',
+            'h1'       => 'Geburtstag feiern in Hamburg – mit eigenem Whirlpool',
+            'lead'     => 'Zu zweit als Überraschung oder mit euren Liebsten: ein ganzes Apartment mit Whirlpool, eure Torte, eure Deko – und die ganze Nacht zum Feiern.',
+            'lead_short' => 'Zu zweit oder mit bis zu 8 – ein ganzes Apartment mit Whirlpool.',
+            'hero'     => 'paare-geburtstag',
+            'hero_alt' => 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen',
+            'intro' => [
+                'title' => 'Ein Geschenk, das man nicht einpacken kann',
+                'paras' => [
+                    'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 qm, einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
+                    'Ob romantisch zu zweit oder als Party mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
+                ],
+                'images' => [
+                    ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'],
+                    ['pretty-wohnzimmer-party', 'Wohnzimmer mit Couch, Kerzen und Ballons an der Decke im Studio PRETTY'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Ideen für euren Geburtstag',
+                'items' => [
+                    ['title' => 'Torte um Mitternacht', 'text' => 'Bringt die Torte mit, versteckt sie in der Küche und zündet um Punkt 0 Uhr die Kerzen an. Teller, Gläser und Kaffeemaschine sind da.'],
+                    ['title' => 'Das Studio in Geburtstagsfarben', 'text' => 'Zahlenballons, Girlanden, Luftschlangen: Dekoriert, wie es dem Geburtstagskind gefällt. Nur ins Whirlpool-Wasser kommt nichts.'],
+                    ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Boxspringbett und Check-out erst {checkout}.'],
+                    ['title' => 'Mit Freunden: Party im Private Spa', 'text' => 'Bis zu 8 Personen, 6 davon gleichzeitig im Whirlpool. Getränke und Snacks bringt ihr selbst mit, ohne Pauschale.'],
+                    ['title' => 'Geburtstagsessen selbst gemacht', 'text' => 'Im PRETTY wartet ein großer Esstisch mit Kronleuchter, dazu Herd und Ofen. Im VIBE gibt es eine Küche mit Herd und Bartisch.'],
+                    ['title' => 'Am Morgen danach', 'text' => 'Bäcker und Cafés sind zu Fuß erreichbar – für einen Geburtstag, der länger dauert als einen Abend.'],
+                ],
+                'image' => 'vibe-pool-tisch',
+                'image_alt' => 'Whirlpool mit Erdbeeren, Sekt, Kerzen und Herzballon im Studio VIBE',
+            ],
+            'faq' => ['personen', 'party', 'mitbringen', 'ankunft', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Was kostet eine Geburtstagsnacht?', 'a' => 'Unter der Woche {price_week} für 2 Personen oder {price_group} für bis zu 8 Personen. Am Wochenende (Freitag bis Sonntag, 2 Nächte) {price_weekend} bzw. {price_group_weekend}. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+            ],
+            'closing' => 'Feiert euren Geburtstag mit eigenem Whirlpool',
         ],
     ],
 
