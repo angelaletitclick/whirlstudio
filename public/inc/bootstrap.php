@@ -9,6 +9,9 @@ const STAGING = false;
 // Die Testdesigns (editorial, flamingo, lagune, showa, bordeaux, rosasee, impeccable, fotoautomat, bunt-poliert,
 // salon, atelier, nocturne) wurden am 18.11.2026 auf Nutzerwunsch entfernt; sie liegen noch in der Git-Historie.
 const DESIGN_SWITCH = false;
+// Nur auf dem lokalen Testserver (php -S): Entwürfe der Anlassseiten wie freigegeben verlinken (Menü, Kapseln,
+// „Eure Anlässe“), damit man die Wege dorthin sieht. Auf IONOS (Apache) immer aus. Sitemap/hreflang bleiben unberührt.
+const LOCAL_PREVIEW = PHP_SAPI === 'cli-server';
 const DESIGNS = [
     'bunt' => 'Bunt – fröhlich & hell',
 ];
@@ -156,7 +159,11 @@ function landing_links(?string $audience = null, bool $menuOnly = false): array
 {
     global $C, $LANG;
     $out = [];
-    foreach (landing_pages() as $slug => $langs) {
+    $pages = landing_pages();
+    if (LOCAL_PREVIEW) {
+        foreach ($C['landings'] ?? [] as $slug => $_) $pages[$slug] ??= ['de'];
+    }
+    foreach ($pages as $slug => $langs) {
         $L = $C['landings'][$slug];
         if (!in_array($LANG, $langs, true)) continue;
         if ($menuOnly && empty($L['menu'])) continue;

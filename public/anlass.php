@@ -3,14 +3,14 @@
  * Anlassseite für eine Kaufsuche, z. B. /valentinstag-hamburg (SEO-Fahrplan 12/2026, „Money Page“, Tabelle 4).
  * Inhalte: content.php → 'landings'. Aufbau: oben verkaufen (Suchbegriff in H1, Nutzen, Preis, Booking-Note, Termin buchen),
  * darunter Einleitung, Ideen (eigene Texte je Anlass), Studios, Kalender, Termine/Preise (wie überall weiter unten), Gästestimmen, Ablauf, FAQ.
- * Nicht freigegeben ('live' => false): nur mit ?vorschau=1, dann noindex.
+ * Nicht freigegeben ('live' => false): nur mit ?vorschau=1 (lokal mit php -S auch ohne), dann noindex.
  */
 require __DIR__ . '/inc/bootstrap.php';
 
 $slug = $_GET['l'] ?? '';
 $L = (is_string($slug) && isset($C['landings'][$slug])) ? $C['landings'][$slug] : null;
 $langs = landing_pages()[$slug] ?? null;
-$preview = $L && !$langs && isset($_GET['vorschau']) && ($LANG === 'de' || isset(lang_data($LANG)['landings'][$slug]));
+$preview = $L && !$langs && (isset($_GET['vorschau']) || LOCAL_PREVIEW) && ($LANG === 'de' || isset(lang_data($LANG)['landings'][$slug]));
 if (!$L || (!$preview && !in_array($LANG, $langs ?? [], true))) {
     http_response_code(404);
     require __DIR__ . '/404.php';
