@@ -91,7 +91,7 @@ return [
 
     'tracking' => [
         'meta_pixel_id' => '1159790469712035', // Datensatz „WhirlStudio Website“ (Business-Portfolio Whirlstudio.Hamburg), angelegt 05.11.2026. Leer = Pixel lädt nicht.
-        'gtm_id' => 'GTM-ML8SZKDH', // Google Tag Manager, vom Nutzer am 10.12.2026 geliefert. Lädt nur nach Einwilligung. Leer = GTM lädt nicht.
+        'gtm_id' => 'GTM-NHTRJHM5', // GTM-Container (14.12.2026). Vorher stand hier versehentlich GTM-ML8SZKDH, das ist die ID des Google-Tags im Container (mit AW-18613617232). Lädt nur nach Einwilligung. Leer = GTM lädt nicht.
     ],
 
     // Instagram-Reels über dem Footer auf jeder Seite (Nutzer 23.11.2026). Laden nur mit Einwilligung oder per Klick.
