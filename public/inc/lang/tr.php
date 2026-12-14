@@ -284,7 +284,7 @@ return [
         'faq_page_lead' => 'Fiyatlar, varış, donanım ve ev kuralları bir bakışta.',
         'more_ideas'    => 'Bunlar da ilginizi çekebilir',
         'occ_title'     => 'Özel günleriniz',
-        'occ_text'      => 'Özel gününüz için fikirler ve ipuçları – bilmeniz gereken her şeyle birlikte.',
+        'occ_text'      => 'Özel gününüz için fikirler – ve onu bizde nasıl kutlayabileceğiniz.',
         'occ_more'      => 'Daha fazla bilgi',
         'preview_note'  => 'Önizleme: Bu sayfa henüz yayınlanmadı ve arama motorlarında görünmüyor.',
         'aud_desc'      => '{lead} Gecelik {price}’dan itibaren, giriş {checkin}.',

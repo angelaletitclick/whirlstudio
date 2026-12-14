@@ -689,8 +689,8 @@ return [
                     'Ob romantisch zu zweit oder als Party mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
                 ],
                 'images' => [
+                    ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'], // großes Bild (Nutzer 14.12.2026: getauscht)
                     ['pretty-geschenk', 'Silhouetten: Er überreicht ihr auf der Couch ein Geschenk, sie freut sich – Wohnzimmer im Studio PRETTY mit Ballons und Kerzen'],
-                    ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'],
                 ],
             ],
             'why' => [
@@ -796,7 +796,7 @@ return [
         'faq_page_lead' => 'Preise, Ankunft, Ausstattung und Hausregeln auf einen Blick.',
         'more_ideas'    => 'Passend dazu',
         'occ_title'     => 'Eure Anlässe',
-        'occ_text'      => 'Ideen und Tipps für euren besonderen Tag – mit allem, was ihr dafür wissen müsst.',
+        'occ_text'      => 'Ideen für euren besonderen Tag – und wie ihr ihn bei uns feiert.',
         'occ_more'      => 'Mehr erfahren',
         'preview_note'  => 'Vorschau: Diese Seite ist noch nicht veröffentlicht und wird von Suchmaschinen nicht erfasst.',
         // Zielgruppen

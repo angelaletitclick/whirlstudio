@@ -283,7 +283,7 @@ return [
         'faq_page_lead' => 'Prices, arrival, amenities and house rules at a glance.',
         'more_ideas'    => 'You might also like',
         'occ_title'     => 'Your occasions',
-        'occ_text'      => 'Ideas and tips for your special day – with everything you need to know.',
+        'occ_text'      => 'Ideas for your special day – and how to celebrate it with us.',
         'occ_more'      => 'Learn more',
         'preview_note'  => 'Preview: this page has not been published yet and is not indexed by search engines.',
         'aud_desc'      => '{lead} From {price} per night, check-in {checkin}.',
