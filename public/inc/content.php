@@ -153,7 +153,7 @@ return [
 
     // Hero-Fakten (Start- und Zielgruppenseiten): die drei Unterschiede zu Private Spas im Stundentakt.
     // Fakten aus perks/facts/studios. TODO: Kunde gibt Formulierung frei.
-    'hero_facts' => ['Die ganze Nacht, Check-out bis 10 Uhr', 'Über 100 qm nur für euch', 'Eigene Getränke & Deko erlaubt'],
+    'hero_facts' => ['Die ganze Nacht, Check-out bis 10 Uhr', 'Über 100 m² nur für euch', 'Eigene Getränke & Deko erlaubt'],
 
     'hero' => [
         'eyebrow' => 'Private Spa · Hamburg',
@@ -188,7 +188,7 @@ return [
             'nav'     => 'Für Pärchen',
             'eyebrow' => 'Für Pärchen',
             'title'   => 'Zeit zu zweit – mit eigenem Whirlpool',
-            'lead'    => 'Überrasche deinen Lieblingsmenschen: ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.',
+            'lead'    => 'Überrascht euren Lieblingsmenschen: ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.',
             'hero_lead_short' => 'Ein romantisches Refugium für Zweisamkeit und Entspannung, mitten in Hamburg.', // Handy-Kurzfassung, Nutzer 18.11.2026
             // Bild aus „Whirlstudio Fotos 2“ Nr. 169 (Nutzer 18.11.2026)
             // Bilder von Artur (direkt auf den Server geladen, am 25.11.2026 ins Repo übernommen)
@@ -255,7 +255,7 @@ return [
             'slug'    => 'pretty',
             'name'    => 'PRETTY',
             'tagline' => '… für alle, die es klassisch mögen',
-            'size'    => 'über 100 qm', // TODO: Portale nennen 100 m²
+            'size'    => 'über 100 m²', // TODO: Portale nennen 100 m²
             'size_min_m2' => 100, // Zahl zu 'size' für die strukturierten Daten
             'pool'    => 'Riesiger Whirlpool für 6 Personen', // Kundenfeedback 24.11.2026 (Hero-Fakt Studioseite)
             // Titelbild PRETTY: „Whirlstudio Fotos 2“ Nr. 19 (Nutzer 18.11.2026), vorher pretty-3 / pretty-1
@@ -304,7 +304,7 @@ return [
             'slug'    => 'vibe',
             'name'    => 'VIBE',
             'tagline' => '… für alle, die es anders mögen',
-            'size'    => 'über 100 qm', // TODO: Portale nennen 110 m²
+            'size'    => 'über 100 m²', // TODO: Portale nennen 110 m²
             'size_min_m2' => 100, // Zahl zu 'size' für die strukturierten Daten
             'pool'    => 'Riesiger Whirlpool für 6 Personen', // Kundenfeedback 24.11.2026 (Hero-Fakt Studioseite)
             // Titelbild und Galerie erweitert 23.11.2026 (Shooting „LIC…“), vorher Titel ws-13 / ws-07
@@ -431,7 +431,7 @@ return [
     // Landingpage: Überschrift je Anzeige über ?anlass=… TODO: Kunde gibt Texte frei.
     'occasions' => [
         'default'      => ['title' => 'Eure Nacht mit eigenem Whirlpool', 'lead' => 'Übernachtung in einem Private Spa – mitten in Hamburg.'],
-        'geburtstag'   => ['title' => 'Das perfekte Geschenk zum Birthday', 'lead' => 'Überrasche deinen Lieblingsmenschen mit einer Nacht mit eigenem Whirlpool.'],
+        'geburtstag'   => ['title' => 'Das perfekte Geschenk zum Birthday', 'lead' => 'Überrascht euren Lieblingsmenschen mit einer Nacht mit eigenem Whirlpool.'],
         'jahrestag'    => ['title' => 'Euer Jahrestag mit eigenem Whirlpool', 'lead' => 'Zweisamkeit und Entspannung – mitten in Hamburg.'],
         'antrag'       => ['title' => 'Ein Antrag, den ihr nie vergesst', 'lead' => 'Ein romantisches Refugium mit eigenem Whirlpool – mitten in Hamburg.'],
         'auszeit'      => ['title' => 'Eine Nacht nur für euch zwei', 'lead' => 'Die spontane Kinderauszeit mit eigenem Whirlpool – mitten in Hamburg.'],
@@ -476,7 +476,7 @@ return [
             'intro' => [
                 'title' => 'Mehr als ein Abendessen zu zweit',
                 'paras' => [
-                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Ihr checkt am Abend ein, und ab dann gehört das Apartment nur euch: über 100 qm, ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab.',
+                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Ihr checkt am Abend ein, und ab dann gehört das Apartment nur euch: über 100 m², ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab.',
                     'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Und am nächsten Morgen müsst ihr nirgends hin – ausgecheckt wird {checkout}.',
                 ],
                 'images' => [
@@ -523,7 +523,7 @@ return [
             'audience' => ['paare', 'gruppen'],
             'nav'      => 'Private Spa über Nacht',
             'title'    => 'Private Spa in Hamburg über Nacht – mit eigenem Whirlpool | WhirlStudio',
-            'description' => 'Private Spa in Hamburg für eine ganze Nacht statt ein paar Stunden: eigener Whirlpool, über 100 qm nur für euch, Check-out {checkout}. Ab {price_week} für 2 Personen.',
+            'description' => 'Private Spa in Hamburg für eine ganze Nacht statt ein paar Stunden: eigener Whirlpool, über 100 m² nur für euch, Check-out {checkout}. Ab {price_week} für 2 Personen.',
             'eyebrow'  => 'Private Spa · Hamburg',
             'h1'       => 'Private Spa in Hamburg – die ganze Nacht für euch',
             'lead'     => 'Kein Stundentakt, kein Blick auf die Uhr: ein ganzes Apartment mit eigenem Whirlpool, vom Abend bis zum nächsten Morgen.',
@@ -535,7 +535,7 @@ return [
                 'title' => 'Warum nur zwei Stunden?',
                 'paras' => [
                     'Ein Private Spa bucht man meist für ein paar Stunden. Kaum ist man warm geworden, schaut man schon auf die Uhr. Bei uns bucht ihr eine ganze Nacht – und der Whirlpool ist nur ein Teil davon.',
-                    'Ihr checkt am Abend ein (Check-in {checkin}) und habt über 100 qm für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
+                    'Ihr checkt am Abend ein (Check-in {checkin}) und habt über 100 m² für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
                 ],
                 'images' => [
                     ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'], // vorher ws-10 (Düsen-Nahaufnahme, Nutzer 10.12.2026: sieht nicht gut aus)
@@ -547,7 +547,7 @@ return [
                 'items' => [
                     ['title' => 'Baden, so oft ihr wollt', 'text' => 'Kein Zeitfenster, das abläuft. Der Whirlpool hat rund 37 °C und gehört euch vom Check-in bis zum Check-out.'],
                     ['title' => 'Frisches Wasser für jede Buchung', 'text' => 'Vor jedem Aufenthalt wird der Whirlpool desinfiziert und neu mit Frischwasser befüllt. Ihr badet nie im Wasser der Gäste vor euch.'],
-                    ['title' => 'Ein ganzes Apartment statt eines Raums', 'text' => 'Über 100 qm nur für euch, mitten in Hamburg-Hohenfelde: Wohnzimmer, Schlafzimmer, Küche und Duschbad. Keine Rezeption, keine anderen Gäste.'],
+                    ['title' => 'Ein ganzes Apartment statt eines Raums', 'text' => 'Über 100 m² nur für euch, mitten in Hamburg-Hohenfelde: Wohnzimmer, Schlafzimmer, Küche und Duschbad. Keine Rezeption, keine anderen Gäste.'],
                     ['title' => 'Stimmung, wie ihr sie wollt', 'text' => 'Individuelle LED-Beleuchtung, 40 LED-Kerzen und ein großer TV direkt am Whirlpool, auf dem ein Kaminfeuer flackert.'],
                     ['title' => 'Zu zweit oder mit Freundinnen', 'text' => 'Die Studios sind für {capacity} buchbar. Perfekt für ein Spa-Date zu zweit genauso wie für einen Wellness-Abend mit euren Liebsten.'],
                     ['title' => 'Snacks und Getränke mitbringen', 'text' => 'Keine Getränkekarte, keine Pauschale. Gläser, Geschirr und Kaffeemaschine stehen bereit, Kaffee und Tee sind inklusive.'],
@@ -585,7 +585,7 @@ return [
             'intro' => [
                 'title' => 'Der JGA, über den alle noch lange reden',
                 'paras' => [
-                    'Kein überfüllter Club, keine Bar, in der ihr euer eigenes Wort nicht versteht. Beim JGA im WhirlStudio habt ihr über 100 qm nur für euch: einen riesigen Whirlpool, in dem 6 von euch gleichzeitig Platz haben, eine XXL-Couch, große TVs und eine eigene Küche.',
+                    'Kein überfüllter Club, keine Bar, in der ihr euer eigenes Wort nicht versteht. Beim JGA im WhirlStudio habt ihr über 100 m² nur für euch: einen riesigen Whirlpool, in dem 6 von euch gleichzeitig Platz haben, eine XXL-Couch, große TVs und eine eigene Küche.',
                     'Feiern ist ausdrücklich erlaubt, nur bitte nicht laut. Getränke, Snacks und Deko bringt ihr selbst mit, ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
                 ],
                 'images' => [
@@ -685,7 +685,7 @@ return [
             'intro' => [
                 'title' => 'Ein Geschenk, das man nicht einpacken kann',
                 'paras' => [
-                    'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 qm, einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
+                    'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 m², einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
                     'Ob romantisch zu zweit oder als Feier mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
                 ],
                 'images' => [
@@ -719,11 +719,11 @@ return [
     // TODO: Kunde gibt Texte frei (Feedback Kritik 11.11.2026: „Birthday“ / „Wellness-Übernachtungs-Abenteuer“ wirken holprig).
     'closing' => [
         'eyebrow' => 'Das perfekte Geschenk zum Birthday',
-        'title'   => 'Buche dein Wellness-Übernachtungs-Abenteuer',
+        'title'   => 'Bucht euer Wellness-Übernachtungs-Abenteuer',
     ],
 
     // Footer-Satz unter dem Logo. TODO: Kunde gibt Text frei.
-    'footer_tagline' => 'Erlebe Hamburg – buche dein Wellness-Übernachtungs-Abenteuer.',
+    'footer_tagline' => 'Erlebt Hamburg – bucht euer Wellness-Übernachtungs-Abenteuer.',
 
     // Hausregeln unter dem Kalender am 18.11.2026 auf Nutzerwunsch entfernt (stehen weiter in AGB und FAQ „party“).
 
@@ -757,7 +757,7 @@ return [
         'terms'         => 'AGB',
         'cookie_settings' => 'Cookie-Einstellungen',
         'consent_title' => 'Darf’s ein Cookie sein?',
-        'consent_text'  => 'Mit deiner Einwilligung laden wir den {pixel} und den {gtm}, mit denen wir messen, wie unsere Website genutzt wird und ob unsere Anzeigen funktionieren, und zeigen {reels} an (Datenübertragung jeweils auch in die USA). Du kannst die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der {privacy} · {imprint}.',
+        'consent_text'  => 'Mit eurer Einwilligung laden wir den {pixel} und den {gtm}, mit denen wir messen, wie unsere Website genutzt wird und ob unsere Anzeigen funktionieren, und zeigen {reels} an (Datenübertragung jeweils auch in die USA). Ihr könnt die Einwilligung jederzeit unter „Cookie-Einstellungen“ widerrufen. Mehr in der {privacy} · {imprint}.',
         'consent_privacy' => 'Datenschutzerklärung',
         'consent_needed' => 'Nur notwendige',
         'consent_all'   => 'Alle akzeptieren',
@@ -838,7 +838,7 @@ return [
         'cal_confirm'   => 'Bestätigung in 24 Std.',
         'cal_storno'    => 'Nicht kostenfrei stornierbar',
         'cal_questions' => 'Fragen?',
-        'cal_write'     => 'Schreib uns',
+        'cal_write'     => 'Schreibt uns',
         'cal_loading'   => 'Kalender wird geladen …',
         'cal_fail'      => 'Der Buchungskalender konnte nicht geladen werden – vielleicht blockiert ein Werbeblocker ihn.',
         // Preise
