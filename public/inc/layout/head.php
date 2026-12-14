@@ -1,6 +1,8 @@
 <?php
-/** @var array $meta  title, description, path, landing(bool), view(string|null) */
+/** @var array $meta  title, description, path, landing(bool), view(string|null),
+ *  langs? (Sprachen, in denen es die Seite gibt; Standard: alle), noindex? (Vorschau), crumb?, about?, noschema? (siehe schema.php) */
 $landing = !empty($meta['landing']);
+$pageLangs = $meta['langs'] ?? array_keys(LANGS);
 $canonical = SITE_URL . url($meta['path'] ?? '/');
 ?><!doctype html>
 <html lang="<?= e($LANG) ?>">
@@ -9,9 +11,9 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($meta['title']) ?></title>
 <meta name="description" content="<?= e($meta['description']) ?>">
-<?php if (STAGING): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
+<?php if (STAGING || !empty($meta['noindex'])): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
 <link rel="canonical" href="<?= e($canonical) ?>">
-<?php if (empty($meta['nolang'])): foreach (LANGS as $code => $L): ?>
+<?php if (empty($meta['nolang']) && count($pageLangs) > 1): foreach ($pageLangs as $code): ?>
 <link rel="alternate" hreflang="<?= e($code) ?>" href="<?= e(SITE_URL . lang_url($code, $meta['path'] ?? '/')) ?>">
 <?php endforeach; ?>
 <link rel="alternate" hreflang="x-default" href="<?= e(SITE_URL . ($meta['path'] ?? '/')) ?>">
@@ -28,24 +30,10 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
 <link rel="preload" href="/assets/fonts/barlow-condensed-v13-latin-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(asset('assets/css/base.css')) ?>">
 <link rel="stylesheet" href="<?= e(asset('assets/css/theme-bunt.css')) ?>">
-<script type="application/ld+json"><?= json_encode([
-    '@context' => 'https://schema.org',
-    '@type' => 'LodgingBusiness',
-    'name' => 'WhirlStudio Hamburg',
-    'url' => SITE_URL,
-    'email' => $C['contact']['email'],
-    'address' => [
-        '@type' => 'PostalAddress',
-        'streetAddress' => $C['address']['street'],
-        'postalCode' => $C['address']['zip'],
-        'addressLocality' => $C['address']['city'],
-        'addressCountry' => 'DE',
-    ],
-    'checkinTime' => '17:00',
-    'checkoutTime' => '10:00',
-    'priceRange' => t('price_range', ['price' => eur($C['prices']['from'])]),
-    'petsAllowed' => false,
-], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
+<?php require_once __DIR__ . '/../schema.php'; /* Unternehmen, Studios, Angebote, Seite, Brotkrumen (SEO-Fahrplan 12/2026) */ ?>
+<?php if (empty($meta['noschema'])): ?>
+<script type="application/ld+json"><?= json_encode(schema_graph($meta), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
+<?php endif; ?>
 </head>
 <body class="d-<?= e($design) ?><?= $landing ? ' is-landing' : '' ?>"
       data-pixel="<?= e($C['tracking']['meta_pixel_id']) ?>"
@@ -71,6 +59,9 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
         <?php foreach ($C['studios'] as $st): ?>
         <li><a href="<?= e(url('/' . $st['slug'])) ?>"<?= $cur('/' . $st['slug']) ?>><?= e(t('studio')) ?> <?= e($st['name']) ?></a></li>
         <?php endforeach; ?>
+        <?php foreach (landing_links(null, true) as $lSlug => $lp): /* Anlassseiten mit 'menu' => true, sobald live */ ?>
+        <li class="nav__x"><a href="<?= e(url('/' . $lSlug)) ?>"<?= $cur('/' . $lSlug) ?>><?= e($lp['nav']) ?></a></li>
+        <?php endforeach; ?>
         <li class="nav__m"><a href="<?= e($bookHref) ?>" data-track="InitiateCheckout" data-label="Menü"<?= $cur('/buchen') ?>><?= e($C['book_label']) ?></a></li>
       </ul>
     </nav>
@@ -82,7 +73,7 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
         <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="<?= e(t('lang_label') . ': ' . LANGS[$LANG]['name']) ?>" data-lang-btn><?= flag($LANG) ?><span><?= e(LANGS[$LANG]['short']) ?></span></button>
         <ul class="lang__menu" id="lang-menu" hidden data-lang-menu>
           <?php foreach (LANGS as $code => $L): ?>
-          <li><a href="<?= e(lang_url($code)) ?>" hreflang="<?= e($code) ?>" lang="<?= e($code) ?>" data-lang-set="<?= e($code) ?>"<?= $code === $LANG ? ' aria-current="true"' : '' ?>><?= flag($code) ?><span><?= e($L['name']) ?></span></a></li>
+          <li><a href="<?= e(in_array($code, $pageLangs, true) ? lang_url($code) : lang_url($code, '/')) ?>" hreflang="<?= e($code) ?>" lang="<?= e($code) ?>" data-lang-set="<?= e($code) ?>"<?= $code === $LANG ? ' aria-current="true"' : '' ?>><?= flag($code) ?><span><?= e($L['name']) ?></span></a></li>
           <?php endforeach; ?>
         </ul>
       </div>

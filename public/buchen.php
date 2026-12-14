@@ -13,6 +13,7 @@ page_start([
     'landing' => true,
     'solid' => true,
     'view' => 'Buchungsseite',
+    'crumb' => $C['book_label'],
 ]);
 ?>
 

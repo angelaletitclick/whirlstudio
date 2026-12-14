@@ -8,6 +8,8 @@
 
 return [
     'brand' => 'WhirlStudio',
+    // Exakter Firmenname überall im Netz (SEO-Fahrplan 12/2026, „Entity Pack“): so in Profilen und strukturierten Daten
+    'brand_full' => 'WhirlStudio Hamburg',
     'claim' => 'Private Spa · Hamburg',
     // Text aller Buchungs-Buttons (Header, Hero, Preise, Abschluss, mobile Leiste, Menü, Footer). Überall gleich.
     'book_label' => 'Termin buchen',
@@ -24,6 +26,9 @@ return [
         'district' => 'Hohenfelde',
         'note'   => 'Beide Studios im Souterrain',
         'maps'   => 'https://www.google.com/maps/search/?api=1&query=M%C3%BChlendamm+47%2C+22087+Hamburg',
+        // Koordinaten für die strukturierten Daten (SEO-Fahrplan 12/2026, Schritt 6). null = werden weggelassen.
+        // TODO Kunde: Koordinaten des Eingangs bestätigen (z. B. aus dem Google-Unternehmensprofil), Format ['lat' => 53.xxxxx, 'lng' => 10.xxxxx].
+        'geo'    => null,
     ],
 
     'times' => [
@@ -31,6 +36,10 @@ return [
         'checkout' => 'bis 10 Uhr',
         // Kurzform für den Zeitstempel im Design „fotoautomat“ (Check-in ab 17, Check-out bis 10)
         'stamp'    => '17:00 → 10:00',
+        // Maschinenlesbar für die strukturierten Daten (vorher fest in layout/head.php)
+        'checkin_from'   => '17:00',
+        'checkin_until'  => '22:00',
+        'checkout_until' => '10:00',
     ],
 
     // Kundenfeedback 05.11.2026: "bis zu 8 Personen buchbar". Korrektur Nutzer 18.11.2026: bis zu 6 Personen, Aufpreis ab der 5. Person.
@@ -228,6 +237,7 @@ return [
             'name'    => 'PRETTY',
             'tagline' => '… für alle, die es klassisch mögen',
             'size'    => 'über 100 qm', // TODO: Portale nennen 100 m²
+            'size_min_m2' => 100, // Zahl zu 'size' für die strukturierten Daten
             // Titelbild PRETTY: „Whirlstudio Fotos 2“ Nr. 19 (Nutzer 18.11.2026), vorher pretty-3 / pretty-1
             'hero'    => 'pretty-titel',
             'hero_m'  => 'pretty-titel-m', // Hochformat-Ausschnitt fürs Handy
@@ -263,12 +273,19 @@ return [
                 ['WLAN', ''],
             ],
             'review' => ['score' => '9,6', 'label' => 'Exceptional', 'count' => 12, 'source' => 'Booking.com', 'url' => 'https://www.booking.com/hotel/de/studio-pretty-hamburg.de.html', 'date' => '03.12.2026'],
+            // Einträge auf Portalen (strukturierte Daten „sameAs“, SEO-Fahrplan 12/2026). URLs aus review/guest_reviews.
+            // TODO Kunde: Expedia, Trip.com und Google-Unternehmensprofil ergänzen, sobald die Namen angeglichen sind.
+            'listings' => [
+                'https://www.booking.com/hotel/de/studio-pretty-hamburg.de.html',
+                'https://www.airbnb.de/rooms/1338641255378233219',
+            ],
         ],
         'vibe' => [
             'slug'    => 'vibe',
             'name'    => 'VIBE',
             'tagline' => '… für alle, die es anders mögen',
             'size'    => 'über 100 qm', // TODO: Portale nennen 110 m²
+            'size_min_m2' => 100, // Zahl zu 'size' für die strukturierten Daten
             // Titelbild und Galerie erweitert 23.11.2026 (Shooting „LIC…“), vorher Titel ws-13 / ws-07
             'hero'    => 'vibe-pool-deko',
             'hero_m'  => 'vibe-pool-deko-m',
@@ -301,6 +318,10 @@ return [
                 ['WLAN', ''],
             ],
             'review' => null, // TODO: Stand 03.12.2026 Booking 6,5 (4) vs. Airbnb 5,0/5 (8, Gäste-Favorit) – Kunde entscheidet
+            // TODO Kunde: Booking.com-, Expedia- und Trip.com-Adresse von VIBE ergänzen
+            'listings' => [
+                'https://www.airbnb.de/rooms/1338914819935334675',
+            ],
         ],
     ],
 
@@ -383,6 +404,138 @@ return [
         'maedelsabend' => ['title' => 'Euer Mädelsabend mit eigenem Whirlpool', 'lead' => 'Bis zu 6 Personen, ein Private Spa nur für euch – mitten in Hamburg.'],
     ],
 
+    // ---------- Anlassseiten für Kaufsuchen (SEO-Fahrplan 12/2026, Tabelle 4), Vorlage anlass.php ----------
+    // Adresse = Schlüssel (endet immer auf „-hamburg“, siehe .htaccess). Erst mit 'live' => true online, verlinkt und in der Sitemap.
+    // Vorher Vorschau mit noindex: /valentinstag-hamburg?vorschau=1
+    // Platzhalter in allen Texten: {price_week}, {price_weekend} (aus 'prices' → 'cards'), {capacity}, {checkin}, {checkout}.
+    // Andere Sprachen: Eintrag 'landings' => [slug => [nur Texte]] in inc/lang/<code>.php; fehlt er, gibt es die Seite nur auf Deutsch.
+    // Felder:
+    //   nav (Linktext Menü/Footer), menu (true = im Hauptmenü), audience (Querverweis von /paare bzw. /gruppen),
+    //   title, description (Suchergebnis), eyebrow, h1, lead, lead_short (Handy), hero, hero_m, hero_alt,
+    //   intro (title, paras, images = [[Bild, Alt], [Bild, Alt]]: eigener Einleitungstext mit zwei Fotos),
+    //   why (title, items = eigene Ideen [title, text]; ersatzweise first = Titel aus 'auszeit'; image, image_alt),
+    //   dates (optional: Termine mit Preis statt der allgemeinen Preiskarten, gleiche Stelle; 'card' = Index in prices.cards),
+    //   faq (Schlüssel), faq_extra, closing,
+    //   closing_image/closing_alt (optional, sonst Titelbild).
+    // Noch offen (Fahrplan): junggesellinnenabschied-hamburg (wartet auf Personenzahl 6 oder 8 und Preis pro Kopf),
+    //   heiratsantrag-hamburg, geburtstag-hamburg (Februar). Neue Seite = Block kopieren, eigene Texte (keine Merkmale-Liste), nur Fakten aus dieser Datei.
+    'landings' => [
+        // ENTWURF 10.12.2026, Texte neu geschrieben (Nutzer 10.12.2026: eigene Texte, echte Ideen statt der üblichen Merkmale).
+        // Nur Fakten aus dieser Datei (Ausstattung, Zeiten, Regeln), Preise aus Smoobu (geprüft 10.12.2026).
+        // TODO Kunde: Texte freigeben, vor dem Livegang Valentinspreise in Smoobu erneut prüfen. Ziel laut Fahrplan: live bis 10.01.2027.
+        'valentinstag-hamburg' => [
+            'live'     => false,
+            'menu'     => true,
+            'audience' => ['paare'],
+            'nav'      => 'Valentinstag',
+            'title'    => 'Valentinstag in Hamburg – Übernachtung mit eigenem Whirlpool | WhirlStudio',
+            'description' => 'Valentinstag 2027 in Hamburg: ein ganzes Apartment mit eigenem Whirlpool, vom Abend bis zum nächsten Morgen. Valentinsnacht 14.02. für {price_week}, Wochenende 12.–14.02. für {price_weekend}.',
+            'eyebrow'  => 'Valentinstag 2027 · Hamburg',
+            'h1'       => 'Valentinstag in Hamburg mit eigenem Whirlpool',
+            'lead'     => 'Kein Tisch mit Zeitlimit, kein Spa im Stundentakt: Am Valentinstag gehört euch ein ganzes Apartment mit Whirlpool – vom Abend bis zum nächsten Morgen.',
+            'lead_short' => 'Ein ganzes Apartment mit Whirlpool – vom Abend bis zum Morgen.',
+            'hero'     => 'paare-hero',
+            'hero_m'   => 'paare-hero-m',
+            'hero_alt' => 'Romantisch dekorierter Whirlpool mit Herzballons, Kerzen und Sekt',
+            'intro' => [
+                'title' => 'Mehr als ein Abendessen zu zweit',
+                'paras' => [
+                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Ihr checkt am Abend ein, und ab dann gehört das Apartment nur euch: über 100 qm, ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab.',
+                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Und am nächsten Morgen müsst ihr nirgends hin – Check-out ist {checkout}.',
+                ],
+                'images' => [
+                    ['vibe-schlafzimmer-kerzen', 'Schlafzimmer mit Kronleuchter, Kerzen und Rosenblättern auf dem Bett'],
+                    ['pretty-esszimmer', 'Esszimmer mit weißen Stühlen, Kronleuchter und Spiegeln'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Ideen für euren Valentinstag',
+                'items' => [
+                    ['title' => 'Candle-Light-Dinner, selbst gekocht', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter, dazu eine Küche mit Herd und Ofen (im VIBE mit Herd). Kocht zusammen euer Lieblingsessen – Gläser und Geschirr sind da.'],
+                    ['title' => 'Erst essen gehen, dann abtauchen', 'text' => 'Lieber bekochen lassen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in ist {checkin} – danach wartet der Whirlpool auf euch.'],
+                    ['title' => 'Dekoriert für euch zwei', 'text' => 'Herzballons, Kerzen, Rosen auf dem Bett, eine Girlande mit euren Fotos: Bringt mit, was zu euch passt. Nur ins Whirlpool-Wasser kommt nichts, auch keine Rosenblätter.'],
+                    ['title' => 'Euer Sekt, eure Pralinen', 'text' => 'Bringt euren Lieblingssekt, Zutaten für Cocktails oder Erdbeeren einfach mit. Es gibt keine Getränkekarte und keine Pauschale.'],
+                    ['title' => 'Kaminfeuer am Whirlpool', 'text' => 'Direkt am Whirlpool hängt ein großer TV (im PRETTY 75″, im VIBE 65″). Lasst ein Kaminfeuer laufen, stellt die LED-Beleuchtung auf eure Farbe und schaltet die 40 LED-Kerzen an.'],
+                    ['title' => 'Ausschlafen, dann Frühstück um die Ecke', 'text' => 'Check-out ist {checkout}. Frühstück gibt es bei uns nicht, dafür Cafés in der Nähe – euer Gästebetreuer verrät euch gern seine Tipps.'],
+                ],
+                'image' => 'paare-silhouette',
+                'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
+            ],
+            'dates' => [
+                'title' => 'Eure Termine zum Valentinstag 2027',
+                'text'  => 'Der 14. Februar fällt auf einen Sonntag. Ihr habt die Wahl: die Valentinsnacht von Sonntag auf Montag zum Preis unter der Woche oder das ganze Wochenende davor – mit zwei Abenden im Whirlpool und einem Samstag für Hamburg dazwischen.',
+                'items' => [
+                    ['tag' => 'Valentinsnacht', 'when' => 'Sonntag, 14.02. → Montag, 15.02.2027', 'card' => 0],
+                    ['tag' => 'Valentinswochenende', 'when' => 'Freitag, 12.02. → Sonntag, 14.02.2027', 'card' => 1],
+                ],
+                'note'  => 'Am Wochenende sind mindestens 2 Nächte buchbar. Ob euer Termin noch frei ist, seht ihr im Kalender.',
+            ],
+            'faq' => ['deko', 'getraenke', 'inklusive', 'ankunft', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Was kostet der Valentinstag 2027 im WhirlStudio?', 'a' => 'Der 14. Februar 2027 ist ein Sonntag. Die Nacht von Sonntag auf Montag kostet {price_week} für 2 Personen, das Wochenende von Freitag, 12.02., bis Sonntag, 14.02., {price_weekend} für 2 Nächte. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+                ['q' => 'Kann ich das Apartment vorher heimlich dekorieren?', 'a' => 'Beim Check-in legen alle Gäste gemeinsam ihren Personalausweis vor, ihr kommt also zusammen an. Wenn ihr eine Überraschung plant, schreibt uns vorher eine E-Mail.'],
+            ],
+            'closing' => 'Sichert euch eure Valentinsnacht',
+        ],
+
+        // ENTWURF 10.12.2026, Texte neu geschrieben (Nutzer 10.12.2026). TODO Kunde: Texte freigeben. Ziel laut Fahrplan: live bis 17.01.2027.
+        // Bewusst ohne Preisvergleich mit anderen Anbietern (Fahrplan: „3 Std. für 500 €“): fremde Preise stehen nicht in content.php
+        // und vergleichende Werbung muss nachprüfbar sein (UWG § 6). TODO Kunde: Vergleich mit Quelle liefern, falls gewünscht.
+        'private-spa-hamburg' => [
+            'live'     => false,
+            'menu'     => false,
+            'audience' => ['paare', 'gruppen'],
+            'nav'      => 'Private Spa über Nacht',
+            'title'    => 'Private Spa in Hamburg über Nacht – mit eigenem Whirlpool | WhirlStudio',
+            'description' => 'Private Spa in Hamburg für eine ganze Nacht statt ein paar Stunden: eigener Whirlpool, über 100 qm nur für euch, Check-out {checkout}. Ab {price_week} für 2 Personen.',
+            'eyebrow'  => 'Private Spa · Hamburg',
+            'h1'       => 'Private Spa in Hamburg – die ganze Nacht für euch',
+            'lead'     => 'Kein Stundentakt, kein Blick auf die Uhr: ein ganzes Apartment mit eigenem Whirlpool, vom Abend bis zum nächsten Morgen.',
+            'lead_short' => 'Euer eigener Whirlpool – die ganze Nacht, ohne Stundentakt.',
+            'hero'     => 'vibe-pool-deko',
+            'hero_m'   => 'vibe-pool-deko-m',
+            'hero_alt' => 'Whirlpool mit Herzballon, Kerzen und Kamin-Bild auf dem TV im Studio VIBE',
+            'intro' => [
+                'title' => 'Warum nur zwei Stunden?',
+                'paras' => [
+                    'Ein Private Spa bucht man meist für ein paar Stunden. Kaum ist man warm geworden, schaut man schon auf die Uhr. Bei uns bucht ihr eine ganze Nacht – und der Whirlpool ist nur ein Teil davon.',
+                    'Ihr checkt am Abend ein (Check-in {checkin}) und habt über 100 qm für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
+                ],
+                'images' => [
+                    ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'], // vorher ws-10 (Düsen-Nahaufnahme, Nutzer 10.12.2026: sieht nicht gut aus)
+                    ['ws-17', 'Wohnbereich mit weißer XXL-Couch, Hängesessel und Whirlpool'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Euer Private Spa über Nacht',
+                'items' => [
+                    ['title' => 'Baden, so oft ihr wollt', 'text' => 'Kein Zeitfenster, das abläuft. Der Whirlpool hat rund 37 °C und gehört euch vom Check-in bis zum Check-out.'],
+                    ['title' => 'Frisches Wasser für jede Buchung', 'text' => 'Vor jedem Aufenthalt wird der Whirlpool desinfiziert und neu mit Frischwasser befüllt. Ihr badet nie im Wasser der Gäste vor euch.'],
+                    ['title' => 'Ein ganzes Apartment statt eines Raums', 'text' => 'Über 100 qm nur für euch, mitten in Hamburg-Hohenfelde: Wohnzimmer, Schlafzimmer, Küche und Duschbad. Keine Rezeption, keine anderen Gäste.'],
+                    ['title' => 'Stimmung, wie ihr sie wollt', 'text' => 'Individuelle LED-Beleuchtung, 40 LED-Kerzen und ein großer TV direkt am Whirlpool, auf dem ein Kaminfeuer flackert.'],
+                    ['title' => 'Zu zweit oder mit Freundinnen', 'text' => 'Die Studios sind für {capacity} buchbar. Perfekt für ein Spa-Date zu zweit genauso wie für einen Wellness-Abend mit euren Liebsten.'],
+                    ['title' => 'Snacks und Getränke mitbringen', 'text' => 'Keine Getränkekarte, keine Pauschale. Gläser, Geschirr und Kaffeemaschine stehen bereit, Kaffee und Tee sind inklusive.'],
+                ],
+                'image' => 'pretty-pool-kerze', // vorher pool-herz (fast gleiches Motiv wie Titel- und Einleitungsbild aus VIBE)
+                'image_alt' => 'Whirlpool mit blauer Beleuchtung, Kerze und Herzballons im Studio PRETTY',
+            ],
+            'faq' => ['hygiene', 'inklusive', 'getraenke', 'ankunft', 'fruehstueck', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Können wir das Private Spa auch nur für ein paar Stunden buchen?', 'a' => 'Nein. Bei uns gibt es keine stundenweise Buchung: Ihr bucht immer eine ganze Nacht, Check-in {checkin}, Check-out am nächsten Morgen {checkout}.'],
+            ],
+            'closing' => 'Euer Private Spa für die ganze Nacht',
+        ],
+    ],
+
+
+    // Drei Themen (Nutzer 10.12.2026), auf /fragen und auf der Startseite (dort ohne 'reinigung'). Seite /fragen (SEO-Fahrplan 12/2026, Schritt 13): alle FAQ nach Themen. [Oberflächentext-Schlüssel der Überschrift, [FAQ-Schlüssel]].
+    // Jede Frage aus 'faq' genau einmal. TODO (Fahrplan Schritt 9): echte Gästefragen sammeln und hier ergänzen.
+    'faq_groups' => [
+        ['faq_cat_prices', ['personen', 'inklusive', 'zahlung', 'storno']],
+        ['faq_cat_spa',    ['hygiene', 'getraenke', 'deko']],
+        ['faq_cat_stay',   ['ankunft', 'fruehstueck', 'alter', 'party', 'hunde', 'reinigung']],
+    ],
+
     // Abschluss der Startseite. Zielgruppen- und Studioseiten nutzen die passende Überschrift aus 'occasions'.
     // TODO: Kunde gibt Texte frei (Feedback Kritik 11.11.2026: „Birthday“ / „Wellness-Übernachtungs-Abenteuer“ wirken holprig).
     'closing' => [
@@ -450,11 +603,23 @@ return [
         'home_desc'     => 'Zwei Studios mit eigenem Whirlpool mitten in Hamburg: PRETTY & VIBE. Für Pärchen, Mädelsabende und Gruppen, {capacity}. Ab {price} pro Nacht. Check-in {checkin}.',
         'alt_strawberries' => 'Erdbeeren, Sektgläser und Kerzen vor dem Whirlpool',
         'alt_rosebed'   => 'Bett mit einem Herz aus Rosenblättern',
+        'alt_closing'   => 'Beleuchteter Whirlpool mit Herzballons, Kerzen und Kaminfeuer auf dem TV', // Abschlussbild Startseite (pool-herz)
         'prices_text'   => 'Eure Auszeit im Private Spa',
         'steps_title'   => 'So einfach geht’s',
         'steps_text'    => 'Von der Buchung bis zum Whirlpool',
         'faq_text'      => 'Gut zu wissen',
         'faq_ask'       => 'Noch eine Frage offen? Schreib uns:',
+        // Seite /fragen und Querverweise (SEO-Fahrplan 12/2026)
+        'faq_all'       => 'Alle Fragen',
+        'faq_page_title' => 'Häufige Fragen – WhirlStudio Hamburg',
+        'faq_page_h1'   => 'Häufige Fragen zu WhirlStudio Hamburg',
+        'faq_page_desc' => 'Preise, Ankunft, Ausstattung und Hausregeln: Antworten auf die häufigsten Fragen zu den Studios mit eigenem Whirlpool in Hamburg.',
+        'faq_page_lead' => 'Preise, Ankunft, Ausstattung und Hausregeln auf einen Blick.',
+        'faq_cat_prices' => 'Preise & Buchung',
+        'faq_cat_stay'  => 'Ankunft & Hausregeln',
+        'faq_cat_spa'   => 'Whirlpool & Ausstattung',
+        'more_ideas'    => 'Passend dazu',
+        'preview_note'  => 'Vorschau: Diese Seite ist noch nicht veröffentlicht und wird von Suchmaschinen nicht erfasst.',
         // Zielgruppen
         'aud_desc'      => '{lead} Ab {price} pro Nacht, Check-in {checkin}.',
         'why_title'     => 'Warum WhirlStudio',
@@ -462,7 +627,7 @@ return [
         'studio_title'  => 'Studio {name} – Apartment mit Whirlpool in Hamburg | WhirlStudio',
         'studio_desc'   => 'Studio {name} {tagline}: eigener Whirlpool, {size}, mitten in Hamburg-Hohenfelde. Ab {price} pro Nacht für 2.',
         'studio_alt'    => 'Whirlpool im Studio {name}',
-        'studio_eyebrow' => 'Studio mit Whirlpool · Hamburg',
+        'studio_h1'     => 'Apartment mit Whirlpool in Hamburg', // H1-Zeile unter dem Studionamen (SEO-Fahrplan 12/2026), aus studio_title
         'features_title' => 'Ausstattung',
         'features_text' => 'Alles, was ihr für eure Auszeit braucht',
         'free_dates'    => 'Freie Termine',

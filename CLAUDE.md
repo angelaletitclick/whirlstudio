@@ -23,7 +23,13 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - `public/inc/content.php`: alle Inhalte
 - `public/inc/images.php`: wird automatisch erzeugt (siehe unten)
 - `public/inc/parts/*`: Bausteine; `public/inc/layout/*`: Kopf, Fuß, Rechtsseiten
-- Seiten: `index.php`, `studio.php` (bedient `/pretty` und `/vibe`), `zielgruppe.php` (bedient `/paare` und `/gruppen`), `buchen.php` (Landingpage, `?anlass=`), Rechtsseiten
+- Seiten: `index.php`, `studio.php` (bedient `/pretty` und `/vibe`), `zielgruppe.php` (bedient `/paare` und `/gruppen`), `buchen.php` (Landingpage, `?anlass=`), `fragen.php` (`/fragen`, alle FAQ nach `faq_groups`), `anlass.php` (bedient alle `/<x>-hamburg`), Rechtsseiten
+- SEO-Fahrplan 12/2026 (Branch `seo-ki-fahrplan`):
+  - Anlassseiten stehen in `content.php` → `landings`. Online, verlinkt (Menü, Footer, /paare bzw. /gruppen) und in der Sitemap erst mit `'live' => true`, vorher nur Vorschau `?vorschau=1` mit noindex. Platzhalter `{price_week}` usw. statt Preisen im Text.
+  - Andere Sprachen nur, wenn `inc/lang/<code>.php` den Eintrag `landings` → slug hat, sonst 404 in der Sprache und keine hreflang-Links (Entscheidung Nutzer offen, ob das als Ausnahme von der Sprachregel bleibt).
+  - `sitemap.php` (über `/sitemap.xml`) und `robots.txt` liegen im Repo; die Sitemap entsteht aus `content.php`.
+  - Strukturierte Daten in `inc/schema.php` (Unternehmen, beide Studios als `Apartment`, Angebote, Seite, Brotkrumen); FAQPage über `faq_schema()`, höchstens einmal pro Seite. Kein `aggregateRating` (eigene Bewertungen wertet Google nicht), keine Telefonnummer, `geo` erst nach Bestätigung.
+  - Seiten geben `crumb` (Brotkrumen-Name) und auf Studioseiten `about` an `page_start()`.
 - Design: nur noch `bunt` (`assets/css/theme-bunt.css` für Farben, auf Basis von `base.css`). Alle Testdesigns (editorial, flamingo, lagune, showa, bordeaux, rosasee, impeccable, fotoautomat, bunt-poliert, salon, atelier, nocturne) und ihre Schriften wurden am 18.11.2026 auf Nutzerwunsch gelöscht; sie liegen in der Git-Historie. `DESIGN_SWITCH = false`.
 - Bewegung „flippig“ (Nutzer 18.11.2026): federnde Einblendungen, Hero-Überschrift Wort für Wort, wackelnder Buchungs-Button; Block am Ende von `base.css`, Logik in `main.js`. Nur bei `prefers-reduced-motion: no-preference`.
 - Schlüsselwörter (Whirlpool, Private Spa, privates Spa …) werden über `hl()` hervorgehoben: auf Fotos/Dunkel Sonnengelb, auf Hell gelber Marker. Für Überschriften, Hero-Zeilen und Abschnittstitel `hl()` statt `e()` verwenden (escapt selbst).

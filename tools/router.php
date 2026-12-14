@@ -7,6 +7,7 @@ $root = realpath(__DIR__ . '/../public');
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?? '/');
 
 if (str_starts_with($path, '/inc/')) { http_response_code(403); exit('403'); }
+if ($path === '/sitemap.xml') { require $root . '/sitemap.php'; return true; }
 
 // Sprachpräfix /en/, /tr/, /ru/ (bootstrap.php liest die Sprache selbst aus REQUEST_URI)
 if (preg_match('#^/(en|tr|ru)$#', $path)) { header('Location: ' . $path . '/', true, 301); return true; }
@@ -18,6 +19,11 @@ if (preg_match('#^/(en|tr|ru)(/.*)$#', $path, $m)) {
 if (preg_match('#^/(pretty|vibe)/?$#', $path, $m)) {
     $_GET['s'] = $m[1];
     require $root . '/studio.php';
+    return true;
+}
+if (preg_match('#^/([a-z0-9-]+-hamburg)/?$#', $path, $m)) {
+    $_GET['l'] = $m[1];
+    require $root . '/anlass.php';
     return true;
 }
 if (preg_match('#^/(paare|gruppen)/?$#', $path, $m)) {

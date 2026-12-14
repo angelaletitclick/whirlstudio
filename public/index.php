@@ -89,12 +89,21 @@ page_start([
 </section>
 
 <section class="sec sec--alt" id="faq">
-  <div class="wrap split">
-    <div>
-      <?php part('head', ['title' => t('faq'), 'text' => t('faq_text')]); ?>
-      <p class="muted"><?= e(t('faq_ask')) ?> <?= mail_link('FAQ E-Mail', null, 'link-u') ?></p>
+  <div class="wrap">
+    <?php part('head', ['title' => t('faq'), 'text' => t('faq_text')]); ?>
+    <?php /* Drei Themen aus faq_groups nebeneinander (Nutzer 10.12.2026), ohne die lange Endreinigungs-Regel; volle Liste auf /fragen */
+    $homeFaq = [];
+    foreach ($C['faq_groups'] as [$cat, $keys]) $homeFaq[] = [t($cat), array_values(array_diff($keys, ['reinigung']))]; ?>
+    <div class="faq-groups">
+    <?php foreach ($homeFaq as [$cat, $keys]): ?>
+      <div class="faq-group">
+        <h3 class="h3 faq__cat"><?= e($cat) ?></h3>
+        <?php part('faq', ['keys' => $keys, 'tag' => 'h4', 'schema' => false]); ?>
+      </div>
+    <?php endforeach; ?>
     </div>
-    <?php part('faq', ['keys' => ['personen', 'inklusive', 'getraenke', 'deko', 'ankunft', 'zahlung', 'storno', 'fruehstueck', 'hygiene', 'party', 'hunde', 'alter']]); ?>
+    <p class="muted faq-groups__more"><?= e(t('faq_ask')) ?> <?= mail_link('FAQ E-Mail', null, 'link-u') ?> · <a class="link" href="<?= e(url('/fragen')) ?>"><?= e(t('faq_all')) ?> <?= icon('arrow') ?></a></p>
+    <?= faq_schema(array_merge(...array_map(fn($g) => array_values(array_filter(array_map(fn($k) => $C['faq'][$k] ?? null, $g[1]))), $homeFaq))) ?>
   </div>
 </section>
 

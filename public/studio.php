@@ -16,6 +16,8 @@ page_start([
     'description' => t('studio_desc', ['name' => $s['name'], 'tagline' => $s['tagline'], 'size' => $s['size'], 'price' => eur($C['prices']['from'])]),
     'path' => '/' . $slug,
     'view' => 'Studio ' . $s['name'],
+    'crumb' => t('studio') . ' ' . $s['name'],
+    'about' => SITE_URL . '/' . $slug . '#apartment',
     'og' => $IMG[$s['hero']][1][2],
 ]);
 ?>
@@ -23,8 +25,9 @@ page_start([
 <section class="hero hero--studio">
   <div class="hero__bg"><?= img($s['hero'], t('studio_alt', ['name' => $s['name']]), '100vw', ['eager' => true, 'mobile' => $s['hero_m']]) ?></div>
   <div class="wrap hero__in">
-    <p class="eyebrow"><?= hl(t('studio_eyebrow')) ?></p>
-    <h1 class="h1 h1--name"><?= e($s['name']) ?></h1>
+    <p class="eyebrow"><?= e(t('studio')) ?> · <?= hl($C['claim']) ?></p>
+    <?php /* H1 = Name + Suchbegriff (SEO-Fahrplan 12/2026). Der Name allein (.h1) wird im Hero animiert. */ ?>
+    <h1 class="hero__h1"><span class="h1 h1--name"><?= e($s['name']) ?></span> <span class="h1__sub"><?= hl(t('studio_h1')) ?></span></h1>
     <?= hero_lead($s['tagline']) ?>
     <div class="btns">
       <?= book_btn('Studio Hero ' . $s['name'], '#kalender') ?>
@@ -90,6 +93,6 @@ page_start([
   <?php part('studio-cards', ['exclude' => $slug]); ?>
 </section>
 
-<?php part('closing', ['image' => $s['gallery'][0][0] ?? 'pool-herz' /* = bisheriges Abschlussbild (Reihenfolge 03.12.2026 gedreht) */, 'book' => '#kalender', 'eyebrow' => t('studio') . ' ' . $s['name'], 'title' => $C['occasions']['default']['title']]); ?>
+<?php part('closing', ['image' => $s['gallery'][0][0] ?? 'pool-herz' /* = bisheriges Abschlussbild (Reihenfolge 03.12.2026 gedreht) */, 'alt' => $s['gallery'][0][1] ?? '', 'book' => '#kalender', 'eyebrow' => t('studio') . ' ' . $s['name'], 'title' => $C['occasions']['default']['title']]); ?>
 
 <?php page_end(['path' => '/' . $slug]); ?>

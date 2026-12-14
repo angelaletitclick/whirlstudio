@@ -84,7 +84,7 @@
     });
     const single = units.length === 1 && typeof units[0] === 'string';
     const parts = single ? [...units[0]] : units;
-    heroTitle.setAttribute('aria-label', text);
+    // Klartext für Screenreader als unsichtbarer Text (statt aria-label: funktioniert auch, wenn .h1 ein <span> in einer <h1> ist)
     heroTitle.textContent = '';
     parts.forEach((p, i) => {
       const s = document.createElement('span');
@@ -95,6 +95,11 @@
       heroTitle.appendChild(s);
       if (!single && i < parts.length - 1) heroTitle.appendChild(document.createTextNode(' '));
     });
+    // am Ende, damit :nth-child(even) der Wörter gleich bleibt
+    const plain = document.createElement('span');
+    plain.className = 'vh';
+    plain.textContent = text;
+    heroTitle.appendChild(plain);
   }
 
   /* ---------- Mobiles Menü ---------- */

@@ -36,6 +36,8 @@ $a = $C['address'];
         <p>
           <?php foreach ($C['audiences'] as $au): ?><a href="<?= e(url('/' . $au['slug'])) ?>"><?= e($au['nav']) ?></a><br><?php endforeach; ?>
           <?php foreach ($C['studios'] as $st): ?><a href="<?= e(url('/' . $st['slug'])) ?>"><?= e(t('studio')) ?> <?= e($st['name']) ?></a><br><?php endforeach; ?>
+          <?php foreach (landing_links() as $lSlug => $lp): /* Anlassseiten, sobald live (SEO-Fahrplan 12/2026) */ ?><a href="<?= e(url('/' . $lSlug)) ?>"><?= e($lp['nav']) ?></a><br><?php endforeach; ?>
+          <a href="<?= e(url('/fragen')) ?>"><?= e(t('faq_all')) ?></a><br>
           <a href="<?= e(url('/buchen')) ?>" data-track="InitiateCheckout" data-label="Footer"><?= e($C['book_label']) ?></a>
         </p>
       </div>

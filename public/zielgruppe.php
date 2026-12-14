@@ -25,6 +25,7 @@ page_start([
     'description' => t('aud_desc', ['lead' => $au['lead'], 'price' => eur($C['prices']['from']), 'checkin' => $C['times']['checkin']]),
     'path' => '/' . $slug,
     'view' => $auDe['eyebrow'],
+    'crumb' => $au['nav'],
     'og' => $IMG[$au['hero']][1][2],
 ]);
 ?>
@@ -58,6 +59,8 @@ page_start([
 <?php /* Fotoreihe je Zielgruppe (Nutzer 23.11.2026), Bilder in content.php audiences[...]['strip'] */ ?>
 <?php if (!empty($au['strip'])) part('strip', ['items' => $au['strip']]); ?>
 
+<?php part('landing-links', ['audience' => $slug]); /* erscheint, sobald passende Anlassseiten live sind */ ?>
+
 <section class="sec sec--dark" id="studios">
   <div class="wrap">
     <?php part('head', ['title' => $C['studios_intro']['title'], 'text' => $C['studios_intro']['text'], 'center' => true]); ?>
@@ -81,6 +84,6 @@ page_start([
 </section>
 
 <?php $occ = $C['occasions'][$au['landing']] ?? $C['occasions']['default']; ?>
-<?php part('closing', ['image' => $au['image'], 'book' => $bookHref, 'eyebrow' => $au['eyebrow'], 'title' => $occ['title']]); ?>
+<?php part('closing', ['image' => $au['image'], 'alt' => $au['image_alt'], 'book' => $bookHref, 'eyebrow' => $au['eyebrow'], 'title' => $occ['title']]); ?>
 
 <?php page_end(); ?>

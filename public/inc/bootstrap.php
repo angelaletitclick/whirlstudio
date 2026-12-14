@@ -122,10 +122,48 @@ function lang_url(string $lang, ?string $path = null): string
         $q = $_SERVER['QUERY_STRING'] ?? '';
         // Interne Parameter aus den Rewrite-Regeln nicht mitnehmen
         parse_str($q, $qs);
-        unset($qs['s'], $qs['z']);
+        unset($qs['s'], $qs['z'], $qs['l'], $qs['vorschau']);
         $path = $BASE_PATH . ($qs ? '?' . http_build_query($qs) : '');
     }
     return $lang === 'de' ? $path : '/' . $lang . ($path === '/' ? '/' : $path);
+}
+
+/** Rohdaten einer Sprachdatei (inc/lang/<code>.php), für Deutsch leer. */
+function lang_data(string $lang): array
+{
+    static $cache = [];
+    if ($lang === 'de' || !isset(LANGS[$lang])) return [];
+    return $cache[$lang] ??= (require __DIR__ . '/lang/' . $lang . '.php');
+}
+
+/** Anlassseiten (SEO-Fahrplan 12/2026), die online sind: [slug => [Sprachen]].
+ *  Online = in content.php 'landings' mit 'live' => true. Deutsch immer, andere Sprachen nur,
+ *  wenn inc/lang/<code>.php den Eintrag 'landings' => [slug => …] enthält (sonst 404 in dieser Sprache). */
+function landing_pages(): array
+{
+    global $C_DE;
+    $out = [];
+    foreach ($C_DE['landings'] ?? [] as $slug => $L) {
+        if (empty($L['live'])) continue;
+        $out[$slug] = array_values(array_filter(array_keys(LANGS), fn($c) => $c === 'de' || isset(lang_data($c)['landings'][$slug])));
+    }
+    return $out;
+}
+
+/** Freigegebene Anlassseiten, die es in der aktuellen Sprache gibt: [slug => Inhalte (übersetzt)].
+ *  $audience = nur die für /paare bzw. /gruppen, $menuOnly = nur die mit 'menu' => true. */
+function landing_links(?string $audience = null, bool $menuOnly = false): array
+{
+    global $C, $LANG;
+    $out = [];
+    foreach (landing_pages() as $slug => $langs) {
+        $L = $C['landings'][$slug];
+        if (!in_array($LANG, $langs, true)) continue;
+        if ($menuOnly && empty($L['menu'])) continue;
+        if ($audience !== null && !in_array($audience, $L['audience'] ?? [], true)) continue;
+        $out[$slug] = $L;
+    }
+    return $out;
 }
 
 /** Raumname (Bildunterschriften) übersetzen; Deutsch ist der Schlüssel. */

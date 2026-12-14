@@ -1,0 +1,7 @@
+# Alle Such- und KI-Crawler (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended …) sind erlaubt.
+# Gesperrt ist nur der interne Ordner. Eigene Gruppen je Crawler bitte nicht anlegen:
+# Ein Crawler mit eigener Gruppe ignoriert die Regeln unter „*“.
+User-agent: *
+Disallow: /inc/
+
+Sitemap: https://www.whirlstudio.de/sitemap.xml

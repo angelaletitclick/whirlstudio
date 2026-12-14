@@ -19,6 +19,9 @@ RewriteRule ^ https://www.whirlstudio.de%{REQUEST_URI} [L,R=301]
 # --- interne Dateien sperren ---
 RewriteRule ^inc/ - [F,L]
 
+# --- Sitemap wird aus content.php erzeugt (SEO-Fahrplan 12/2026). Vor der alten statischen sitemap.xml auf dem Server ---
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
 # --- Weiterleitungen von der alten Jimdo-Seite ---
 RewriteRule ^studios-mit-whirlpool/?$ /#studios [NE,L,R=301]
 RewriteRule ^zimmer-buchen/?$ /buchen [L,R=301]
@@ -26,12 +29,12 @@ RewriteRule ^(%C3%BC|ü)bernachtungspreise/?$ /#preise [NE,L,R=301]
 RewriteRule ^.bernachtungspreise/?$ /#preise [NE,L,R=301]
 RewriteRule ^infos/?$ /#faq [NE,L,R=301]
 RewriteRule ^kontakt/?$ /#kontakt [NE,L,R=301]
-RewriteRule ^(agb|impressum|datenschutz|buchen)/$ /$1 [L,R=301]
+RewriteRule ^(agb|impressum|datenschutz|buchen|fragen)/$ /$1 [L,R=301]
 
 # --- .php in der Adresse vermeiden ---
 RewriteCond %{THE_REQUEST} \s/+(index)\.php[\s?] [NC]
 RewriteRule ^ / [L,R=301]
-RewriteCond %{THE_REQUEST} \s/+(buchen|impressum|datenschutz|agb)\.php[\s?] [NC]
+RewriteCond %{THE_REQUEST} \s/+(buchen|impressum|datenschutz|agb|fragen)\.php[\s?] [NC]
 RewriteRule ^ /%1 [L,R=301]
 
 # --- Sprachen: /en/, /tr/, /ru/ (Nutzer 03.12.2026). bootstrap.php liest die Sprache aus der Adresse ---
@@ -39,11 +42,14 @@ RewriteRule ^(en|tr|ru)$ /$1/ [L,R=301]
 RewriteRule ^(en|tr|ru)/$ index.php [L]
 RewriteRule ^(en|tr|ru)/(pretty|vibe)/?$ studio.php?s=$2 [QSA,L]
 RewriteRule ^(en|tr|ru)/(paare|gruppen)/?$ zielgruppe.php?z=$2 [QSA,L]
-RewriteRule ^(en|tr|ru)/(buchen|impressum|datenschutz|agb)/?$ $2.php [QSA,L]
+RewriteRule ^(en|tr|ru)/(buchen|impressum|datenschutz|agb|fragen)/?$ $2.php [QSA,L]
+# Anlassseiten (SEO-Fahrplan 12/2026): Adresse endet auf -hamburg, Inhalte in content.php 'landings'
+RewriteRule ^(en|tr|ru)/([a-z0-9-]+-hamburg)/?$ anlass.php?l=$2 [QSA,L]
 
 # --- saubere URLs ---
 RewriteRule ^(pretty|vibe)/?$ studio.php?s=$1 [QSA,L]
 RewriteRule ^(paare|gruppen)/?$ zielgruppe.php?z=$1 [QSA,L]
+RewriteRule ^([a-z0-9-]+-hamburg)/?$ anlass.php?l=$1 [QSA,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^([a-z0-9-]+)$ $1.php [L]
