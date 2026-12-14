@@ -53,7 +53,7 @@ return [
         'eyebrow' => 'Still looking for a gift?',
         'title'   => 'Your private spa – right in the heart of Hamburg',
         'paras'   => [
-            'Enjoy a special break right in the heart of Hamburg – for one night or a longer stay. In our two lovingly furnished apartments, PRETTY and VIBE, your very own retreat with your own whirlpool awaits you.',
+            'Enjoy a special break right in the heart of Hamburg – for one night or a longer stay. In our two lovingly furnished apartments, PRETTY and VIBE, your very own retreat with a private whirlpool awaits you.',
             'Whether as a birthday surprise, for an anniversary, a romantic proposal or an unforgettable girls’ night – this is the perfect place for special moments and relaxing hours far away from everyday life.',
         ],
     ],
@@ -75,7 +75,7 @@ return [
             'eyebrow'   => 'Girls’ night & groups',
             'title'     => 'Girls’ night in your own private spa',
             'lead'      => 'For up to 8 people: whirlpool, XXL couch, big TVs and your own kitchen – and nobody else.',
-            'hero_lead' => 'Whirlpool, XXL couch, big TVs and your own kitchen. Everything for an unforgettable evening with up to 8 people',
+            'hero_lead' => 'Whirlpool, XXL couch, big TVs and your own kitchen. Everything for an unforgettable evening with up to 8 people.',
             'hero_lead_short' => 'Whirlpool, XXL couch, big TVs and your own kitchen – for up to 8 people.',
             'image_alt' => 'Living room with balloons, candles and sparkling wine – silhouettes of four women celebrating on the couch',
             'why_image_alt' => 'Silhouettes of four women toasting with sparkling wine in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
@@ -200,7 +200,7 @@ return [
         'ankunft'     => ['q' => 'How does arrival work?', 'a' => 'Check-in 5–10 pm, check-out by 10 am. Send us your arrival time by WhatsApp one day in advance. On site, all guests show their ID, then you get the key and a short introduction – check-in without meeting in person is also possible on request.'],
         'anfahrt'     => ['q' => 'How do we get there? Is there parking?', 'a' => 'U1 Lübecker Straße or U3 Uhlandstraße, each about 5 minutes on foot. There is no private parking, but there is paid public parking right on the street.'],
         'mitbringen'  => ['q' => 'Can we bring drinks and decorations?', 'a' => 'Yes, both. No drinks package; glasses and dishes are provided. Just please don’t put anything in the whirlpool water – not even rose petals.'],
-        'party'       => ['q' => 'Can we celebrate?', 'a' => 'Yes, celebrating is expressly allowed – just please not loudly. Only the booked guests may enter the studio.'],
+        'party'       => ['q' => 'Can we celebrate?', 'a' => 'Yes, celebrating is expressly allowed – just please keep the noise down. Only the booked guests may enter the studio.'],
         'fruehstueck' => ['q' => 'Is there breakfast?', 'a' => 'No. But restaurants, cafés and bakeries are within walking distance.'],
         'regeln'      => ['q' => 'Age limit and pets?', 'a' => 'Guests aged 18 and over. Dogs and other pets are not allowed.'],
     ],
@@ -273,7 +273,7 @@ return [
         'alt_closing'   => 'Illuminated whirlpool with heart balloons, candles and a fireplace on the TV', // Abschlussbild Startseite (pool-herz)
         'prices_text'   => 'Your break in a private spa',
         'steps_title'   => 'It’s that easy',
-        'steps_text'    => 'From booking to whirlpool',
+        'steps_text'    => 'From booking to the whirlpool',
         'faq_text'      => 'Good to know',
         'faq_ask'       => 'Still have a question?',
         'faq_all'       => 'All questions',
@@ -419,7 +419,7 @@ return [
                 'note'  => 'At weekends there’s a minimum stay of 2 nights. You can see in the calendar whether your date is still available.',
             ],
             'faq_extra' => [
-                ['q' => 'How much does Valentine’s Day 2027 at WhirlStudio cost?', 'a' => '14 February 2027 is a Sunday. The night from Sunday to Monday costs {price_week} for 2 people, the weekend from Friday 12 Feb to Sunday 14 Feb {price_weekend} for 2 nights. All prices incl. 7 % VAT and the Hamburg tourist tax.'],
+                ['q' => 'How much does Valentine’s Day 2027 at WhirlStudio cost?', 'a' => '14 February 2027 is a Sunday. The night from Sunday to Monday costs {price_week} for 2 people, the weekend from Friday 12 Feb to Sunday 14 Feb {price_weekend} for 2 nights. All prices incl. 7% VAT and the Hamburg tourist tax.'],
                 ['q' => 'Can I decorate the apartment secretly beforehand?', 'a' => 'If you’re planning a surprise, message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
             ],
             'closing' => 'Secure your Valentine’s night',
@@ -438,11 +438,11 @@ return [
                 'title' => 'Why only two hours?',
                 'paras' => [
                     'A private spa is usually booked for a few hours. You’ve barely warmed up and you’re already checking the time. With us you book a whole night – and the whirlpool is only part of it.',
-                    'You check in in the evening (check-in {checkin}) and have over 100 m² to yourselves: whirlpool, living room with XXL sofa, kitchen, shower room and a bedroom with a box-spring bed. Into the water, out onto the sofa, back in again. And when you get tired, the bed is just a few steps away.',
+                    'You check in in the evening (check-in {checkin}) and have over 100 m² to yourselves: whirlpool, living room with XXL couch, kitchen, shower room and a bedroom with a box-spring bed. Into the water, out onto the sofa, back in again. And when you get tired, the bed is just a few steps away.',
                 ],
                 'images' => [
                     [1 => 'Illuminated whirlpool with candle, heart balloons and fireplace on the TV in Studio VIBE'],
-                    [1 => 'Living area with white XXL sofa, hanging chair and whirlpool'],
+                    [1 => 'Living area with white XXL couch, hanging chair and whirlpool'],
                 ],
             ],
             'why' => [
@@ -470,13 +470,13 @@ return [
             'description' => 'Hen party in Hamburg: a whole apartment with a huge whirlpool for up to 8 people, your own drinks and decorations allowed. From {price_group} per night for the whole group.',
             'eyebrow'  => 'Hen party · Hamburg',
             'h1'       => 'Hen party in Hamburg with your own whirlpool',
-            'lead'     => 'The bride, her girls and a whole apartment just for you: huge whirlpool, XXL sofa and room for up to 8 – from the evening until the next morning.',
+            'lead'     => 'The bride, her girls and a whole apartment just for you: huge whirlpool, XXL couch and room for up to 8 – from the evening until the next morning.',
             'lead_short' => 'A whole apartment with a whirlpool – for up to 8 people.',
             'hero_alt' => 'Silhouettes: bride with veil and three friends dancing in confetti in front of the whirlpool, surrounded by balloons – in Studio PRETTY',
             'intro' => [
                 'title' => 'The hen party everyone will talk about for ages',
                 'paras' => [
-                    'No packed club, no bar where you can’t hear yourselves speak. At a hen party at WhirlStudio you have over 100 m² just for you: a huge whirlpool where 6 of you fit at once, an XXL sofa, large TVs and your own kitchen.',
+                    'No packed club, no bar where you can’t hear yourselves speak. At a hen party at WhirlStudio you have over 100 m² just for you: a huge whirlpool where 6 of you fit at once, an XXL couch, large TVs and your own kitchen.',
                     'Celebrating is explicitly allowed – just please keep the noise down. You bring your own drinks, snacks and decorations, with no drinks package. And if anyone wants to head out later: the Lange Reihe and the Outer Alster are within walking distance.',
                 ],
                 'images' => [
@@ -489,7 +489,7 @@ return [
                 'items' => [
                     ['title' => 'Bubbly reception in the whirlpool', 'text' => 'Toast the bride right after arrival – in the whirlpool at around 37 °C, where 6 of you fit at once. Glasses are there, you bring the bubbly.'],
                     ['title' => 'Everything in bride style', 'text' => 'Sash, balloons, garlands, a photo wall: bring whatever you’ve planned for the bride and decorate the whole studio. Just keep everything out of the whirlpool water.'],
-                    ['title' => 'Games around the XXL sofa', 'text' => 'How well do you know the bride? Quiz, bingo or a wedding dress made of toilet paper – on and around the XXL sofa there’s room for all of you.'],
+                    ['title' => 'Games around the XXL couch', 'text' => 'How well do you know the bride? Quiz, bingo or a wedding dress made of toilet paper – on and around the XXL couch there’s room for all of you.'],
                     ['title' => 'Pizza, finger food or home-cooked', 'text' => 'Order food in or cook together: PRETTY has a large dining table, hob and oven, VIBE a kitchen with hob and bar table.'],
                     ['title' => 'Head into town later', 'text' => 'The Lange Reihe and the Outer Alster are within walking distance, the underground is approx. 5 minutes away. And when you come back, the whirlpool is waiting.'],
                     ['title' => 'Or make it the whole weekend', 'text' => 'Two nights from Friday to Sunday for {price_group_weekend}, for up to 8 people – with a whole Saturday for Hamburg in between.'],
@@ -497,11 +497,11 @@ return [
                 'image_alt' => 'Four women’s silhouettes toasting with bubbly in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
             ],
             'faq_extra' => [
-                ['q' => 'How much does a hen party at WhirlStudio cost?', 'a' => 'For up to 8 people, one night during the week costs {price_group}, the weekend from Friday to Sunday {price_group_weekend} for 2 nights. During the week that’s around {price_group_pp} per person for 8 people. All prices incl. 7 % VAT and the Hamburg tourist tax.'],
+                ['q' => 'How much does a hen party at WhirlStudio cost?', 'a' => 'For up to 8 people, one night during the week costs {price_group}, the weekend from Friday to Sunday {price_group_weekend} for 2 nights. During the week that’s around {price_group_pp} per person for 8 people. All prices incl. 7% VAT and the Hamburg tourist tax.'],
                 ['q' => 'Does everyone fit in the whirlpool?', 'a' => 'The whirlpool is made for 6 people. If there are eight of you, simply take turns.'],
             ],
             'closing' => 'Celebrate the bride with your own whirlpool',
-            'closing_alt' => 'Living room with XXL sofa, candles and balloons on the ceiling',
+            'closing_alt' => 'Living room with XXL couch, candles and balloons on the ceiling',
         ],
 
         'heiratsantrag-hamburg' => [
@@ -529,7 +529,7 @@ return [
                 'items' => [
                     ['title' => 'Preparing the surprise', 'text' => 'If the proposal is meant to be a surprise, message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
                     ['title' => 'A sea of lights', 'text' => 'Individual LED lighting and 40 LED candles are already there. Add roses, heart balloons or fairy lights spelling out your question.'],
-                    ['title' => 'Waiting for the right moment', 'text' => 'At a candlelight dinner at the dining table, on the XXL sofa or in the whirlpool – you have the whole night. Tip: better not take the ring into the water.'],
+                    ['title' => 'Waiting for the right moment', 'text' => 'At a candlelight dinner at the dining table, on the XXL couch or in the whirlpool – you have the whole night. Tip: better not take the ring into the water.'],
                     ['title' => 'Roses on the bed, not in the water', 'text' => 'A heart of rose petals on the bed looks beautiful. Please don’t put anything into the whirlpool water, not even rose petals.'],
                     ['title' => 'A toast after the “yes”', 'text' => 'Bring your favourite bubbly. Glasses are there, and there’s no drinks package.'],
                     ['title' => 'No journey home, no taxi', 'text' => 'You stay the whole night. The next morning you’ll find cafés and bakeries within walking distance – for your first breakfast as an engaged couple.'],
@@ -537,7 +537,7 @@ return [
                 'image_alt' => 'Couple silhouette toasting in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
             ],
             'faq_extra' => [
-                ['q' => 'How much does a night for the proposal cost?', 'a' => 'For 2 people, one night during the week costs {price_week}, the weekend from Friday to Sunday {price_weekend} for 2 nights. All prices incl. 7 % VAT and the Hamburg tourist tax.'],
+                ['q' => 'How much does a night for the proposal cost?', 'a' => 'For 2 people, one night during the week costs {price_week}, the weekend from Friday to Sunday {price_weekend} for 2 nights. All prices incl. 7% VAT and the Hamburg tourist tax.'],
                 ['q' => 'Can I prepare the studio on my own before the proposal?', 'a' => 'Message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
             ],
             'closing' => 'Your “yes” with your own whirlpool',
@@ -556,7 +556,7 @@ return [
                 'title' => 'A gift you can’t wrap',
                 'paras' => [
                     'Another perfume, another restaurant voucher? Instead, give a night people will talk about for a long time: a whole apartment of over 100 m², a huge whirlpool at around 37 °C and ambient lighting throughout the studio.',
-                    'Romantic for two or a party with friends – the studio can be booked for {capacity}. Celebrating is explicitly allowed – just please keep the noise down.',
+                    'Romantic for two or a celebration with friends – the studio can be booked for {capacity}. Celebrating is explicitly allowed – just please keep the noise down.',
                 ],
                 'images' => [
                     [1 => 'Couple silhouettes: she brings a cake with a sparkler, he cheers – in front of the whirlpool, surrounded by balloons and candles'],
@@ -569,14 +569,14 @@ return [
                     ['title' => 'Cake at midnight', 'text' => 'Bring the cake, hide it in the kitchen and light the candles at exactly midnight. Plates, glasses and a coffee machine are there.'],
                     ['title' => 'The studio in birthday colours', 'text' => 'Number balloons, garlands, streamers: decorate the way the birthday person likes it. Just keep everything out of the whirlpool water.'],
                     ['title' => 'For two: the surprise night', 'text' => 'Just say “pack a bag” – the studio does the rest: whirlpool, box-spring bed and a relaxed morning, with check-out {checkout}.'],
-                    ['title' => 'With friends: a party in the private spa', 'text' => 'Up to 8 people, 6 of them in the whirlpool at once. You bring your own drinks and snacks, with no drinks package.'],
+                    ['title' => 'With friends: celebrating in the private spa', 'text' => 'Up to 8 people, 6 of them in the whirlpool at once. You bring your own drinks and snacks, with no drinks package.'],
                     ['title' => 'A home-made birthday dinner', 'text' => 'In PRETTY a large dining table with chandelier awaits, plus hob and oven. VIBE has a kitchen with hob and bar table.'],
                     ['title' => 'The morning after', 'text' => 'Bakeries and cafés are within walking distance – for a birthday that lasts longer than one evening.'],
                 ],
                 'image_alt' => 'Whirlpool with strawberries, bubbly, candles and heart balloon in Studio VIBE',
             ],
             'faq_extra' => [
-                ['q' => 'How much does a birthday night cost?', 'a' => 'During the week {price_week} for 2 people or {price_group} for up to 8 people. At the weekend (Friday to Sunday, 2 nights) {price_weekend} or {price_group_weekend}. All prices incl. 7 % VAT and the Hamburg tourist tax.'],
+                ['q' => 'How much does a birthday night cost?', 'a' => 'During the week {price_week} for 2 people or {price_group} for up to 8 people. At the weekend (Friday to Sunday, 2 nights) {price_weekend} or {price_group_weekend}. All prices incl. 7% VAT and the Hamburg tourist tax.'],
             ],
             'closing' => 'Celebrate your birthday with your own whirlpool',
         ],

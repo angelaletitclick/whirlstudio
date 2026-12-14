@@ -213,7 +213,7 @@ return [
             'title'   => 'Mädelsabend im eigenen Private Spa',
             'lead'    => 'Mit bis zu 8 Personen: Whirlpool, XXL-Couch, große TVs und eine eigene Küche – und niemand sonst.',
             // Nur für den Hero von /gruppen (Startseite nutzt weiter 'lead'). Vom Kunden/Agentur geliefert 11.11.2026
-            'hero_lead' => 'Whirlpool, XXL-Couch, große TVs und eine eigene Küche. Alles für einen unvergesslichen Abend mit bis zu 8 Personen',
+            'hero_lead' => 'Whirlpool, XXL-Couch, große TVs und eine eigene Küche. Alles für einen unvergesslichen Abend mit bis zu 8 Personen.',
             'hero_lead_short' => 'Whirlpool, XXL-Couch, große TVs und eigene Küche – für bis zu 8 Personen.', // Handy-Kurzfassung, Nutzer 18.11.2026
             // Mädelsabend-Motiv mit Silhouetten (Nutzer 18.11.2026): Abschnitt Startseite, „Warum WhirlStudio“ und Abschluss auf /gruppen
             'image'   => 'maedelsabend',
@@ -686,7 +686,7 @@ return [
                 'title' => 'Ein Geschenk, das man nicht einpacken kann',
                 'paras' => [
                     'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 qm, einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
-                    'Ob romantisch zu zweit oder als Party mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
+                    'Ob romantisch zu zweit oder als Feier mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
                 ],
                 'images' => [
                     ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'], // großes Bild (Nutzer 14.12.2026: getauscht)
@@ -699,7 +699,7 @@ return [
                     ['title' => 'Torte um Mitternacht', 'text' => 'Bringt die Torte mit, versteckt sie in der Küche und zündet um Punkt 0 Uhr die Kerzen an. Teller, Gläser und Kaffeemaschine sind da.'],
                     ['title' => 'Das Studio in Geburtstagsfarben', 'text' => 'Zahlenballons, Girlanden, Luftschlangen: Dekoriert, wie es dem Geburtstagskind gefällt. Nur ins Whirlpool-Wasser kommt nichts.'],
                     ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Boxspringbett und ein entspannter Morgen, ausgecheckt wird {checkout}.'],
-                    ['title' => 'Mit Freunden: Party im Private Spa', 'text' => 'Bis zu 8 Personen, 6 davon gleichzeitig im Whirlpool. Getränke und Snacks bringt ihr selbst mit, ohne Pauschale.'],
+                    ['title' => 'Mit Freunden: Feiern im Private Spa', 'text' => 'Bis zu 8 Personen, 6 davon gleichzeitig im Whirlpool. Getränke und Snacks bringt ihr selbst mit, ohne Pauschale.'],
                     ['title' => 'Geburtstagsessen selbst gemacht', 'text' => 'Im PRETTY wartet ein großer Esstisch mit Kronleuchter, dazu Herd und Ofen. Im VIBE gibt es eine Küche mit Herd und Bartisch.'],
                     ['title' => 'Am Morgen danach', 'text' => 'Bäcker und Cafés sind zu Fuß erreichbar – für einen Geburtstag, der länger dauert als ein Abend.'],
                 ],

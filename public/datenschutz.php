@@ -7,7 +7,7 @@ $path = '/datenschutz';
 // Smoobu-Kalender ohne Einwilligung (seit 23.11.2026), Instagram-Reels mit Einwilligung/Zwei-Klick, Google-Maps-Link, E-Mail, WhatsApp-Link seit 25.11.2026 (Nummer wird nicht angezeigt).
 // TODO Kunde: rechtlich prüfen lassen (keine Rechtsberatung). Bei neuen Diensten hier ergänzen.
 ob_start(); ?>
-<p>Stand: November 2026</p>
+<p>Stand: Dezember 2026</p>
 
 <h2>1. Verantwortlicher</h2>
 <p>WhirlStudio<br>Tim Beuermann<br>Alstertwiete 1a<br>20099 Hamburg<br>
