@@ -42,6 +42,7 @@ page_start([
     </div>
     <ul class="hero__facts">
       <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
+      <li><?= e(t('from_night_group', ['price' => eur($C['prices']['from_group']), 'max' => $C['capacity']['max']])) ?></li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>

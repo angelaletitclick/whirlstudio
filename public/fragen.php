@@ -2,7 +2,8 @@
 /** /fragen: alle Gästefragen nach Themen (SEO-Fahrplan 12/2026, Schritt 13). Fragen und Gruppen in content.php ('faq', 'faq_groups'). */
 require __DIR__ . '/inc/bootstrap.php';
 
-$groups = array_map(fn($g) => [t($g[0]), $g[1]], $C['faq_groups']);
+$groups = [];
+foreach ($C['faq_groups'] as $uiKey => $keys) $groups[] = [t($uiKey), $keys]; // [ui-Schlüssel => [FAQ-Schlüssel]]
 
 page_start([
     'title' => t('faq_page_title'),
@@ -37,7 +38,6 @@ page_start([
   <div class="wrap">
     <?php part('head', ['title' => t('prices'), 'center' => true]); ?>
     <?php part('prices'); ?>
-    <p class="center muted"><?= e(t('faq_ask')) ?>&nbsp;<?= mail_link('Fragen-Seite E-Mail', null, 'link-u') ?></p>
   </div>
 </section>
 

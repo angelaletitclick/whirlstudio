@@ -9,20 +9,31 @@ return [
     'claim'      => 'Özel Spa · Hamburg',
     'book_label' => 'Rezervasyon yap',
 
-    'address' => ['note' => 'İki stüdyo da yarı bodrum katta'],
+    'address' => [
+        'note' => 'İki stüdyo da yarı bodrum katta',
+        'nearby' => 'İki stüdyo da yarı bodrum katta. Restoranlar, kafeler, büfe, fırınlar, popüler “Lange Reihe” semti ve Dış Alster yürüme mesafesinde.',
+        'transit' => 'U1 Lübecker Straße veya U3 Uhlandstraße, her ikisi de yürüyerek yaklaşık 5 dakika.',
+        'parking' => 'Binada özel otopark yok. Sokakta ücretli kamu otoparkı mevcut.',
+        'map_alt' => 'Hamburg haritası: Dış Alster, Lange Reihe ile Uhlandstraße ve Lübecker Straße metro istasyonları arasında Mühlendamm 47’deki WhirlStudio',
+    ],
 
     'times' => ['checkin' => '17:00–22:00', 'checkout' => 'saat 10:00’a kadar'],
 
     'capacity' => [
-        'label'      => '6 kişiye kadar',
-        'extra_note' => '5. kişiden itibaren fiyatı lütfen e-posta ile sorun',
+        'label'      => '8 kişiye kadar',
     ],
 
     'prices' => [
-        'note'  => '2 kişi için, %7 KDV ve Hamburg turist vergisi dahil',
-        'cards' => [
-            ['label' => '1 gece için', 'days' => 'Paz–Pzt, Pzt–Sal, Sal–Çar, Çar–Per veya Per–Cum', 'tag' => 'Hafta içi'],
-            ['label' => '2 gece için', 'days' => 'Cum–Paz', 'tag' => 'Hafta sonu'],
+        'note'   => '%7 KDV ve Hamburg turist vergisi dahil',
+        'groups' => [
+            ['title' => '2 kişi için', 'cards' => [
+                ['label' => '1 gece için', 'days' => 'Paz–Pzt, Pzt–Sal, Sal–Çar, Çar–Per veya Per–Cum', 'tag' => 'Hafta içi'],
+                ['label' => '2 gece için', 'days' => 'Cum–Paz', 'tag' => 'Hafta sonu'],
+            ]],
+            ['title' => '8 kişiye kadar', 'cards' => [
+                ['label' => '1 gece için', 'days' => 'Paz–Pzt, Pzt–Sal, Sal–Çar, Çar–Per veya Per–Cum', 'tag' => 'Hafta içi'],
+                ['label' => '2 gece için', 'days' => 'Cum–Paz', 'tag' => 'Hafta sonu'],
+            ]],
         ],
     ],
 
@@ -33,7 +44,7 @@ return [
 
     'hero' => [
         'eyebrow'    => 'Özel Spa · Hamburg',
-        'image_alt'  => 'Mavi aydınlatmalı jakuzi, mumlar, tavanda kalp balonlar ve yerde çok sayıda balon',
+        'image_alt'  => 'Pembe-mavi peruklu drag sanatçısı, kıvılcım fıskiyeleri, çok sayıda balon, mumlar ve şampanya ile çevrili köpüren, ışıklı jakuzide duruyor',
         'title'      => 'Hamburg’da jakuzili stüdyolar',
         'lead'       => 'İki kişilik romantik kaçamaklar, unutulmaz kız geceleri ve arkadaşlarla güzel anlar için – özel jakuzi ve konaklama ile.',
         'lead_short' => 'Çift olarak, kız gecesinde ya da arkadaşlarla: özel jakuzi ve konaklama.',
@@ -64,9 +75,9 @@ return [
             'nav'       => 'Kız gecesi ve gruplar',
             'eyebrow'   => 'Kız gecesi ve gruplar',
             'title'     => 'Kendi özel spa’nızda kız gecesi',
-            'lead'      => '6 kişiye kadar: jakuzi, XXL kanepe, büyük televizyonlar ve kendi mutfağınız – ve başka kimse yok.',
-            'hero_lead' => 'Jakuzi, XXL kanepe, büyük televizyonlar ve kendi mutfağınız. 6 kişiye kadar unutulmaz bir akşam için her şey',
-            'hero_lead_short' => 'Jakuzi, XXL kanepe, büyük TV’ler ve kendi mutfağınız – 6 kişiye kadar.',
+            'lead'      => '8 kişiye kadar: jakuzi, XXL kanepe, büyük televizyonlar ve kendi mutfağınız – ve başka kimse yok.',
+            'hero_lead' => 'Jakuzi, XXL kanepe, büyük televizyonlar ve kendi mutfağınız. 8 kişiye kadar unutulmaz bir akşam için her şey',
+            'hero_lead_short' => 'Jakuzi, XXL kanepe, büyük TV’ler ve kendi mutfağınız – 8 kişiye kadar.',
             'image_alt' => 'Balonlar, mumlar ve köpüklü şarapla oturma odası – kanepede kutlama yapan dört kadın silueti',
             'why_image_alt' => 'Işıklı jakuzide köpüklü şarapla kadeh kaldıran dört kadın silueti; etrafta kalp balonlar, mumlar ve şömine',
             'hero_alt'  => 'Balonlar, ışık zincirleri ve mumlarla aydınlatılmış jakuzi',
@@ -83,6 +94,7 @@ return [
         'pretty' => [
             'tagline' => '… klasik sevenler için',
             'size'    => '100 m²’nin üzerinde',
+            'pool'    => '6 kişilik dev jakuzi',
             'gallery' => [
                 [1 => 'PRETTY stüdyosunda mavi aydınlatmalı, mumlu ve kalp balonlu jakuzi'],
                 [1 => 'PRETTY stüdyosunda mavi aydınlatmalı büyük jakuzi'],
@@ -99,7 +111,7 @@ return [
             ],
             'features' => [
                 ['Oturma odası', 'XXL kanepe ve 65″ TV'],
-                ['Jakuzi', 'büyük, 75″ TV ile'],
+                ['Jakuzi', 'dev, 6 kişilik, 75″ TV ile – küvet değil, gerçek bir jakuzi'],
                 ['Yatak odası', 'boxspring yatak ve 65″ TV'],
                 ['Mutfak', 'fırın ve ocak ile'],
                 ['Yemek odası', 'büyük yemek masası'],
@@ -111,6 +123,7 @@ return [
         'vibe' => [
             'tagline' => '… farklı sevenler için',
             'size'    => '100 m²’nin üzerinde',
+            'pool'    => '6 kişilik dev jakuzi',
             'gallery' => [
                 [1 => 'VIBE stüdyosunda mavi aydınlatmalı jakuzi'],
                 [1 => 'Boyun yastığı ve mavi ışıkla jakuzi jetlerine yakın çekim'],
@@ -130,7 +143,7 @@ return [
             ],
             'features' => [
                 ['Oturma odası', 'XXL kanepe ve 65″ TV'],
-                ['Jakuzi', 'büyük, 65″ TV ile'],
+                ['Jakuzi', 'dev, 6 kişilik, 65″ TV ile – küvet değil, gerçek bir jakuzi'],
                 ['Yatak odası', 'boxspring yatak ve 65″ TV'],
                 ['Mutfak', 'ocak ile (fırın yok)'],
                 ['Duş ve WC', ''],
@@ -151,20 +164,22 @@ return [
         'items' => [
             ['title' => 'Rahatça konaklayın', 'text' => 'Saatlik kiralama yok, zaman baskısı yok. Birlikte geçirdiğiniz zamanın ertesi sabah çıkışa kadar bütün gece tadını çıkarın.'],
             ['title' => 'Size özel sığınak', 'text' => 'Başka misafir yok, otel işletmesi yok – dairenin tamamı sadece size ait.'],
-            ['title' => '6 kişiye kadar yer', 'text' => 'İster çift olarak romantik bir mola, ister kız gecesi ya da arkadaşlarla kısa bir kaçamak – burada sevdikleriniz için yer var.'],
+            ['title' => '8 kişiye kadar yer', 'text' => 'İster çift olarak romantik bir mola, ister kız gecesi ya da arkadaşlarla kısa bir kaçamak – burada sevdikleriniz için yer var.'],
             ['title' => 'Zevkinize göre içecekler', 'text' => 'En sevdiğiniz içecekleri kendiniz getirin. İçecek paketi yok, ek ücret yok.'],
-            ['title' => 'Kendi jakuziniz', 'text' => 'Yaklaşık 37 °C’lik rahatlatıcı jakuzi suyunun keyfini çıkarın. Her konaklama için yeniden doldurulur ve hijyenik olarak hazırlanır.'],
+            ['title' => 'Kendi jakuziniz', 'text' => '6 kişilik dev bir jakuzi – küvet değil, gerçek bir jakuzi. Yaklaşık 37 °C’lik rahatlatıcı su, her konaklama için yeniden doldurulur ve hijyenik olarak hazırlanır.'],
             ['title' => 'Şık detaylar', 'text' => 'Özenle seçilmiş dekorasyon ve kaliteli ev aksesuarları özel bir atmosfer yaratır.'],
             ['title' => 'İstediğiniz gibi süsleyin', 'text' => 'Romantik güller, rengârenk balonlar ya da girlandlar – mekânı tamamen zevkinize göre süsleyin. Yalnızca jakuzi suyuna süs koymamanızı rica ediyoruz.'],
             ['title' => 'Tam donanımlı mutfak', 'text' => 'Bardaklar, tabaklar ve kahve makinesi hazır. Kahve ve çay dahildir.'],
             ['title' => 'Rahat bir gece için her şey', 'text' => 'Temiz havlular ve nevresimler sizi bekliyor. Standart son temizlik de fiyata dahildir.'],
+            ['title' => 'Tüm stüdyoda ambiyans ışığı', 'text' => 'Kişiye özel LED aydınlatma ve 40 LED mum gerçek bir huzur atmosferi yaratır.'],
             ['title' => 'Kişisel karşılama', 'text' => 'Anahtar teslimi saat 17:00 ile 22:00 arasında yerinde ve kısa bir tanıtımla birlikte yapılır.'],
-            ['title' => 'Hamburg-Hohenfelde’nin tam ortasında', 'text' => 'Bizi Mühlendamm 47 adresinde bulabilirsiniz. Restoranlar, kafeler ve daha fazlası rahat yürüme mesafesinde.'],
+            ['title' => 'Hamburg’un tam ortasında – Alster’e yakın', 'text' => 'Bizi Hohenfelde semtinde, Mühlendamm 47 adresinde bulabilirsiniz. Restoranlar, kafeler, “Lange Reihe” (popüler semt) ve Dış Alster rahat yürüme mesafesinde.'],
+            ['title' => 'Anonim ve gizli', 'text' => 'Her stüdyoya yarı bodrum katta ayrı giriş. İsterseniz yüz yüze giriş olmadan da. Dış reklam yok.'],
         ],
     ],
 
     'perks' => [
-        ['title' => '6 kişiye kadar yer', 'text' => 'İster çift olarak romantik bir mola, ister kız gecesi ya da arkadaşlarla kısa bir kaçamak – burada birlikte geçirdiğiniz zamanın tadını çıkarın.'],
+        ['title' => '8 kişiye kadar yer', 'text' => 'İster çift olarak romantik bir mola, ister kız gecesi ya da arkadaşlarla kısa bir kaçamak – burada birlikte geçirdiğiniz zamanın tadını çıkarın.'],
         ['title' => 'Tamamen zevkinize göre içecekler', 'text' => 'En sevdiğiniz içecekleri kendiniz getirin – içecek paketi yok, ek ücret yok.'],
         ['title' => 'Bütün bir gece sizin', 'text' => 'Saatlik rezervasyon yok, zaman baskısı yok. Konaklamanızın ertesi sabah çıkışa kadar rahatça tadını çıkarın.'],
         ['title' => 'Detaylara özen', 'text' => 'Özenle seçilmiş dekorasyon ve kaliteli marka aksesuarları.'],
@@ -174,24 +189,21 @@ return [
     'steps' => [
         ['title' => 'Online rezervasyon', 'text' => 'Takvimde istediğiniz tarihi ve stüdyoyu seçin ve formu eksiksiz doldurun.'],
         ['title' => 'Ödeme', 'text' => 'Rezervasyondan sonra onay ve fatura e-posta ile gelir. Nakit ödeme mümkün değildir.'],
-        ['title' => 'Varış saatinizi bildirin', 'text' => 'Lütfen varıştan bir gün önce planladığınız varış saatini bize SMS ile bildirin.'],
+        ['title' => 'Varış saatini WhatsApp ile bildirin', 'text' => 'Lütfen varıştan bir gün önce planladığınız varış saatini bize WhatsApp ile bildirin.'],
         ['title' => 'Gelin ve keyfini çıkarın', 'text' => 'Anahtar teslimi ve tanıtım yerinde bir WhirlStudio çalışanı tarafından yapılır.'],
     ],
 
     'faq' => [
-        'personen'    => ['q' => 'Kaç kişi için rezervasyon yapabilirim?', 'a' => 'Stüdyolar 6 kişiye kadar rezerve edilebilir. Belirtilen fiyatlar 2 kişi içindir.'],
-        'fruehstueck' => ['q' => 'Kahvaltı dahil mi?', 'a' => 'Hayır. Konaklama fiyatına kahvaltı dahil değildir ve ayrıca da rezerve edilemez. Yürüme mesafesinde restoranlar ve kafeler var – misafir sorumlunuz size memnuniyetle öneride bulunur.'],
-        'ankunft'     => ['q' => 'Varış nasıl oluyor?', 'a' => 'Giriş saat 17:00 ile 22:00 arasında, çıkış ertesi gün saat 10:00’a kadardır. Varış ve ayrılış günü bir gün sayılır. Lütfen varış saatinizi bir gün önceden bize SMS ile bildirin. Varış günü gecikme olursa lütfen bize kısaca haber verin. Girişte tüm misafirler birlikte kimliklerini gösterir. Ardından kısa bir tanıtım yapılır ve anahtar teslim edilir.'],
-        'zahlung'     => ['q' => 'Nasıl ödeme yaparım?', 'a' => 'Rezervasyondan sonra 24 saat içinde e-posta ile rezervasyon onayı ve fatura alırsınız. Fatura kısa süre içinde ödenmelidir. Nakit ödeme kabul edilmez.'],
+        'personen'    => ['q' => 'Kaç kişi için?', 'a' => '8 kişiye kadar. 2 kişi ve 8 kişiye kadar olmak üzere iki fiyat seçeneği var.'],
+        'inklusive'   => ['q' => 'Fiyata neler dahil?', 'a' => 'Jakuzi, havlular, nevresimler, kahve, çay ve çıkış temizliği. %7 KDV ve Hamburg turist vergisi dahil.'],
+        'zahlung'     => ['q' => 'Nasıl ödeme yaparım?', 'a' => 'Onay ve fatura 24 saat içinde e-posta ile gelir. Nakit ödeme mümkün değildir.'],
         'storno'      => ['q' => 'İptal edebilir miyim?', 'a' => 'Rezervasyonlar ücretsiz olarak iptal edilemez (Genel Şartlar § 4).'],
-        'inklusive'   => ['q' => 'Fiyata neler dahil?', 'a' => 'Jakuzi kullanımı, havlu ve nevresimler, kahve ve çay ile standart son temizlik. Fiyatlar 2 kişi için, %7 KDV ve Hamburg turist vergisi dahildir.'],
-        'getraenke'   => ['q' => 'Kendi içeceklerimizi getirebilir miyiz?', 'a' => 'Evet. İçecek menüsü ve içecek paketi yoktur. Bardaklar, tabaklar ve kahve makinesi mevcuttur.'],
-        'deko'        => ['q' => 'Süsleme yapabilir miyiz?', 'a' => 'Evet, dilediğiniz gibi süsleyebilirsiniz. Lütfen jakuzi suyuna hiçbir şey koymayın – gül yaprakları da dahil.'],
-        'reinigung'   => ['q' => 'Son temizlikte neler geçerli?', 'a' => 'Standart son temizlik konaklama fiyatına dahildir. Lütfen özellikle mutfağı ve jakuziyi düzenli bir şekilde bırakın. Normalin ötesindeki kirlilik için temizlik saati başına 50 € ve dış hizmet sağlayıcıların masraflarını faturalandırırız. Oluşan kira kayıplarını %100 oranında, ayrıca sonraki misafirlerin başka bir yerde konaklatılma masrafları ve diğer tüm masraflarla birlikte faturalandırırız. Ek olarak 100 € işlem ücreti alırız. Ayrıntılar Genel Şartlar’da.'],
-        'hygiene'     => ['q' => 'Jakuzi ne kadar temiz?', 'a' => 'Her yeni rezervasyon için jakuzi özenle dezenfekte edilir ve temiz suyla yeniden doldurulur. Lütfen kullanmadan önce duş alın ve suya şampuan, banyo katkısı ya da gül yaprağı gibi hiçbir şey eklemeyin.'],
-        'hunde'       => ['q' => 'Köpek getirebilir miyiz?', 'a' => 'Hayır. Köpek veya başka evcil hayvan getirmek yasaktır.'],
-        'party'       => ['q' => 'Misafir ağırlayabilir veya parti yapabilir miyiz?', 'a' => 'Hayır. Stüdyolar tatil daireleridir, parti mekânı değildir. Stüdyolara yalnızca rezervasyonda belirtilen misafirler girebilir. Sessizlik saatlerine uyulmalıdır. Kurallara aykırı davranılması durumunda derhal giriş yasağı uygulanır.'],
-        'alter'       => ['q' => 'Kaç yaşından itibaren rezervasyon yapabilirim?', 'a' => '18 yaş ve üzeri misafirleri kabul ediyoruz.'],
+        'ankunft'     => ['q' => 'Varış nasıl oluyor?', 'a' => 'Giriş 17:00–22:00, çıkış saat 10:00’a kadar. Varış saatinizi bir gün önceden WhatsApp ile bize gönderin. Yerinde tüm misafirler kimliklerini gösterir, ardından anahtar ve kısa bir tanıtım verilir – isterseniz yüz yüze giriş olmadan da mümkün.'],
+        'anfahrt'     => ['q' => 'Nasıl gideriz? Otopark var mı?', 'a' => 'U1 Lübecker Straße veya U3 Uhlandstraße, her ikisi de yürüyerek yaklaşık 5 dakika. Özel otopark yok, ancak sokakta ücretli kamu otoparkı var.'],
+        'mitbringen'  => ['q' => 'İçecek ve süs getirebilir miyiz?', 'a' => 'Evet, ikisini de. İçecek paketi yok, bardak ve tabaklar mevcut. Sadece jakuzi suyuna lütfen hiçbir şey koymayın – gül yaprağı bile.'],
+        'party'       => ['q' => 'Kutlama yapabilir miyiz?', 'a' => 'Evet, kutlama yapmak açıkça serbest – sadece lütfen gürültü yapmayın. Stüdyoya yalnızca rezervasyondaki misafirler girebilir.'],
+        'fruehstueck' => ['q' => 'Kahvaltı var mı?', 'a' => 'Hayır. Ancak restoranlar, kafeler ve fırınlar yürüme mesafesinde.'],
+        'regeln'      => ['q' => 'Yaş sınırı ve evcil hayvanlar?', 'a' => '18 yaş ve üzeri misafirler. Köpekler ve diğer evcil hayvanlar kabul edilmez.'],
     ],
 
     'occasions' => [
@@ -200,7 +212,7 @@ return [
         'jahrestag'    => ['title' => 'Kendi jakuzinizle yıl dönümünüz', 'lead' => 'Birliktelik ve rahatlama – Hamburg’un tam ortasında.'],
         'antrag'       => ['title' => 'Asla unutmayacağınız bir evlilik teklifi', 'lead' => 'Kendi jakuzisiyle romantik bir sığınak – Hamburg’un tam ortasında.'],
         'auszeit'      => ['title' => 'Sadece ikiniz için bir gece', 'lead' => 'Kendi jakuzinizle spontane bir çocuksuz mola – Hamburg’un tam ortasında.'],
-        'maedelsabend' => ['title' => 'Kendi jakuzinizle kız geceniz', 'lead' => '6 kişiye kadar, sadece size ait özel bir spa – Hamburg’un tam ortasında.'],
+        'maedelsabend' => ['title' => 'Kendi jakuzinizle kız geceniz', 'lead' => '8 kişiye kadar, sadece size ait özel bir spa – Hamburg’un tam ortasında.'],
     ],
 
     'closing' => [
@@ -236,7 +248,7 @@ return [
         'terms'         => 'Genel Şartlar',
         'cookie_settings' => 'Çerez ayarları',
         'consent_title' => 'Bir çerez alır mısınız?',
-        'consent_text'  => 'İzninizle, Instagram ve Facebook’taki reklamlarımızın işe yarayıp yaramadığını ölçtüğümüz {pixel}’i yüklüyor ve {reels} gösteriyoruz (her iki durumda da veriler ABD’ye de aktarılır). İzninizi istediğiniz zaman “Çerez ayarları” üzerinden geri alabilirsiniz. Ayrıntılar: {privacy} · {imprint}.',
+        'consent_text'  => 'İzninizle, web sitemizin nasıl kullanıldığını ve reklamlarımızın işe yarayıp yaramadığını ölçtüğümüz {pixel}’i ve {gtm}’ı yüklüyor ve {reels} gösteriyoruz (her durumda veriler ABD’ye de aktarılır). İzninizi istediğiniz zaman “Çerez ayarları” üzerinden geri alabilirsiniz. Ayrıntılar: {privacy} · {imprint}.',
         'consent_privacy' => 'Gizlilik politikası',
         'consent_needed' => 'Sadece gerekli olanlar',
         'consent_all'   => 'Tümünü kabul et',
@@ -264,15 +276,12 @@ return [
         'steps_title'   => 'İşte bu kadar kolay',
         'steps_text'    => 'Rezervasyondan jakuziye',
         'faq_text'      => 'Bilmekte fayda var',
-        'faq_ask'       => 'Başka bir sorunuz mu var? Bize yazın:',
+        'faq_ask'       => 'Başka bir sorunuz mu var?',
         'faq_all'       => 'Tüm sorular',
         'faq_page_title' => 'Sık sorulan sorular – WhirlStudio Hamburg',
         'faq_page_h1'   => 'WhirlStudio Hamburg hakkında sık sorulan sorular',
         'faq_page_desc' => 'Fiyatlar, varış, donanım ve ev kuralları: Hamburg’daki özel jakuzili stüdyolarımız hakkında en sık sorulan soruların yanıtları.',
         'faq_page_lead' => 'Fiyatlar, varış, donanım ve ev kuralları bir bakışta.',
-        'faq_cat_prices' => 'Fiyatlar ve rezervasyon',
-        'faq_cat_stay'  => 'Varış ve ev kuralları',
-        'faq_cat_spa'   => 'Jakuzi ve donanım',
         'more_ideas'    => 'Bunlar da ilginizi çekebilir',
         'preview_note'  => 'Önizleme: Bu sayfa henüz yayınlanmadı ve arama motorlarında görünmüyor.',
         'aud_desc'      => '{lead} Gecelik {price}’dan itibaren, giriş {checkin}.',
@@ -312,7 +321,7 @@ return [
         'cal_write'     => 'Bize yazın',
         'cal_loading'   => 'Takvim yükleniyor …',
         'cal_fail'      => 'Rezervasyon takvimi yüklenemedi – belki bir reklam engelleyici engelliyordur.',
-        'prices_note'   => 'Fiyatlar {note}. {capacity} rezerve edilebilir – {extra}: {mail}. Kahvaltı dahil değildir.',
+        'prices_note'   => 'Tüm fiyatlar {note}. {capacity} rezerve edilebilir. Kahvaltı dahil değildir. Sorularınız mı var? {wa} veya {mail}',
         'review_meta'   => '{source}’da {label} · {n} değerlendirme{studio} · {date} itibarıyla',
         'loc_eyebrow'   => 'Ulaşım',
         'loc_title'     => 'Hamburg-{district}’in tam ortasında',
@@ -336,6 +345,22 @@ return [
         'reviews_next'  => 'Sonraki yorum',
         'translated'    => 'Almancadan çevrildi',
         'price_range'   => 'gecelik {price}’dan itibaren',
+        // Ergänzt beim Zusammenführen 10.12.2026 (Stand 25.11.2026: WhatsApp, Gruppenpreis, Anfahrt, FAQ-Gruppen)
+        'from_night_group' => 'en fazla {max} kişi için gecelik {price}’dan itibaren',
+        'via_wa'        => 'WhatsApp ile',
+        'via_mail'      => 'E-posta ile',
+        'wa_write'      => 'WhatsApp’tan yazın',
+        'email'         => 'E-posta',
+        'bookable_for'  => '{capacity} rezerve edilebilir',
+        'usp3'          => 'Alster’e yakın',
+        'loc_transit'   => 'Metro',
+        'loc_parking'   => 'Otopark',
+        'map_label'     => 'Harita',
+        'alt_intro_pool' => 'Drag sanatçısı köpüren jakuzide suyu sıçratıyor, arkada kalp balonlar ve mumlar',
+        'alt_intro_bed' => 'Avize, TV’de şömine görüntüsü, mumlar ve yatakta gül yaprakları olan yatak odası',
+        'faq_g_book'    => 'Rezervasyon ve fiyatlar',
+        'faq_g_arrival' => 'Varış ve ulaşım',
+        'faq_g_studio'  => 'Stüdyoda',
     ],
     // Gästebewertungen übersetzt (Nutzer 03.12.2026), Original deutsch in content.php. Reihenfolge wie dort.
     'guest_reviews' => [

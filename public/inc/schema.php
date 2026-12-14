@@ -82,15 +82,16 @@ function schema_graph(array $meta): array
         ], fn($v) => $v !== null && $v !== []);
     }
 
-    // --- Angebote: die Preiskarten ---
-    $offers = array_map(fn($p) => [
+    // --- Angebote: die Preiskarten aller Gruppen (2 Personen / bis zu 8 Personen) ---
+    $offers = [];
+    foreach ($C['prices']['groups'] as $g) foreach ($g['cards'] as $p) $offers[] = [
         '@type' => 'Offer',
-        'name' => $p['tag'] . ': ' . $p['label'],
+        'name' => $g['title'] . ', ' . $p['tag'] . ': ' . $p['label'],
         'description' => $p['days'] . ', ' . $C['prices']['note'],
         'price' => $p['amount'],
         'priceCurrency' => 'EUR',
         'url' => SITE_URL . url('/buchen'),
-    ], $C['prices']['cards']);
+    ];
 
     $business = array_filter([
         '@type' => 'LodgingBusiness',

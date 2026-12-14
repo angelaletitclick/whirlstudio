@@ -36,6 +36,7 @@ page_start([
       <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
       <li><?= e($s['size']) ?></li>
       <li><?= e($C['capacity']['label']) ?></li>
+      <li><?= e($s['pool']) ?></li>
       <li><?= e(t('checkin', ['time' => $C['times']['checkin']])) ?></li>
     </ul>
   </div>
@@ -85,7 +86,7 @@ page_start([
 <section class="sec">
   <div class="wrap split">
     <?php part('head', ['title' => t('faq'), 'text' => t('faq_short')]); ?>
-    <?php part('faq', ['keys' => ['personen', 'ankunft', 'inklusive', 'getraenke', 'fruehstueck', 'storno']]); ?>
+    <?php part('faq', ['keys' => ['personen', 'inklusive', 'ankunft', 'anfahrt', 'mitbringen', 'party', 'storno']]); ?>
   </div>
 </section>
 

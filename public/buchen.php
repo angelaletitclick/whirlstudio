@@ -8,7 +8,7 @@ $P = $C['prices'];
 
 page_start([
     'title' => t('book_title', ['title' => $occ['title']]),
-    'description' => t('book_desc', ['price' => eur($P['cards'][0]['amount'])]),
+    'description' => t('book_desc', ['price' => eur($P['groups'][0]['cards'][0]['amount'])]),
     'path' => '/buchen',
     'landing' => true,
     'solid' => true,
@@ -33,7 +33,7 @@ page_start([
     <ul class="usp">
       <li><strong><?= e(t('usp1_t')) ?></strong><span><?= e(t('usp1')) ?></span></li>
       <li><strong><?= e(t('usp2_t')) ?></strong><span><?= e(t('usp2', ['capacity' => $C['capacity']['label']])) ?></span></li>
-      <li><strong><?= e(t('usp3_t')) ?></strong><span><?= e($C['address']['street']) ?>, <?= e($C['address']['district']) ?></span></li>
+      <li><strong><?= e(t('usp3_t')) ?></strong><span><?= e($C['address']['street']) ?>, <?= e(t('usp3')) ?></span></li>
     </ul>
   </div>
 </section>

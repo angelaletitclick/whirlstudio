@@ -246,12 +246,12 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .intro__grid { display: grid; gap: clamp(48px, 7vw, 100px); grid-template-columns: 1fr; align-items: center; }
 @media (min-width: 900px) { .intro__grid { grid-template-columns: 6fr 5fr; } }
 .intro__text p:not(.eyebrow) { max-width: 56ch; }
-.intro__media { position: relative; padding: 0 0 18% 0; }
+.intro__media { position: relative; padding: 0 0 30% 0; }
 .intro__media img { width: 100%; object-fit: cover; border-radius: var(--r); }
 .intro__img1 { width: 78%; margin-left: auto; }
 .intro__img1 img { aspect-ratio: 3 / 4; }
-.intro__img2 { position: absolute; left: 0; bottom: 0; width: 56%; border: 8px solid var(--bg); border-radius: calc(var(--r) + 8px); transform: rotate(-3deg); }
-.intro__img2 img { aspect-ratio: 4 / 3; }
+.intro__img2 { position: absolute; left: 0; bottom: 0; width: 62%; border: 8px solid var(--bg); border-radius: calc(var(--r) + 8px); transform: rotate(-3deg); }
+.intro__img2 img { aspect-ratio: 4 / 5; } /* Schlafzimmer größer und hochkant, damit Bett und Kissen drin sind (Nutzer 25.11.2026) */
 .intro__media::before { content: ''; position: absolute; width: 38%; aspect-ratio: 1; right: -4%; bottom: 4%; border-radius: 50%; background: var(--c3); z-index: -1; }
 .intro { position: relative; isolation: isolate; }
 
@@ -333,6 +333,8 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .price__label { font-weight: 700; margin: .4em 0 .1em; }
 .price__days { color: var(--ink-soft); font-size: var(--fs-s); margin-bottom: 1.8em; }
 .price .btn { margin-top: auto; }
+.prices__title { text-align: center; font-size: var(--fs-3); margin: 0 0 .8em; }
+.prices + .prices__title { margin-top: clamp(36px, 5vw, 56px); }
 .prices__note { text-align: center; color: var(--ink-soft); font-size: var(--fs-s); margin-top: 2em; }
 
 /* ---------- Ablauf ---------- */
@@ -346,27 +348,30 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .step p { color: var(--ink-soft); margin: 0; }
 
 /* ---------- FAQ ---------- */
-.faq { display: grid; gap: 10px; }
+/* Kompakte FAQ (Nutzer 25.11.2026: Boxen kleiner, Liste weniger hoch). Gruppen ab 900 px nebeneinander. */
+.faq { display: grid; gap: 6px; }
+.faq__col { display: grid; gap: 6px; align-content: start; }
+.faq--groups { gap: 22px; }
+@media (min-width: 900px) { .faq--groups { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+.faq__group { margin: 0 0 .1em; }
 .faq__item { background: #fff; border-radius: var(--r-s); }
 .sec:not(.sec--alt):not(.sec--lilac) .faq__item { background: var(--bg-alt); }
-.faq__item summary { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 18px 22px; cursor: pointer; list-style: none; font-weight: 700; }
+.faq__item summary { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px 14px; cursor: pointer; list-style: none; font-weight: 700; font-size: var(--fs-s); line-height: 1.35; }
 .faq__item summary::-webkit-details-marker { display: none; }
-.faq__q { font-size: inherit; line-height: inherit; margin: 0; }
-/* Startseite: FAQ-Themen nebeneinander (Nutzer 10.12.2026), auf dem Handy untereinander */
-.faq-groups { display: grid; gap: 32px; grid-template-columns: 1fr; align-items: start; }
-@media (min-width: 1000px) { .faq-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
-.faq__cat { margin: 0 0 .6em; }
-.faq-groups .faq__item summary { padding: 16px 18px; gap: 14px; }
-.faq-groups .faq__a { padding: 0 18px 16px; }
-.faq-groups__more { margin-top: 32px; } /* h3 (SEO), sieht aus wie vorher der Text */
-.faq__item summary .i { transition: transform .3s; color: var(--accent); width: 22px; height: 22px; }
+.faq__q { font-size: inherit; line-height: inherit; margin: 0; } /* Frage als h3/h4 (SEO-Fahrplan 12/2026), sieht aus wie vorher der Text */
+.faq__item summary .i { transition: transform .3s; color: var(--accent); width: 16px; height: 16px; flex: none; }
 .faq__item[open] summary .i { transform: rotate(45deg); }
-.faq__a { padding: 0 54px 18px 22px; color: var(--ink-soft); }
+.faq__a { padding: 0 14px 12px; color: var(--ink-soft); font-size: var(--fs-s); }
 .faq__a p { margin: 0; }
+.faq__contact { margin-top: 1.6em; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 
 /* ---------- Anfahrt ---------- */
 .loc__addr { display: flex; gap: 16px; font-size: var(--fs-3); line-height: 1.45; }
 .loc__addr .i { color: var(--accent); width: 28px; height: 28px; margin-top: 4px; }
+.loc__map { margin: 0; }
+.loc__map img { width: 100%; height: auto; border-radius: var(--r); box-shadow: var(--shadow); }
+.loc__map figcaption { font-size: var(--fs-s); color: var(--ink-soft); margin-top: .5em; }
+.loc__map figcaption a { color: inherit; }
 
 /* ---------- Abschluss ---------- */
 .closing { position: relative; isolation: isolate; text-align: center; padding: clamp(100px, 14vw, 200px) 0; color: #fff; }

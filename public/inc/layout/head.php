@@ -11,9 +11,9 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($meta['title']) ?></title>
 <meta name="description" content="<?= e($meta['description']) ?>">
-<?php if (STAGING || !empty($meta['noindex'])): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
-<link rel="canonical" href="<?= e($canonical) ?>">
-<?php if (empty($meta['nolang']) && count($pageLangs) > 1): foreach ($pageLangs as $code): ?>
+<?php if (STAGING || !empty($meta['noindex'])): ?><meta name="robots" content="noindex<?= STAGING ? ', nofollow' : '' ?>"><?php endif; ?>
+<?php if (empty($meta['noindex'])): ?><link rel="canonical" href="<?= e($canonical) ?>"><?php endif; ?>
+<?php if (empty($meta['nolang']) && empty($meta['noindex']) && count($pageLangs) > 1): foreach ($pageLangs as $code): ?>
 <link rel="alternate" hreflang="<?= e($code) ?>" href="<?= e(SITE_URL . lang_url($code, $meta['path'] ?? '/')) ?>">
 <?php endforeach; ?>
 <link rel="alternate" hreflang="x-default" href="<?= e(SITE_URL . ($meta['path'] ?? '/')) ?>">
@@ -37,6 +37,7 @@ $canonical = SITE_URL . url($meta['path'] ?? '/');
 </head>
 <body class="d-<?= e($design) ?><?= $landing ? ' is-landing' : '' ?>"
       data-pixel="<?= e($C['tracking']['meta_pixel_id']) ?>"
+      data-gtm="<?= e($C['tracking']['gtm_id'] ?? '') ?>"
       <?php if (!empty($meta['view'])): ?>data-view="<?= e($meta['view']) ?>"<?php endif; ?>>
 <a class="skip" href="#main"><?= e(t('skip')) ?></a>
 

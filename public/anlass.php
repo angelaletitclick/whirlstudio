@@ -19,10 +19,13 @@ if (!$L || (!$preview && !in_array($LANG, $langs ?? [], true))) {
 $LDE = $C_DE['landings'][$slug]; // Tracking-Labels bleiben deutsch
 
 // Platzhalter in den Texten füllen (Preise und Zeiten nur aus content.php)
-$cards = $C['prices']['cards'];
+$cards = $C['prices']['groups'][0]['cards'];      // 2 Personen
+$gcards = $C['prices']['groups'][1]['cards'] ?? $cards; // bis zu 8 Personen
 $fill = fn(string $s) => strtr($s, [
     '{price_week}' => eur($cards[0]['amount']),
     '{price_weekend}' => eur($cards[1]['amount'] ?? $cards[0]['amount']),
+    '{price_group}' => eur($gcards[0]['amount']),
+    '{price_group_weekend}' => eur($gcards[1]['amount'] ?? $gcards[0]['amount']),
     '{capacity}' => $C['capacity']['label'],
     '{checkin}' => $C['times']['checkin'],
     '{checkout}' => $C['times']['checkout'],
@@ -68,6 +71,7 @@ page_start([
     </div>
     <ul class="hero__facts">
       <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
+      <li><?= e(t('from_night_group', ['price' => eur($C['prices']['from_group']), 'max' => $C['capacity']['max']])) ?></li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
     <div class="hero__review"><?php part('review', ['r' => $C['studios']['pretty']['review'], 'studio' => 'PRETTY']); ?></div>
@@ -134,7 +138,8 @@ page_start([
     <?php endforeach; ?>
     </div>
     <p class="prices__note"><?= th('prices_note', [
-        'note' => e($C['prices']['note']), 'capacity' => e($C['capacity']['label']), 'extra' => e($C['capacity']['extra_note']),
+        'note' => e($C['prices']['note']), 'capacity' => e($C['capacity']['label']),
+        'wa' => wa_link('Anlass Preise WhatsApp ' . $LDE['nav'], e(t('via_wa')), 'link-u'),
         'mail' => mail_link('Anlass Preise E-Mail ' . $LDE['nav'], null, 'link-u'),
     ]) ?> <?= e($fill($D['note'] ?? '')) ?></p>
   </div>
@@ -161,7 +166,9 @@ page_start([
   <div class="wrap split">
     <div>
       <?php part('head', ['title' => t('faq'), 'text' => t('faq_short')]); ?>
-      <p class="muted"><?= e(t('faq_ask')) ?> <?= mail_link('Anlass E-Mail ' . $LDE['nav'], null, 'link-u') ?></p>
+      <p class="faq__contact"><?= e(t('faq_ask')) ?>
+        <?= wa_link('Anlass WhatsApp ' . $LDE['nav'], e(t('via_wa')), 'btn btn--line') ?>
+        <?= mail_link('Anlass E-Mail ' . $LDE['nav'], e(t('via_mail')), 'btn btn--line') ?></p>
       <p><a class="link" href="<?= e(url('/fragen')) ?>"><?= e(t('faq_all')) ?> <?= icon('arrow') ?></a></p>
     </div>
     <?php part('faq', ['keys' => $L['faq'] ?? [], 'extra' => $faqExtra]); ?>

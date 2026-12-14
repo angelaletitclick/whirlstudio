@@ -22,7 +22,7 @@ $a = $C['address'];
       </div>
       <div>
         <p class="eyebrow"><?= e(t('contact')) ?></p>
-        <p><?= mail_link('Footer E-Mail') ?></p>
+        <p><?= mail_link('Footer E-Mail') ?><br><?= wa_link('Footer WhatsApp', e(t('wa_write')), 'link') ?></p>
         <?php /* Instagram von WhirlStudio unter Kontakt (Nutzer 03.12.2026), neuer Tab */
         if (!empty($C['reels']['profile'])): ?>
         <p class="eyebrow site-footer__sub"><?= e(t('instagram')) ?></p>
@@ -84,6 +84,7 @@ $a = $C['address'];
   <p class="consent__t" id="consent-t"><?= e(t('consent_title')) ?></p>
   <p><?= th('consent_text', [
       'pixel' => '<strong>Meta Pixel</strong>',
+      'gtm' => '<strong>Google Tag Manager</strong> (Google Analytics, Google Ads)',
       'reels' => '<strong>Instagram-Reels</strong>',
       'privacy' => '<a href="' . e(url('/datenschutz')) . '">' . e(t('consent_privacy')) . '</a>',
       'imprint' => '<a href="' . e(url('/impressum')) . '">' . e(t('imprint')) . '</a>',

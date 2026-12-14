@@ -7,6 +7,7 @@ page_start([
     'title' => t('home_title'),
     'description' => t('home_desc', ['capacity' => $C['capacity']['label'], 'price' => eur($C['prices']['from']), 'checkin' => $C['times']['checkin']]),
     'path' => '/',
+    'og' => $IMG[$h['image']][1][2],
 ]);
 ?>
 
@@ -25,6 +26,7 @@ page_start([
     </div>
     <ul class="hero__facts">
       <li><?= e(t('from_night', ['price' => eur($C['prices']['from'])])) ?></li>
+      <li><?= e(t('from_night_group', ['price' => eur($C['prices']['from_group']), 'max' => $C['capacity']['max']])) ?></li>
       <?php foreach ($C['hero_facts'] as $f): ?><li><?= e($f) ?></li><?php endforeach; ?>
     </ul>
   </div>
@@ -38,8 +40,8 @@ page_start([
       <?php foreach ($i['paras'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>
     </div>
     <div class="intro__media">
-      <div class="intro__img1"><?= img('romantik-hochkant', t('alt_strawberries'), '(min-width: 900px) 30vw, 70vw') ?></div>
-      <div class="intro__img2"><?= img('rosenbett', t('alt_rosebed'), '(min-width: 900px) 25vw, 60vw') ?></div>
+      <div class="intro__img1"><?= img('intro-drag-pool', t('alt_intro_pool'), '(min-width: 900px) 30vw, 70vw') ?></div>
+      <div class="intro__img2"><?= img('intro-schlafzimmer', t('alt_intro_bed'), '(min-width: 900px) 28vw, 62vw') ?></div>
     </div>
   </div>
 </section>
@@ -91,19 +93,12 @@ page_start([
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <?php part('head', ['title' => t('faq'), 'text' => t('faq_text')]); ?>
-    <?php /* Drei Themen aus faq_groups nebeneinander (Nutzer 10.12.2026), ohne die lange Endreinigungs-Regel; volle Liste auf /fragen */
-    $homeFaq = [];
-    foreach ($C['faq_groups'] as [$cat, $keys]) $homeFaq[] = [t($cat), array_values(array_diff($keys, ['reinigung']))]; ?>
-    <div class="faq-groups">
-    <?php foreach ($homeFaq as [$cat, $keys]): ?>
-      <div class="faq-group">
-        <h3 class="h3 faq__cat"><?= e($cat) ?></h3>
-        <?php part('faq', ['keys' => $keys, 'tag' => 'h4', 'schema' => false]); ?>
-      </div>
-    <?php endforeach; ?>
-    </div>
-    <p class="muted faq-groups__more"><?= e(t('faq_ask')) ?> <?= mail_link('FAQ E-Mail', null, 'link-u') ?> · <a class="link" href="<?= e(url('/fragen')) ?>"><?= e(t('faq_all')) ?> <?= icon('arrow') ?></a></p>
-    <?= faq_schema(array_merge(...array_map(fn($g) => array_values(array_filter(array_map(fn($k) => $C['faq'][$k] ?? null, $g[1]))), $homeFaq))) ?>
+    <?php /* Gruppen nebeneinander, damit die Liste nicht so hoch wird (Nutzer 25.11.2026) */ ?>
+    <?php part('faq', ['groups' => $C['faq_groups']]); ?>
+    <p class="faq__contact"><?= e(t('faq_ask')) ?>
+      <?= wa_link('FAQ WhatsApp', e(t('via_wa')), 'btn btn--line') ?>
+      <?= mail_link('FAQ E-Mail', e(t('via_mail')), 'btn btn--line') ?>
+      <a class="link" href="<?= e(url('/fragen')) ?>"><?= e(t('faq_all')) ?> <?= icon('arrow') ?></a></p>
   </div>
 </section>
 

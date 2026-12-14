@@ -4,7 +4,7 @@ tools/thumbs/
 Thumbs.db
 .vscode/
 
-# Zugangsdaten (nie ins Repo)
+# Zugangsdaten (nie ins Repo) – beim Merge 14.12.2026 wiederhergestellt, main hatte die Regeln entfernt
 .env
 .env.*
 !.env.example

@@ -8,20 +8,31 @@ return [
     'claim'      => 'Private Spa · Hamburg',
     'book_label' => 'Book now',
 
-    'address' => ['note' => 'Both studios are on the lower ground floor'],
+    'address' => [
+        'note' => 'Both studios are on the lower ground floor',
+        'nearby' => 'Both studios are on the lower ground floor. Restaurants, cafés, a kiosk, bakeries, the lively “Lange Reihe” quarter and the Outer Alster are within walking distance.',
+        'transit' => 'U1 Lübecker Straße or U3 Uhlandstraße, each about 5 minutes on foot.',
+        'parking' => 'No private parking at the building. Paid public parking right on the street.',
+        'map_alt' => 'Map of Hamburg: WhirlStudio at Mühlendamm 47 between the Outer Alster, Lange Reihe and the underground stations Uhlandstraße and Lübecker Straße',
+    ],
 
     'times' => ['checkin' => '5–10 pm', 'checkout' => 'by 10 am'],
 
     'capacity' => [
-        'label'      => 'up to 6 people',
-        'extra_note' => 'please ask for the price from the 5th person by email',
+        'label'      => 'up to 8 people',
     ],
 
     'prices' => [
-        'note'  => 'for 2 people incl. 7% VAT and Hamburg tourist tax',
-        'cards' => [
-            ['label' => 'for 1 night', 'days' => 'Sun–Mon, Mon–Tue, Tue–Wed, Wed–Thu or Thu–Fri', 'tag' => 'Weekdays'],
-            ['label' => 'for 2 nights', 'days' => 'Fri–Sun', 'tag' => 'Weekend'],
+        'note'   => 'incl. 7% VAT and Hamburg tourist tax',
+        'groups' => [
+            ['title' => 'For 2 people', 'cards' => [
+                ['label' => 'for 1 night', 'days' => 'Sun–Mon, Mon–Tue, Tue–Wed, Wed–Thu or Thu–Fri', 'tag' => 'Weekdays'],
+                ['label' => 'for 2 nights', 'days' => 'Fri–Sun', 'tag' => 'Weekend'],
+            ]],
+            ['title' => 'For up to 8 people', 'cards' => [
+                ['label' => 'for 1 night', 'days' => 'Sun–Mon, Mon–Tue, Tue–Wed, Wed–Thu or Thu–Fri', 'tag' => 'Weekdays'],
+                ['label' => 'for 2 nights', 'days' => 'Fri–Sun', 'tag' => 'Weekend'],
+            ]],
         ],
     ],
 
@@ -32,7 +43,7 @@ return [
 
     'hero' => [
         'eyebrow'    => 'Private Spa · Hamburg',
-        'image_alt'  => 'Whirlpool with blue lighting, candles, heart balloons on the ceiling and lots of balloons on the floor',
+        'image_alt'  => 'Drag artist with a pink and blue wig standing in the bubbling, illuminated whirlpool, surrounded by sparkler fountains, lots of balloons, candles and champagne',
         'title'      => 'Studios with a whirlpool in Hamburg',
         'lead'       => 'For romantic getaways for two, unforgettable girls’ nights and special moments with friends – with a private whirlpool and an overnight stay.',
         'lead_short' => 'For two, a girls’ night or with friends: private whirlpool & overnight stay.',
@@ -63,9 +74,9 @@ return [
             'nav'       => 'Girls’ night & groups',
             'eyebrow'   => 'Girls’ night & groups',
             'title'     => 'Girls’ night in your own private spa',
-            'lead'      => 'For up to 6 people: whirlpool, XXL couch, big TVs and your own kitchen – and nobody else.',
-            'hero_lead' => 'Whirlpool, XXL couch, big TVs and your own kitchen. Everything for an unforgettable evening with up to 6 people',
-            'hero_lead_short' => 'Whirlpool, XXL couch, big TVs and your own kitchen – for up to 6 people.',
+            'lead'      => 'For up to 8 people: whirlpool, XXL couch, big TVs and your own kitchen – and nobody else.',
+            'hero_lead' => 'Whirlpool, XXL couch, big TVs and your own kitchen. Everything for an unforgettable evening with up to 8 people',
+            'hero_lead_short' => 'Whirlpool, XXL couch, big TVs and your own kitchen – for up to 8 people.',
             'image_alt' => 'Living room with balloons, candles and sparkling wine – silhouettes of four women celebrating on the couch',
             'why_image_alt' => 'Silhouettes of four women toasting with sparkling wine in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
             'hero_alt'  => 'Illuminated whirlpool with balloons, fairy lights and candles',
@@ -82,6 +93,7 @@ return [
         'pretty' => [
             'tagline' => '… for those who like it classic',
             'size'    => 'over 100 m²',
+            'pool'    => 'Huge whirlpool for 6 people',
             'gallery' => [
                 [1 => 'Whirlpool with blue lighting, a candle and heart balloons in Studio PRETTY'],
                 [1 => 'Large whirlpool with blue lighting in Studio PRETTY'],
@@ -98,7 +110,7 @@ return [
             ],
             'features' => [
                 ['Living room', 'XXL couch and 65″ TV'],
-                ['Whirlpool', 'large, with 75″ TV'],
+                ['Whirlpool', 'huge, for 6 people, with 75″ TV – not a bathtub, a real whirlpool'],
                 ['Bedroom', 'box-spring bed and 65″ TV'],
                 ['Kitchen', 'with oven & hob'],
                 ['Dining room', 'large dining table'],
@@ -110,6 +122,7 @@ return [
         'vibe' => [
             'tagline' => '… for those who like it different',
             'size'    => 'over 100 m²',
+            'pool'    => 'Huge whirlpool for 6 people',
             'gallery' => [
                 [1 => 'Whirlpool with blue lighting in Studio VIBE'],
                 [1 => 'Close-up of the whirlpool jets with neck pillow and blue light'],
@@ -129,7 +142,7 @@ return [
             ],
             'features' => [
                 ['Living room', 'XXL couch and 65″ TV'],
-                ['Whirlpool', 'large, with 65″ TV'],
+                ['Whirlpool', 'huge, for 6 people, with 65″ TV – not a bathtub, a real whirlpool'],
                 ['Bedroom', 'box-spring bed and 65″ TV'],
                 ['Kitchen', 'with hob (no oven)'],
                 ['Shower room & WC', ''],
@@ -150,20 +163,22 @@ return [
         'items' => [
             ['title' => 'Stay the night, relaxed', 'text' => 'No hourly slots and no time pressure. Enjoy your time together overnight until check-out the next morning.'],
             ['title' => 'Your private retreat', 'text' => 'No other guests, no hotel operations – the entire apartment is all yours.'],
-            ['title' => 'Room for up to 6 people', 'text' => 'Whether a romantic getaway for two, a girls’ night or a short trip with friends – there’s room here for your favourite people.'],
+            ['title' => 'Room for up to 8 people', 'text' => 'Whether a romantic getaway for two, a girls’ night or a short trip with friends – there’s room here for your favourite people.'],
             ['title' => 'Drinks to your taste', 'text' => 'Simply bring your favourite drinks. No drinks package and no extra costs.'],
-            ['title' => 'Your own whirlpool', 'text' => 'Enjoy soothing whirlpool water at approx. 37 °C. Freshly filled and hygienically treated for every stay.'],
+            ['title' => 'Your own whirlpool', 'text' => 'A huge whirlpool for 6 people – not a bathtub, but a real whirlpool. Soothing water at approx. 37 °C, freshly filled and hygienically treated for every stay.'],
             ['title' => 'Stylish details', 'text' => 'Lovingly chosen decorations and high-quality home accessories create a special atmosphere.'],
             ['title' => 'Decorate as you like', 'text' => 'Romantic roses, festive balloons or garlands – decorate the space just the way you like. We only ask you to keep decorations out of the whirlpool water.'],
             ['title' => 'Fully equipped kitchen', 'text' => 'Glasses, dishes and a coffee machine are ready for you. Coffee and tea are included.'],
             ['title' => 'Everything for a comfortable night', 'text' => 'Fresh towels and bed linen are ready for you. The regular final cleaning is also included in the price.'],
+            ['title' => 'Ambient lighting throughout the studio', 'text' => 'Individual LED lighting and 40 LED candles create a truly feel-good atmosphere.'],
             ['title' => 'Personal check-in', 'text' => 'Keys are handed over in person on site between 5 and 10 pm – including a short introduction.'],
-            ['title' => 'Right in Hamburg-Hohenfelde', 'text' => 'You’ll find us at Mühlendamm 47. Restaurants, cafés and more are within easy walking distance.'],
+            ['title' => 'Right in Hamburg – close to the Alster', 'text' => 'You’ll find us at Mühlendamm 47 in the Hohenfelde district. Restaurants, cafés, the “Lange Reihe” (a lively quarter) and the Outer Alster are within easy walking distance.'],
+            ['title' => 'Anonymous and discreet', 'text' => 'Separate entrance to each studio on the lower ground floor. Check-in without meeting in person on request. No exterior signage.'],
         ],
     ],
 
     'perks' => [
-        ['title' => 'Room for up to 6 people', 'text' => 'Whether a romantic getaway for two, a girls’ night or a short trip with friends – enjoy your time together here.'],
+        ['title' => 'Room for up to 8 people', 'text' => 'Whether a romantic getaway for two, a girls’ night or a short trip with friends – enjoy your time together here.'],
         ['title' => 'Drinks just the way you like them', 'text' => 'Simply bring your favourite drinks – no drinks package and no extra costs.'],
         ['title' => 'A whole night for you', 'text' => 'No hourly booking, no time pressure. Enjoy your stay at your own pace until check-out the next morning.'],
         ['title' => 'Attention to detail', 'text' => 'Carefully chosen decorations and high-quality brand accessories.'],
@@ -173,24 +188,21 @@ return [
     'steps' => [
         ['title' => 'Book online', 'text' => 'Choose your preferred date and studio in the calendar and fill in the form completely.'],
         ['title' => 'Pay', 'text' => 'After booking you’ll receive a confirmation and invoice by email. Cash payment is not possible.'],
-        ['title' => 'Tell us your arrival time', 'text' => 'Please send us your planned arrival time by text message one day before you arrive.'],
+        ['title' => 'Arrival time by WhatsApp', 'text' => 'Please send us your planned arrival time by WhatsApp one day before you arrive.'],
         ['title' => 'Arrive & enjoy', 'text' => 'A WhirlStudio staff member hands over the keys and shows you around on site.'],
     ],
 
     'faq' => [
-        'personen'    => ['q' => 'How many people can I book for?', 'a' => 'The studios can be booked for up to 6 people. The prices shown are for 2 people.'],
-        'fruehstueck' => ['q' => 'Is breakfast included?', 'a' => 'No. Breakfast is not included in the price and cannot be booked separately. There are restaurants and cafés within walking distance – your host will be happy to give you tips.'],
-        'ankunft'     => ['q' => 'How does arrival work?', 'a' => 'Check-in is from 5 to 10 pm, check-out by 10 am the following day. The arrival and departure day count as one day. Please send us your arrival time by text message one day in advance. If you are delayed on the day of arrival, please let us know as well. At check-in, all guests show their ID together. After that you get a short introduction and the key.'],
-        'zahlung'     => ['q' => 'How do I pay?', 'a' => 'After booking you will receive a booking confirmation and the invoice by email within 24 hours. The invoice must be paid promptly. Cash payments are not accepted.'],
+        'personen'    => ['q' => 'How many people?', 'a' => 'Up to 8 people. There are prices for 2 people and for up to 8 people.'],
+        'inklusive'   => ['q' => 'What is included in the price?', 'a' => 'Whirlpool, towels, bed linen, coffee, tea and the final cleaning. Incl. 7% VAT and Hamburg tourist tax.'],
+        'zahlung'     => ['q' => 'How do I pay?', 'a' => 'Confirmation and invoice arrive by email within 24 hours. Cash payment is not possible.'],
         'storno'      => ['q' => 'Can I cancel?', 'a' => 'Bookings cannot be cancelled free of charge (Terms and Conditions, § 4).'],
-        'inklusive'   => ['q' => 'What is included in the price?', 'a' => 'Use of the whirlpool, towels and bed linen, coffee and tea, and the regular final cleaning. Prices are for 2 people incl. 7% VAT and Hamburg tourist tax.'],
-        'getraenke'   => ['q' => 'Can we bring our own drinks?', 'a' => 'Yes. There is no drinks menu and no drinks package. Glasses, dishes and a coffee machine are provided.'],
-        'deko'        => ['q' => 'Can we decorate?', 'a' => 'Yes, feel free to decorate as you like. Please don’t put anything in the whirlpool water – that includes rose petals.'],
-        'reinigung'   => ['q' => 'What applies to the final cleaning?', 'a' => 'The regular final cleaning is included in the price. Please leave the kitchen and the whirlpool in particular in a tidy condition. For dirt beyond the normal level we charge €50 per hour of cleaning plus the costs of external service providers. Any resulting loss of rent is charged at 100%, plus the costs of accommodating the following guests elsewhere and all other costs. In addition, we charge a handling fee of €100. More in the Terms and Conditions.'],
-        'hygiene'     => ['q' => 'How clean is the whirlpool?', 'a' => 'For every new booking the whirlpool is thoroughly disinfected and refilled with fresh water. Please shower before use and don’t add anything like shampoo, bath additives or rose petals to the water.'],
-        'hunde'       => ['q' => 'Can we bring dogs?', 'a' => 'No. Dogs and other pets are not allowed.'],
-        'party'       => ['q' => 'Can we have visitors or throw a party?', 'a' => 'No. The studios are holiday apartments, not party venues. Only the guests named in the booking may enter the studios. Quiet hours must be observed. Violations result in an immediate ban from the premises.'],
-        'alter'       => ['q' => 'What is the minimum age to book?', 'a' => 'We welcome guests aged 18 and over.'],
+        'ankunft'     => ['q' => 'How does arrival work?', 'a' => 'Check-in 5–10 pm, check-out by 10 am. Send us your arrival time by WhatsApp one day in advance. On site, all guests show their ID, then you get the key and a short introduction – check-in without meeting in person is also possible on request.'],
+        'anfahrt'     => ['q' => 'How do we get there? Is there parking?', 'a' => 'U1 Lübecker Straße or U3 Uhlandstraße, each about 5 minutes on foot. There is no private parking, but there is paid public parking right on the street.'],
+        'mitbringen'  => ['q' => 'Can we bring drinks and decorations?', 'a' => 'Yes, both. No drinks package; glasses and dishes are provided. Just please don’t put anything in the whirlpool water – not even rose petals.'],
+        'party'       => ['q' => 'Can we celebrate?', 'a' => 'Yes, celebrating is expressly allowed – just please not loudly. Only the booked guests may enter the studio.'],
+        'fruehstueck' => ['q' => 'Is there breakfast?', 'a' => 'No. But restaurants, cafés and bakeries are within walking distance.'],
+        'regeln'      => ['q' => 'Age limit and pets?', 'a' => 'Guests aged 18 and over. Dogs and other pets are not allowed.'],
     ],
 
     'occasions' => [
@@ -199,7 +211,7 @@ return [
         'jahrestag'    => ['title' => 'Your anniversary with your own whirlpool', 'lead' => 'Togetherness and relaxation – right in the heart of Hamburg.'],
         'antrag'       => ['title' => 'A proposal you’ll never forget', 'lead' => 'A romantic hideaway with your own whirlpool – right in the heart of Hamburg.'],
         'auszeit'      => ['title' => 'A night just for the two of you', 'lead' => 'A spontaneous break from the kids with your own whirlpool – right in the heart of Hamburg.'],
-        'maedelsabend' => ['title' => 'Your girls’ night with your own whirlpool', 'lead' => 'Up to 6 people, a private spa just for you – right in the heart of Hamburg.'],
+        'maedelsabend' => ['title' => 'Your girls’ night with your own whirlpool', 'lead' => 'Up to 8 people, a private spa just for you – right in the heart of Hamburg.'],
     ],
 
     'closing' => [
@@ -235,7 +247,7 @@ return [
         'terms'         => 'Terms',
         'cookie_settings' => 'Cookie settings',
         'consent_title' => 'Fancy a cookie?',
-        'consent_text'  => 'With your consent we load the {pixel}, which helps us measure whether our ads on Instagram and Facebook work, and show {reels} (data is also transferred to the USA in both cases). You can withdraw your consent at any time under “Cookie settings”. More in the {privacy} · {imprint}.',
+        'consent_text'  => 'With your consent we load the {pixel} and {gtm}, which help us measure how our website is used and whether our ads work, and show {reels} (data is also transferred to the USA in each case). You can withdraw your consent at any time under “Cookie settings”. More in the {privacy} · {imprint}.',
         'consent_privacy' => 'privacy policy',
         'consent_needed' => 'Necessary only',
         'consent_all'   => 'Accept all',
@@ -263,15 +275,12 @@ return [
         'steps_title'   => 'It’s that easy',
         'steps_text'    => 'From booking to whirlpool',
         'faq_text'      => 'Good to know',
-        'faq_ask'       => 'Still have a question? Write to us:',
+        'faq_ask'       => 'Still have a question?',
         'faq_all'       => 'All questions',
         'faq_page_title' => 'Frequently asked questions – WhirlStudio Hamburg',
         'faq_page_h1'   => 'Frequently asked questions about WhirlStudio Hamburg',
         'faq_page_desc' => 'Prices, arrival, amenities and house rules: answers to the most common questions about our studios with a private whirlpool in Hamburg.',
         'faq_page_lead' => 'Prices, arrival, amenities and house rules at a glance.',
-        'faq_cat_prices' => 'Prices & booking',
-        'faq_cat_stay'  => 'Arrival & house rules',
-        'faq_cat_spa'   => 'Whirlpool & amenities',
         'more_ideas'    => 'You might also like',
         'preview_note'  => 'Preview: this page has not been published yet and is not indexed by search engines.',
         'aud_desc'      => '{lead} From {price} per night, check-in {checkin}.',
@@ -311,7 +320,7 @@ return [
         'cal_write'     => 'Write to us',
         'cal_loading'   => 'Loading calendar …',
         'cal_fail'      => 'The booking calendar could not be loaded – perhaps an ad blocker is blocking it.',
-        'prices_note'   => 'Prices {note}. Bookable for {capacity} – {extra}: {mail}. No breakfast.',
+        'prices_note'   => 'All prices {note}. Bookable for {capacity}. No breakfast. Questions? {wa} or {mail}',
         'review_meta'   => '{label} on {source} · {n} reviews{studio} · as of {date}',
         'loc_eyebrow'   => 'Getting here',
         'loc_title'     => 'Right in Hamburg-{district}',
@@ -335,6 +344,22 @@ return [
         'reviews_next'  => 'Next review',
         'translated'    => 'Translated from German',
         'price_range'   => 'from {price} per night',
+        // Ergänzt beim Zusammenführen 10.12.2026 (Stand 25.11.2026: WhatsApp, Gruppenpreis, Anfahrt, FAQ-Gruppen)
+        'from_night_group' => 'from {price} per night for up to {max} people',
+        'via_wa'        => 'Via WhatsApp',
+        'via_mail'      => 'Via email',
+        'wa_write'      => 'Message us on WhatsApp',
+        'email'         => 'Email',
+        'bookable_for'  => 'Bookable for {capacity}',
+        'usp3'          => 'close to the Alster',
+        'loc_transit'   => 'Underground',
+        'loc_parking'   => 'Parking',
+        'map_label'     => 'Map',
+        'alt_intro_pool' => 'Drag artist splashing water in the bubbling whirlpool, with heart balloons and candles behind',
+        'alt_intro_bed' => 'Bedroom with chandelier, a fireplace on the TV, candles and rose petals on the bed',
+        'faq_g_book'    => 'Booking & prices',
+        'faq_g_arrival' => 'Arrival & getting here',
+        'faq_g_studio'  => 'In the studio',
     ],
     // Gästebewertungen übersetzt (Nutzer 03.12.2026), Original deutsch in content.php. Reihenfolge wie dort.
     'guest_reviews' => [

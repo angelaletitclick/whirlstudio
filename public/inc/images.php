@@ -77,10 +77,7 @@ return [
   'gruppen-hero' => [[800,533,'gruppen-hero-800.webp'], [1400,933,'gruppen-hero-1400.webp'], [2200,1467,'gruppen-hero-2200.webp']],
   'gruppen-hero-m' => [[800,1333,'gruppen-hero-m-800.webp'], [1400,2333,'gruppen-hero-m-1400.webp']],
   'party-wohnzimmer' => [[800,533,'party-wohnzimmer-800.webp'], [1400,933,'party-wohnzimmer-1400.webp'], [2200,1467,'party-wohnzimmer-2200.webp']],
-  'paare-geburtstag' => [[800,533,'paare-geburtstag-800.webp'], [1400,933,'paare-geburtstag-1400.webp'], [2200,1467,'paare-geburtstag-2200.webp']],
-  'gruppen-whirlpool' => [[800,533,'gruppen-whirlpool-800.webp'], [1400,933,'gruppen-whirlpool-1400.webp'], [2200,1467,'gruppen-whirlpool-2200.webp']],
-  'paare-silhouette' =>[[800,533,'paare-silhouette-800.webp'], [1400,933,'paare-silhouette-1400.webp'], [2200,1467,'paare-silhouette-2200.webp']],
-  'romantik-pool' =>[[800,533,'romantik-pool-800.webp'], [1400,933,'romantik-pool-1400.webp'], [2200,1467,'romantik-pool-2200.webp']],
+  'romantik-pool' => [[800,533,'romantik-pool-800.webp'], [1400,933,'romantik-pool-1400.webp'], [2200,1467,'romantik-pool-2200.webp']],
   'romantik-hochkant' => [[800,1200,'romantik-hochkant-800.webp'], [1400,2100,'romantik-hochkant-1400.webp'], [2200,3300,'romantik-hochkant-2200.webp']],
   'rosenbett' => [[800,533,'rosenbett-800.webp'], [1400,933,'rosenbett-1400.webp'], [2200,1467,'rosenbett-2200.webp']],
   'pool-herz' => [[800,533,'pool-herz-800.webp'], [1400,933,'pool-herz-1400.webp'], [2200,1467,'pool-herz-2200.webp']],
@@ -108,4 +105,22 @@ return [
   'party-thron' => [[800,1422,'party-thron-800.webp'], [1400,2488,'party-thron-1400.webp']],
   'vibe-pool-kerze' => [[800,1200,'vibe-pool-kerze-800.webp'], [1400,2100,'vibe-pool-kerze-1400.webp']],
   'vibe-karte' => [[800,533,'vibe-karte-800.webp'], [1400,933,'vibe-karte-1400.webp'], [2200,1467,'vibe-karte-2200.webp']],
+  'studios-karte' => [[700,476,'studios-karte-700.webp'], [1000,680,'studios-karte-1000.webp']],
+  'paare-silhouette' => [[800,533,'paare-silhouette-800.webp'], [1400,933,'paare-silhouette-1400.webp'], [2200,1467,'paare-silhouette-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  'paare-geburtstag' => [[800,533,'paare-geburtstag-800.webp'], [1400,933,'paare-geburtstag-1400.webp'], [2200,1467,'paare-geburtstag-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  'gruppen-whirlpool' => [[800,533,'gruppen-whirlpool-800.webp'], [1400,933,'gruppen-whirlpool-1400.webp'], [2200,1467,'gruppen-whirlpool-2200.webp']], // von Artur auf den Server geladen, übernommen 25.11.2026
+  // Ersatz für die drei Bilder oben auf der Startseite (Kundenfeedback 24.11.2026 „3 Bilder hässlich“, Fotos vom Nutzer 25.11.2026)
+  'hero-drag' => [[800,533,'hero-drag-800.webp'], [1400,933,'hero-drag-1400.webp'], [2200,1467,'hero-drag-2200.webp']],
+  'hero-drag-m' => [[800,1333,'hero-drag-m-800.webp'], [1400,2333,'hero-drag-m-1400.webp']],
+  'intro-drag-pool' => [[800,1200,'intro-drag-pool-800.webp'], [1400,2100,'intro-drag-pool-1400.webp']],
+  'intro-schlafzimmer' => [[800,1000,'intro-schlafzimmer-800.webp'], [1400,1750,'intro-schlafzimmer-1400.webp']], // 4:5, mit Kissen (Nutzer 25.11.2026)
+  // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-drag)
+  'hero-kuss' => [[800,533,'hero-kuss-800.webp'], [1400,933,'hero-kuss-1400.webp'], [2200,1467,'hero-kuss-2200.webp']],
+  'hero-kuss-m' => [[800,1333,'hero-kuss-m-800.webp'], [1400,2333,'hero-kuss-m-1400.webp']],
+  // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-kuss)
+  'hero-funken' => [[800,533,'hero-funken-800.webp'], [1400,933,'hero-funken-1400.webp'], [2200,1466,'hero-funken-2200.webp']],
+  'hero-funken-m' => [[800,1333,'hero-funken-m-800.webp'], [1400,2333,'hero-funken-m-1400.webp']],
+  // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-funken)
+  'hero-sprudel' => [[800,533,'hero-sprudel-800.webp'], [1400,933,'hero-sprudel-1400.webp'], [2200,1467,'hero-sprudel-2200.webp']],
+  'hero-sprudel-m' => [[800,1333,'hero-sprudel-m-800.webp'], [1400,2333,'hero-sprudel-m-1400.webp']],
 ];
