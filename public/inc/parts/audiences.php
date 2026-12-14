@@ -8,7 +8,7 @@
       <h2 class="h2"><?= hl($au['title']) ?></h2>
       <p><?= e($au['lead']) ?></p>
       <ul class="chips" aria-label="<?= e(t('occasions_aria')) ?>">
-        <?php foreach ($au['occasions'] as $o): ?><li><?= e($o) ?></li><?php endforeach; ?>
+        <?php $occLinks = occasion_links($au['slug']); foreach ($au['occasions'] as $i => $o): ?><li><?php if (!empty($occLinks[$i])): ?><a href="<?= e($occLinks[$i]) ?>"><?= e($o) ?> <span aria-hidden="true">→</span></a><?php else: ?><?= e($o) ?><?php endif; ?></li><?php endforeach; ?>
       </ul>
       <div class="btns">
         <a class="btn btn--line" href="<?= e(url('/' . $au['slug'])) ?>"><?= e(t('more')) ?></a>

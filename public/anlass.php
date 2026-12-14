@@ -60,7 +60,7 @@ page_start([
 <p class="preview-note" role="status"><?= e(t('preview_note')) ?></p>
 <?php endif; ?>
 
-<section class="hero hero--studio hero--anlass">
+<section class="hero hero--studio hero--anlass<?= !empty($L['hero_dim']) ? ' hero--dim' : '' ?>">
   <div class="hero__bg"><?= img($L['hero'], $L['hero_alt'], '100vw', ['eager' => true, 'mobile' => $L['hero_m'] ?? null]) ?></div>
   <div class="wrap hero__in">
     <p class="eyebrow"><?= hl($L['eyebrow']) ?></p>

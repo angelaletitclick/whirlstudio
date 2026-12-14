@@ -123,4 +123,19 @@ return [
   // Titelbild Startseite seit 25.11.2026 (Foto vom Nutzer, ersetzt hero-funken)
   'hero-sprudel' => [[800,533,'hero-sprudel-800.webp'], [1400,933,'hero-sprudel-1400.webp'], [2200,1467,'hero-sprudel-2200.webp']],
   'hero-sprudel-m' => [[800,1333,'hero-sprudel-m-800.webp'], [1400,2333,'hero-sprudel-m-1400.webp']],
+  // Silhouetten-Motive für die Anlassseiten (vom Nutzer 14.12.2026)
+  'vibe-maedels-bett' => [[800,533,'vibe-maedels-bett-800.webp'], [1400,933,'vibe-maedels-bett-1400.webp'], [2200,1467,'vibe-maedels-bett-2200.webp']],
+  'pretty-geburtstag-gruppe' => [[800,533,'pretty-geburtstag-gruppe-800.webp'], [1400,933,'pretty-geburtstag-gruppe-1400.webp'], [2200,1467,'pretty-geburtstag-gruppe-2200.webp']],
+  'pretty-geburtstag-gruppe-m' => [[800,1333,'pretty-geburtstag-gruppe-m-800.webp'], [1400,2333,'pretty-geburtstag-gruppe-m-1400.webp']],
+  'vibe-antrag' => [[800,533,'vibe-antrag-800.webp'], [1400,933,'vibe-antrag-1400.webp'], [2200,1467,'vibe-antrag-2200.webp']],
+  'pretty-geschenk' => [[800,533,'pretty-geschenk-800.webp'], [1400,933,'pretty-geschenk-1400.webp'], [2200,1467,'pretty-geschenk-2200.webp']],
+  'pretty-geschenk-m' => [[800,1333,'pretty-geschenk-m-800.webp'], [1400,2333,'pretty-geschenk-m-1400.webp']],
+  'pretty-antrag' => [[800,533,'pretty-antrag-800.webp'], [1400,933,'pretty-antrag-1400.webp'], [2200,1467,'pretty-antrag-2200.webp']],
+  'vibe-paar-herz' => [[800,533,'vibe-paar-herz-800.webp'], [1400,933,'vibe-paar-herz-1400.webp'], [2200,1467,'vibe-paar-herz-2200.webp']],
+  'vibe-paar-herz-m' => [[800,1333,'vibe-paar-herz-m-800.webp'], [1400,2333,'vibe-paar-herz-m-1400.webp']],
+  'pretty-jga-tanz' => [[800,533,'pretty-jga-tanz-800.webp'], [1400,933,'pretty-jga-tanz-1400.webp'], [2200,1467,'pretty-jga-tanz-2200.webp']],
+  'pretty-jga-tanz-m' => [[800,1333,'pretty-jga-tanz-m-800.webp'], [1400,2333,'pretty-jga-tanz-m-1400.webp']],
+  'pretty-jga-sofa' => [[800,533,'pretty-jga-sofa-800.webp'], [1400,933,'pretty-jga-sofa-1400.webp'], [2200,1467,'pretty-jga-sofa-2200.webp']],
+  'pretty-jga-sofa-m' => [[800,1333,'pretty-jga-sofa-m-800.webp'], [1400,2333,'pretty-jga-sofa-m-1400.webp']],
+  'vibe-antrag-m' => [[800,1333,'vibe-antrag-m-800.webp'], [1400,2333,'vibe-antrag-m-1400.webp']],
 ];

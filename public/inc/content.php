@@ -445,12 +445,13 @@ return [
     // Andere Sprachen: Eintrag 'landings' => [slug => [nur Texte]] in inc/lang/<code>.php; fehlt er, gibt es die Seite nur auf Deutsch.
     // Felder:
     //   nav (Linktext Menü/Footer), menu (true = im Hauptmenü), audience (Querverweis von /paare bzw. /gruppen),
-    //   title, description (Suchergebnis), eyebrow, h1, lead, lead_short (Handy), hero, hero_m, hero_alt,
+    //   title, description (Suchergebnis), eyebrow, h1, lead, lead_short (Handy), hero, hero_m, hero_alt, hero_dim (stärker abdunkeln),
     //   intro (title, paras, images = [[Bild, Alt], [Bild, Alt]]: eigener Einleitungstext mit zwei Fotos),
     //   why (title, items = eigene Ideen [title, text]; ersatzweise first = Titel aus 'auszeit'; image, image_alt),
     //   dates (optional: Termine mit Preis statt der allgemeinen Preiskarten, gleiche Stelle; 'card' = Index in prices.cards),
     //   faq (Schlüssel), faq_extra, closing,
     //   closing_image/closing_alt (optional, sonst Titelbild).
+    //   chip (optional): deutscher Text einer Kapsel aus audiences[...]['occasions']; die Kapsel verlinkt dann auf diese Seite.
     // {price_group_pp} = Gruppenpreis unter der Woche geteilt durch capacity.max (aufgerundet).
     // Neue Seite = Block kopieren, eigene Texte (keine Merkmale-Liste), nur Fakten aus dieser Datei.
     'landings' => [
@@ -468,9 +469,10 @@ return [
             'h1'       => 'Valentinstag in Hamburg mit eigenem Whirlpool',
             'lead'     => 'Kein Tisch mit Zeitlimit, kein Spa im Stundentakt: Am Valentinstag gehört euch ein ganzes Apartment mit Whirlpool – vom Abend bis zum nächsten Morgen.',
             'lead_short' => 'Ein ganzes Apartment mit Whirlpool – vom Abend bis zum Morgen.',
-            'hero'     => 'paare-hero',
-            'hero_m'   => 'paare-hero-m',
-            'hero_alt' => 'Romantisch dekorierter Whirlpool mit Herzballons, Kerzen und Sekt',
+            'hero'     => 'vibe-paar-herz', // vorher paare-hero (gleiches Titelbild wie /paare)
+            'hero_m'   => 'vibe-paar-herz-m',
+            'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
+            'hero_alt' => 'Pärchen-Silhouette formt auf dem Bett mit Rosenblättern ein Herz mit den Händen, daneben eine Pralinenschachtel – im Studio VIBE mit Kronleuchter und Kaminfeuer',
             'intro' => [
                 'title' => 'Mehr als ein Abendessen zu zweit',
                 'paras' => [
@@ -566,6 +568,7 @@ return [
         // TODO Kunde: Texte freigeben. Ziel laut Fahrplan: JGA bis Ende Januar, Antrag und Geburtstag im Februar 2027.
         'junggesellinnenabschied-hamburg' => [
             'live'     => false,
+            'chip'     => 'Junggesellinnenabschied', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['gruppen'],
             'nav'      => 'Junggesellinnenabschied',
@@ -575,9 +578,10 @@ return [
             'h1'       => 'Junggesellinnenabschied in Hamburg mit eigenem Whirlpool',
             'lead'     => 'Die Braut, ihre Mädels und ein ganzes Apartment nur für euch: riesiger Whirlpool, XXL-Couch und Platz für bis zu 8 – vom Abend bis zum nächsten Morgen.',
             'lead_short' => 'Ein ganzes Apartment mit Whirlpool – für bis zu 8 Personen.',
-            'hero'     => 'hero-party',
-            'hero_m'   => 'hero-party-m',
-            'hero_alt' => 'Party im beleuchteten Whirlpool mit Ballons und Kerzen',
+            'hero'     => 'pretty-jga-tanz', // vorher hero-party
+            'hero_m'   => 'pretty-jga-tanz-m',
+            'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
+            'hero_alt' => 'Silhouetten: Braut mit Schleier und drei Freundinnen tanzen im Konfetti vor dem Whirlpool, umgeben von Ballons – im Studio PRETTY',
             'intro' => [
                 'title' => 'Der JGA, über den alle noch lange reden',
                 'paras' => [
@@ -585,8 +589,8 @@ return [
                     'Feiern ist ausdrücklich erlaubt, nur bitte nicht laut. Getränke, Snacks und Deko bringt ihr selbst mit, ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
                 ],
                 'images' => [
-                    ['party-thron', 'Partygast im Glitzer-Outfit auf einem Thron-Sessel in pinkem Licht'],
-                    ['party-wohnzimmer', 'Wohnzimmer mit XXL-Couch, Kerzen und Ballons an der Decke'],
+                    ['pretty-jga-sofa', 'Silhouetten: Braut mit Schleier und Freundinnen stoßen auf der Couch mit Sekt an – Wohnzimmer im Studio PRETTY mit Ballons und Kerzen'],
+                    ['vibe-maedels-bett', 'Silhouetten: vier Freundinnen mit Sekt und Kissen auf dem großen Bett im Studio VIBE, unter dem Kronleuchter'],
                 ],
             ],
             'why' => [
@@ -608,13 +612,14 @@ return [
                 ['q' => 'Passen alle in den Whirlpool?', 'a' => 'Der Whirlpool ist für 6 Personen gemacht. Seid ihr zu acht, wechselt ihr euch einfach ab.'],
             ],
             'closing' => 'Feiert die Braut mit eigenem Whirlpool',
-            'closing_image' => 'maedelsabend',
-            'closing_alt' => 'Wohnzimmer mit Ballons, Kerzen und Sekt – vier Frauen-Silhouetten feiern auf der Couch',
+            'closing_image' => 'party-wohnzimmer', // vorher maedelsabend (fast gleiches Motiv wie pretty-jga-sofa)
+            'closing_alt' => 'Wohnzimmer mit XXL-Couch, Kerzen und Ballons an der Decke',
         ],
 
         // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
         'heiratsantrag-hamburg' => [
             'live'     => false,
+            'chip'     => 'Antrag', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['paare'],
             'nav'      => 'Heiratsantrag',
@@ -624,8 +629,10 @@ return [
             'h1'       => 'Heiratsantrag in Hamburg – ganz ohne Publikum',
             'lead'     => 'Kein Restaurant, in dem alle zuschauen: Macht euren Antrag dort, wo nur ihr zwei seid – bei Kerzenlicht, mit eigenem Whirlpool und der ganzen Nacht für euch.',
             'lead_short' => 'Euer Antrag bei Kerzenlicht – mit Whirlpool, ganz ohne Publikum.',
-            'hero'     => 'romantik-pool',
-            'hero_alt' => 'Whirlpool mit Erdbeeren, Sekt, Kerzen und Herzballon',
+            'hero'     => 'pretty-antrag', // vorher romantik-pool
+            'hero_m'   => 'vibe-antrag-m', // Hochformat aus dem VIBE-Motiv, beim PRETTY-Motiv passen nicht beide Figuren hinein
+            'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
+            'hero_alt' => 'Silhouetten: Er kniet mit Ring vor ihr, sie hält überrascht die Hände vors Gesicht – im Wohnzimmer mit Ballons und Kerzen',
             'intro' => [
                 'title' => 'Der Moment gehört nur euch',
                 'paras' => [
@@ -661,6 +668,7 @@ return [
         // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
         'geburtstag-hamburg' => [
             'live'     => false,
+            'chip'     => 'Geburtstag', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['paare', 'gruppen'],
             'nav'      => 'Geburtstag',
@@ -670,8 +678,10 @@ return [
             'h1'       => 'Geburtstag feiern in Hamburg – mit eigenem Whirlpool',
             'lead'     => 'Zu zweit als Überraschung oder mit euren Liebsten: ein ganzes Apartment mit Whirlpool, eure Torte, eure Deko – und die ganze Nacht zum Feiern.',
             'lead_short' => 'Zu zweit oder mit bis zu 8 – ein ganzes Apartment mit Whirlpool.',
-            'hero'     => 'paare-geburtstag',
-            'hero_alt' => 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen',
+            'hero'     => 'pretty-geburtstag-gruppe', // vorher paare-geburtstag (jetzt in der Einleitung)
+            'hero_m'   => 'pretty-geburtstag-gruppe-m',
+            'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
+            'hero_alt' => 'Silhouetten: vier Freunde feiern mit Torte und Sekt vor dem Whirlpool, umgeben von Ballons und Kerzen – im Studio PRETTY',
             'intro' => [
                 'title' => 'Ein Geschenk, das man nicht einpacken kann',
                 'paras' => [
@@ -679,8 +689,8 @@ return [
                     'Ob romantisch zu zweit oder als Party mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
                 ],
                 'images' => [
-                    ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'],
-                    ['pretty-wohnzimmer-party', 'Wohnzimmer mit Couch, Kerzen und Ballons an der Decke im Studio PRETTY'],
+                    ['pretty-geschenk', 'Silhouetten: Er überreicht ihr auf der Couch ein Geschenk, sie freut sich – Wohnzimmer im Studio PRETTY mit Ballons und Kerzen'],
+                    ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'],
                 ],
             ],
             'why' => [
@@ -785,6 +795,9 @@ return [
         'faq_page_desc' => 'Preise, Ankunft, Ausstattung und Hausregeln: Antworten auf die häufigsten Fragen zu den Studios mit eigenem Whirlpool in Hamburg.',
         'faq_page_lead' => 'Preise, Ankunft, Ausstattung und Hausregeln auf einen Blick.',
         'more_ideas'    => 'Passend dazu',
+        'occ_title'     => 'Eure Anlässe',
+        'occ_text'      => 'Ideen und Tipps für euren besonderen Tag – mit allem, was ihr dafür wissen müsst.',
+        'occ_more'      => 'Mehr erfahren',
         'preview_note'  => 'Vorschau: Diese Seite ist noch nicht veröffentlicht und wird von Suchmaschinen nicht erfasst.',
         // Zielgruppen
         'aud_desc'      => '{lead} Ab {price} pro Nacht, Check-in {checkin}.',

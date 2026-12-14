@@ -51,7 +51,7 @@ page_start([
 <section class="sec" id="warum">
   <div class="wrap">
     <?php part('why', [
-        'title' => t('why_title'), 'occasions' => $au['occasions'], 'items' => $items,
+        'title' => t('why_title'), 'occasions' => $au['occasions'], 'occasion_links' => occasion_links($slug), 'items' => $items,
         'image' => $au['why_image'] ?? $au['image'], 'image_alt' => $au['why_image_alt'] ?? $au['image_alt'],
     ]); ?>
   </div>

@@ -56,6 +56,8 @@ page_start([
   </div>
 </section>
 
+<?php part('occasion-cards'); /* „Eure Anlässe“: erscheint, sobald eine Anlassseite live ist */ ?>
+
 <?php part('guest-reviews', ['slider' => true]); /* erscheint, sobald $C['guest_reviews'] gefüllt ist */ ?>
 
 <?php $GLOBALS['switch_groups'][] = 'liste';

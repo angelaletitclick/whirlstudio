@@ -166,6 +166,19 @@ function landing_links(?string $audience = null, bool $menuOnly = false): array
     return $out;
 }
 
+/** Anlass-Kapseln einer Zielgruppe, zu denen eine freigegebene Anlassseite gehört: [Index in occasions => URL].
+ *  Zuordnung über 'chip' in landings (deutscher Kapseltext, Reihenfolge der Kapseln ist in allen Sprachen gleich). */
+function occasion_links(string $audience): array
+{
+    global $C_DE;
+    $out = [];
+    foreach (landing_links($audience) as $slug => $L) {
+        $i = array_search($C_DE['landings'][$slug]['chip'] ?? null, $C_DE['audiences'][$audience]['occasions'] ?? [], true);
+        if ($i !== false) $out[$i] = url('/' . $slug);
+    }
+    return $out;
+}
+
 /** Raumname (Bildunterschriften) übersetzen; Deutsch ist der Schlüssel. */
 function room(string $de): string
 {

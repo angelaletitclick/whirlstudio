@@ -1,14 +1,15 @@
 <?php
 /** „Warum WhirlStudio“ als EIN Abschnitt (Nutzer 18.11.2026, ersetzt Kacheln + Fakten-Liste auf /paare und /gruppen).
  *  Links: Überschrift, Anlässe als Kapseln, mitlaufendes Foto. Rechts: alle Punkte einheitlich mit farbiger Nummer.
- *  $items = [['title','text'], ...] (Reihenfolge = Wichtigkeit), $title, $occasions = [..], $image, $image_alt */
+ *  $items = [['title','text'], ...] (Reihenfolge = Wichtigkeit), $title, $occasions = [..], $image, $image_alt
+ *  $occasion_links = [Index in $occasions => URL]: diese Kapseln werden Links (Anlassseite ist live). */
 ?>
 <div class="why">
   <div class="why__side">
     <div class="why__head">
       <h2 class="h2"><?= hl($title) ?></h2>
       <?php if (!empty($occasions)): ?>
-      <ul class="chips"><?php foreach ($occasions as $o): ?><li><?= e($o) ?></li><?php endforeach; ?></ul>
+      <ul class="chips"><?php foreach ($occasions as $i => $o): ?><li><?php if (!empty($occasion_links[$i])): ?><a href="<?= e($occasion_links[$i]) ?>"><?= e($o) ?> <span aria-hidden="true">→</span></a><?php else: ?><?= e($o) ?><?php endif; ?></li><?php endforeach; ?></ul>
       <?php endif; ?>
     </div>
     <?php if (!empty($image)): ?>

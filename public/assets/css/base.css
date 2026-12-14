@@ -269,6 +269,8 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .chips li:nth-child(4n+2) { color: var(--c2); }
 .chips li:nth-child(4n+3) { color: #b5541f; }
 .chips li:nth-child(4n+4) { color: #6a43c7; }
+.chips a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.chips a:hover { text-decoration-thickness: 2px; }
 
 /* ---------- Studio-Karten ---------- */
 .cards { display: grid; gap: clamp(20px, 3vw, 36px); grid-template-columns: 1fr; }
@@ -282,6 +284,11 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .card__t { font-size: var(--fs-1); letter-spacing: .03em; }
 .card__tag { margin: .2em 0 1em; }
 .card .link { color: #fff; }
+/* Anlass-Karten (Startseite): so viele nebeneinander wie passen, niedriger als die Studio-Karten */
+@media (min-width: 760px) { .cards--occ { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); } }
+.cards--occ .card__img img { aspect-ratio: 4 / 5; }
+.cards--occ .card__t { font-size: var(--fs-3); hyphens: auto; }
+.cards--occ .card::after { background: linear-gradient(180deg, transparent 30%, rgba(30,8,26,.92)); }
 /* Querverweis auf der Studio-Seite: randlos, volle Breite */
 .other { line-height: 0; }
 .other .cards--one { display: block; }
@@ -740,6 +747,12 @@ mark.hl::after { content: ''; position: absolute; z-index: -1; left: -.08em; rig
     radial-gradient(ellipse 55% 32% at 50% 68%, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 100%),
     radial-gradient(ellipse 75% 65% at 50% 40%, rgba(0,0,0,0) 35%, rgba(0,0,0,.45) 100%),
     linear-gradient(0deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.38) 30%, rgba(0,0,0,.24) 52%, rgba(0,0,0,.06) 72%, rgba(0,0,0,.22) 100%);
+}
+/* Titelbilder mit weißen Silhouetten (Anlassseiten, 'hero_dim' => true): dunkler, damit die weiße Schrift lesbar bleibt */
+.hero--dim .hero__bg::after {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 40%, rgba(0,0,0,.2) 35%, rgba(0,0,0,.55) 100%),
+    linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.45) 40%, rgba(0,0,0,.35) 75%, rgba(0,0,0,.4) 100%);
 }
 
 /* =========================================================
