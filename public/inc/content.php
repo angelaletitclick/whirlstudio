@@ -477,7 +477,7 @@ return [
                 'title' => 'Mehr als ein Abendessen zu zweit',
                 'paras' => [
                     'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Ihr checkt am Abend ein, und ab dann gehört das Apartment nur euch: über 100 qm, ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab.',
-                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Und am nächsten Morgen müsst ihr nirgends hin – Check-out ist {checkout}.',
+                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Und am nächsten Morgen müsst ihr nirgends hin – ausgecheckt wird {checkout}.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-kerzen', 'Schlafzimmer mit Kronleuchter, Kerzen und Rosenblättern auf dem Bett'],
@@ -488,11 +488,11 @@ return [
                 'title' => 'Ideen für euren Valentinstag',
                 'items' => [
                     ['title' => 'Candle-Light-Dinner, selbst gekocht', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter, dazu eine Küche mit Herd und Ofen (im VIBE mit Herd). Kocht zusammen euer Lieblingsessen – Gläser und Geschirr sind da.'],
-                    ['title' => 'Erst essen gehen, dann abtauchen', 'text' => 'Lieber bekochen lassen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in ist {checkin} – danach wartet der Whirlpool auf euch.'],
+                    ['title' => 'Erst essen gehen, dann abtauchen', 'text' => 'Lieber bekochen lassen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in: {checkin} – danach wartet der Whirlpool auf euch.'],
                     ['title' => 'Dekoriert für euch zwei', 'text' => 'Herzballons, Kerzen, Rosen auf dem Bett, eine Girlande mit euren Fotos: Bringt mit, was zu euch passt. Nur ins Whirlpool-Wasser kommt nichts, auch keine Rosenblätter.'],
                     ['title' => 'Euer Sekt, eure Pralinen', 'text' => 'Bringt euren Lieblingssekt, Zutaten für Cocktails oder Erdbeeren einfach mit. Es gibt keine Getränkekarte und keine Pauschale.'],
                     ['title' => 'Kaminfeuer am Whirlpool', 'text' => 'Direkt am Whirlpool hängt ein großer TV (im PRETTY 75″, im VIBE 65″). Lasst ein Kaminfeuer laufen, stellt die LED-Beleuchtung auf eure Farbe und schaltet die 40 LED-Kerzen an.'],
-                    ['title' => 'Ausschlafen, dann Frühstück um die Ecke', 'text' => 'Check-out ist {checkout}. Frühstück gibt es bei uns nicht, dafür Cafés in der Nähe – euer Gästebetreuer verrät euch gern seine Tipps.'],
+                    ['title' => 'Ausschlafen, dann Frühstück um die Ecke', 'text' => 'Ausgecheckt wird {checkout}. Frühstück gibt es bei uns nicht, dafür Cafés in der Nähe – euer Gästebetreuer verrät euch gern seine Tipps.'],
                 ],
                 'image' => 'paare-silhouette',
                 'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
@@ -504,7 +504,7 @@ return [
                     ['tag' => 'Valentinsnacht', 'when' => 'Sonntag, 14.02. → Montag, 15.02.2027', 'card' => 0],
                     ['tag' => 'Valentinswochenende', 'when' => 'Freitag, 12.02. → Sonntag, 14.02.2027', 'card' => 1],
                 ],
-                'note'  => 'Am Wochenende sind mindestens 2 Nächte buchbar. Ob euer Termin noch frei ist, seht ihr im Kalender.',
+                'note'  => 'Am Wochenende bucht ihr mindestens 2 Nächte. Ob euer Termin noch frei ist, seht ihr im Kalender.',
             ],
             'faq' => ['mitbringen', 'inklusive', 'ankunft', 'storno'],
             'faq_extra' => [
@@ -637,7 +637,7 @@ return [
                 'title' => 'Der Moment gehört nur euch',
                 'paras' => [
                     'Ein Antrag im vollen Restaurant? Für manche ein Traum, für viele ein Albtraum. Im WhirlStudio seid ihr ganz unter euch: ein ganzes Apartment, keine anderen Gäste und niemand, der im falschen Moment um die Ecke kommt.',
-                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja bleibt ihr einfach da: mit Sekt im Whirlpool und am nächsten Morgen ohne Eile, Check-out ist {checkout}.',
+                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja bleibt ihr einfach da: mit Sekt im Whirlpool und am nächsten Morgen ohne Eile, denn ausgecheckt wird {checkout}.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-deko', 'Schlafzimmer mit Kronleuchter, Rosenblättern und Kamin-Bild auf dem TV'],
@@ -698,10 +698,10 @@ return [
                 'items' => [
                     ['title' => 'Torte um Mitternacht', 'text' => 'Bringt die Torte mit, versteckt sie in der Küche und zündet um Punkt 0 Uhr die Kerzen an. Teller, Gläser und Kaffeemaschine sind da.'],
                     ['title' => 'Das Studio in Geburtstagsfarben', 'text' => 'Zahlenballons, Girlanden, Luftschlangen: Dekoriert, wie es dem Geburtstagskind gefällt. Nur ins Whirlpool-Wasser kommt nichts.'],
-                    ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Boxspringbett und Check-out erst {checkout}.'],
+                    ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Boxspringbett und ein entspannter Morgen, ausgecheckt wird {checkout}.'],
                     ['title' => 'Mit Freunden: Party im Private Spa', 'text' => 'Bis zu 8 Personen, 6 davon gleichzeitig im Whirlpool. Getränke und Snacks bringt ihr selbst mit, ohne Pauschale.'],
                     ['title' => 'Geburtstagsessen selbst gemacht', 'text' => 'Im PRETTY wartet ein großer Esstisch mit Kronleuchter, dazu Herd und Ofen. Im VIBE gibt es eine Küche mit Herd und Bartisch.'],
-                    ['title' => 'Am Morgen danach', 'text' => 'Bäcker und Cafés sind zu Fuß erreichbar – für einen Geburtstag, der länger dauert als einen Abend.'],
+                    ['title' => 'Am Morgen danach', 'text' => 'Bäcker und Cafés sind zu Fuß erreichbar – für einen Geburtstag, der länger dauert als ein Abend.'],
                 ],
                 'image' => 'vibe-pool-tisch',
                 'image_alt' => 'Whirlpool mit Erdbeeren, Sekt, Kerzen und Herzballon im Studio VIBE',
