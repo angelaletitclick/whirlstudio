@@ -478,8 +478,8 @@ return [
             'intro' => [
                 'title' => 'Mehr als ein Abendessen zu zweit',
                 'paras' => [
-                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Diesmal gehört euch ein ganzes Apartment: über 100 m², ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab, niemand wartet auf euren Tisch.',
-                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Erst ins warme Wasser, dann aufs Sofa, später wieder zurück – und am Morgen wacht ihr nebeneinander auf, statt euch nachts ein Taxi nach Hause zu suchen.',
+                    'Rosen, ein schönes Abendessen und danach nach Hause? Macht euren Valentinstag dieses Jahr zu etwas Besonderem. Im WhirlStudio in Hamburg gehört euch ein ganzes Apartment mit über 100 m², einem großen Whirlpool mit rund 37 °C, stimmungsvollem Ambiente-Licht und einem gemütlichen Boxspringbett.',
+                    'Gestaltet euren Abend ganz nach euren Vorstellungen: mit euren Lieblingsgetränken, romantischer Deko und eurer eigenen Playlist. Genießt das warme Wasser, kuschelt euch aufs Sofa und lasst den Abend ohne Zeitdruck ausklingen. Und das Schönste daran? Am nächsten Morgen wacht ihr noch immer mitten in eurer kleinen Auszeit auf.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-kerzen', 'Schlafzimmer mit Kronleuchter, Kerzen und Rosenblättern auf dem Bett'],
@@ -536,8 +536,8 @@ return [
             'intro' => [
                 'title' => 'Warum nur zwei Stunden?',
                 'paras' => [
-                    'Ein Private Spa bucht man meist für ein paar Stunden. Kaum ist man warm geworden, schaut man schon auf die Uhr. Bei uns bucht ihr eine ganze Nacht – und der Whirlpool ist nur ein Teil davon.',
-                    'Ab dem Abend habt ihr über 100 m² für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
+                    'Kaum habt ihr richtig abgeschaltet, ist die gebuchte Spa-Zeit schon wieder vorbei. Im WhirlStudio ist das anders: Hier genießt ihr euer Private Spa in Hamburg eine ganze Nacht lang, ganz privat und ohne andere Gäste.',
+                    'Auf über 100 m² erwartet euch ein großer, angenehm warmer Whirlpool, ein Wohnzimmer mit XXL-Couch, eine eigene Küche, ein Duschbad und ein separates Schlafzimmer mit Boxspringbett. Ob ihr den ganzen Abend im Wasser verbringt, gemeinsam einen Film schaut oder einfach die Ruhe genießt, entscheidet allein ihr. Kein Zeitdruck, kein festes Programm, nur eure persönliche Auszeit.',
                 ],
                 'images' => [
                     ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'], // vorher ws-10 (Düsen-Nahaufnahme, Nutzer 10.12.2026: sieht nicht gut aus)
@@ -587,8 +587,8 @@ return [
             'intro' => [
                 'title' => 'Der JGA, über den alle noch lange reden',
                 'paras' => [
-                    'Kein überfüllter Club, keine Bar, in der ihr euer eigenes Wort nicht versteht. Beim JGA im WhirlStudio habt ihr über 100 m² nur für euch: einen riesigen Whirlpool, in dem 6 von euch gleichzeitig Platz haben, eine XXL-Couch, große TVs und eine eigene Küche.',
-                    'Hier wird gefeiert, gelacht und auf die Braut angestoßen. Getränke, Snacks und Deko bringt ihr selbst mit, ganz ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
+                    'Die besten Erinnerungen entstehen gemeinsam. Feiert euren Junggesellinnenabschied in Hamburg in einem privaten Apartment mit über 100 m², einem riesigen Whirlpool für bis zu sechs Personen gleichzeitig, einer XXL-Couch und stimmungsvoller Beleuchtung.',
+                    'Dreht eure Lieblingsmusik auf, stoßt auf die Braut an und genießt einen Abend ganz unter euch. Getränke, Snacks und Deko bringt ihr einfach selbst mit und gestaltet euren JGA so, wie er zu euch passt. Und wenn euch später noch nach einem Abstecher ins Hamburger Nachtleben ist, erreicht ihr die Lange Reihe und die Außenalster bequem zu Fuß.',
                 ],
                 'images' => [
                     ['pretty-jga-sofa', 'Silhouetten: Braut mit Schleier und Freundinnen stoßen auf der Couch mit Sekt an – Wohnzimmer im Studio PRETTY mit Ballons und Kerzen'],
@@ -638,8 +638,8 @@ return [
             'intro' => [
                 'title' => 'Der Moment gehört nur euch',
                 'paras' => [
-                    'Ein Antrag im vollen Restaurant? Für manche ein Traum, für viele ein Albtraum. Im WhirlStudio seid ihr ganz unter euch: ein ganzes Apartment, keine anderen Gäste und niemand, der im falschen Moment um die Ecke kommt.',
-                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja ist der Abend noch lange nicht vorbei: Ihr stoßt im Whirlpool an, malt euch eure Zukunft aus und wacht am nächsten Morgen zum ersten Mal als Verlobte auf.',
+                    'Es gibt Momente im Leben, die man nie vergisst. Euer Heiratsantrag sollte einer davon sein. Im WhirlStudio in Hamburg erwartet euch ein ganzes Apartment, in dem ihr diesen besonderen Augenblick ungestört und in romantischer Atmosphäre erleben könnt.',
+                    'Rosen, stimmungsvolles Licht, eure gemeinsame Lieblingsmusik und natürlich der Ring: Gestaltet den Moment genau so, wie ihr ihn euch vorstellt. Und nach dem Ja beginnt der schönste Teil des Abends. Stoßt gemeinsam im warmen Whirlpool an, träumt von eurer Zukunft und wacht am nächsten Morgen zum ersten Mal als Verlobte auf.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-deko', 'Schlafzimmer mit Kronleuchter, Rosenblättern und Kamin-Bild auf dem TV'],
@@ -685,10 +685,10 @@ return [
             'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
             'hero_alt' => 'Silhouetten: vier Freunde feiern mit Torte und Sekt vor dem Whirlpool, umgeben von Ballons und Kerzen – im Studio PRETTY',
             'intro' => [
-                'title' => 'Ein Geschenk, das man nicht einpacken kann',
+                'title' => 'Ein Geburtstag, der in Erinnerung bleibt',
                 'paras' => [
-                    'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 m², einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
-                    'Ob romantisch zu zweit oder als Feier mit Freunden – buchbar ist das Studio für {capacity}. Hier wird gefeiert, angestoßen und gelacht, bis das Geburtstagskind glücklich ins Boxspringbett fällt.',
+                    'Warum nicht einmal ganz anders feiern? Ob als Überraschung für euren Lieblingsmenschen oder als gemeinsamer Abend mit Freunden: Im WhirlStudio in Hamburg wird aus einem Geburtstag ein besonderes Erlebnis.',
+                    'Auf über 100 m² erwarten euch ein riesiger Whirlpool, eine gemütliche XXL-Couch, stimmungsvolles Ambiente-Licht und ausreichend Platz für bis zu acht Personen. Bringt eure Lieblingsgetränke, Snacks und Geburtstagsdeko mit, legt eure Musik auf und feiert ganz nach euren Vorstellungen. Das schönste Geschenk sind schließlich die Erinnerungen, die ihr gemeinsam schafft.',
                 ],
                 'images' => [
                     ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'], // großes Bild (Nutzer 14.12.2026: getauscht)
@@ -734,8 +734,8 @@ return [
             'intro' => [
                 'title' => 'Zeit zu zweit, ganz ohne Alltag',
                 'paras' => [
-                    'Arbeit, Termine, Wäscheberg – im Alltag kommt die Zweisamkeit oft zu kurz. Euer Jahrestag ist der perfekte Anlass, das zu ändern: Eine Nacht lang gehört euch ein ganzes Apartment mit über 100 m², einem großen Whirlpool mit rund 37 °C, Ambiente-Licht und einem Boxspringbett.',
-                    'Die ganze Nacht gehört euch – für lange Gespräche, Erinnerungen an eure schönsten Momente und Pläne für die nächsten gemeinsamen Jahre. Ganz ohne Blick auf die Uhr.',
+                    'Zwischen Arbeit, Terminen und alltäglichen Verpflichtungen bleibt oft zu wenig Zeit füreinander. Euer Jahrestag ist die perfekte Gelegenheit, den Alltag hinter euch zu lassen und euch wieder ganz aufeinander zu konzentrieren.',
+                    'Im WhirlStudio in Hamburg gehört euch für eine Nacht ein ganzes Apartment mit warmem Whirlpool, stimmungsvollem Ambiente-Licht und einem gemütlichen Boxspringbett. Erinnert euch an eure ersten gemeinsamen Momente, stoßt auf das an, was ihr zusammen erlebt habt, und schmiedet neue Pläne. Ein Abend nur für euch und eure gemeinsame Geschichte.',
                 ],
                 'images' => [
                     ['pretty-esszimmer', 'Esszimmer mit weißen Stühlen, Kronleuchter und Spiegeln'],

@@ -391,8 +391,8 @@ return [
             'intro' => [
                 'title' => 'İki kişilik bir akşam yemeğinden fazlası',
                 'paras' => [
-                    'Güller, restoran, hesap – ve saat on birde akşam bitti mi? Bu yıl değil. Bu kez bütün bir daire sizin: 100 m²’yi aşan alan, yaklaşık 37 °C’lik büyük bir jakuzi, kendi mutfağınız ve bir boxspring yatak. Kimse kapıyı çalmıyor, kimse masayı toplamıyor, kimse masanızı beklemiyor.',
-                    'Akşamın nasıl geçeceğine siz karar veriyorsunuz: kendi süsleriniz, kendi içecekleriniz ve kendi temponuzla. Önce sıcak suya, sonra kanepeye, sonra yeniden suya – ve gece eve taksi aramak yerine sabah yan yana uyanıyorsunuz.',
+                    'Güller, güzel bir akşam yemeği ve ardından eve dönüş mü? Bu yıl Sevgililer Günü’nüzü özel bir şeye dönüştürün. Hamburg’daki WhirlStudio’da 100 m²’yi aşan, yaklaşık 37 °C’lik büyük bir jakuzisi, atmosferik ambiyans ışığı ve rahat bir boxspring yatağı olan bütün bir daire sizin.',
+                    'Akşamınızı tamamen hayal ettiğiniz gibi tasarlayın: en sevdiğiniz içecekler, romantik süsler ve kendi çalma listenizle. Sıcak suyun keyfini çıkarın, kanepede birbirinize sokulun ve akşamı zaman baskısı olmadan sonlandırın. Peki en güzeli ne? Ertesi sabah hâlâ küçük kaçamağınızın tam ortasında uyanıyorsunuz.',
                 ],
                 'images' => [
                     [1 => 'Avizeli, mumlu ve yatağında gül yaprakları olan yatak odası'],
@@ -439,8 +439,8 @@ return [
             'intro' => [
                 'title' => 'Neden sadece iki saat?',
                 'paras' => [
-                    'Özel spa genellikle birkaç saatliğine ayırtılır. Daha yeni ısınmışken saate bakmaya başlarsınız. Bizde bütün bir gece ayırtıyorsunuz – ve jakuzi bunun sadece bir parçası.',
-                    'Akşamdan itibaren 100 m²’yi aşan alan sizin: jakuzi, XXL koltuklu oturma odası, mutfak, duşlu banyo ve boxspring yataklı bir yatak odası. Suya gir, kanepeye uzan, yeniden suya. Yorulduğunuzda yatak sadece birkaç adım ötede.',
+                    'Tam kafanızı dinlemeye başlamışken rezerve ettiğiniz spa süresi bitiveriyor. WhirlStudio’da durum farklı: Burada Hamburg’daki özel spanızın bütün bir gece boyunca, tamamen baş başa ve başka misafir olmadan tadını çıkarıyorsunuz.',
+                    '100 m²’yi aşan alanda sizi büyük, hoş sıcaklıkta bir jakuzi, XXL koltuklu bir oturma odası, kendi mutfağınız, duşlu bir banyo ve boxspring yataklı ayrı bir yatak odası bekliyor. Bütün akşamı suda mı geçireceksiniz, birlikte film mi izleyeceksiniz yoksa sadece huzurun mu tadını çıkaracaksınız, buna yalnızca siz karar veriyorsunuz. Zaman baskısı yok, sabit program yok, sadece size ait bir mola.',
                 ],
                 'images' => [
                     [1 => 'VIBE stüdyosunda mumlu, kalp balonlu ve TV’de şömine ateşi olan ışıklı jakuzi'],
@@ -478,8 +478,8 @@ return [
             'intro' => [
                 'title' => 'Herkesin uzun süre konuşacağı bekârlığa veda',
                 'paras' => [
-                    'Kalabalık kulüp yok, kendi sesinizi duyamadığınız bar yok. WhirlStudio’da bekârlığa veda partisinde 100 m²’nin üzerinde alan sadece sizin: 6 kişinin aynı anda sığdığı dev bir jakuzi, XXL koltuk, büyük TV’ler ve kendi mutfağınız.',
-                    'Burada kutlanır, gülünür ve gelin için kadeh kaldırılır. İçecekleri, atıştırmalıkları ve süsleri kendiniz getiriyorsunuz, hiçbir paket olmadan. Sonradan dışarı çıkmak isteyenler için: Lange Reihe ve Dış Alster yürüme mesafesinde.',
+                    'En güzel anılar birlikte yaşanır. Hamburg’daki bekârlığa veda partinizi 100 m²’yi aşan, aynı anda altı kişiye kadar yer olan dev bir jakuzisi, XXL koltuğu ve atmosferik aydınlatması olan özel bir dairede kutlayın.',
+                    'En sevdiğiniz müziği açın, gelin için kadeh kaldırın ve tamamen kendi aranızda bir akşamın tadını çıkarın. İçecekleri, atıştırmalıkları ve süsleri kendiniz getirin ve bekârlığa veda partinizi size uyduğu gibi düzenleyin. Sonrasında Hamburg’un gece hayatına kısa bir uğrama isterseniz Lange Reihe ve Dış Alster rahat yürüme mesafesinde.',
                 ],
                 'images' => [
                     [1 => 'Siluetler: duvaklı gelin ve arkadaşları koltukta köpüklü şarapla kadeh tokuşturuyor – PRETTY stüdyosunda balonlu ve mumlu oturma odası'],
@@ -518,8 +518,8 @@ return [
             'intro' => [
                 'title' => 'Bu an sadece sizin',
                 'paras' => [
-                    'Dolu bir restoranda evlilik teklifi mi? Bazıları için bir hayal, çoğu için bir kâbus. WhirlStudio’da tamamen baş başasınız: bütün bir daire, başka misafir yok ve yanlış anda köşeden çıkan kimse yok.',
-                    'Her şeyi hayal ettiğiniz gibi hazırlıyorsunuz – mumlar, güller, çalma listeniz, yüzük. Ve “evet”ten sonra akşam daha bitmiyor: jakuzide kadeh kaldırıyor, geleceğinizi hayal ediyor ve ertesi sabah ilk kez nişanlı olarak uyanıyorsunuz.',
+                    'Hayatta asla unutulmayan anlar vardır. Evlilik teklifiniz de bunlardan biri olmalı. Hamburg’daki WhirlStudio’da sizi, bu özel anı rahatsız edilmeden ve romantik bir atmosferde yaşayabileceğiniz bütün bir daire bekliyor.',
+                    'Güller, atmosferik ışık, ortak favori müziğiniz ve elbette yüzük: Bu anı tam hayal ettiğiniz gibi tasarlayın. Ve “evet”ten sonra akşamın en güzel kısmı başlıyor. Sıcak jakuzide birlikte kadeh kaldırın, geleceğinizi hayal edin ve ertesi sabah ilk kez nişanlı olarak uyanın.',
                 ],
                 'images' => [
                     [1 => 'Avizeli, gül yapraklı ve TV’de şömine görüntüsü olan yatak odası'],
@@ -557,8 +557,8 @@ return [
             'intro' => [
                 'title' => 'Gündelik hayattan uzak, baş başa zaman',
                 'paras' => [
-                    'İş, randevular, çamaşır yığını – gündelik hayatta baş başa geçen zaman çoğu zaman kısa kalır. Yıl dönümünüz bunu değiştirmek için mükemmel bir fırsat: bir gece boyunca 100 m²’yi aşan bütün bir daire, yaklaşık 37 °C’lik büyük bir jakuzi, ambiyans ışığı ve bir boxspring yatak sizin.',
-                    'Bütün gece sizin – uzun sohbetler, en güzel anlarınızın anıları ve önümüzdeki ortak yıllarınız için planlar için. Saate hiç bakmadan.',
+                    'İş, randevular ve günlük sorumluluklar arasında birbirinize çoğu zaman çok az vakit kalıyor. Yıl dönümünüz, gündelik hayatı geride bırakıp yeniden tamamen birbirinize odaklanmak için mükemmel bir fırsat.',
+                    'Hamburg’daki WhirlStudio’da bir gece boyunca sıcak jakuzisi, atmosferik ambiyans ışığı ve rahat boxspring yatağıyla bütün bir daire sizin. İlk ortak anlarınızı hatırlayın, birlikte yaşadıklarınıza kadeh kaldırın ve yeni planlar yapın. Sadece size ve ortak hikâyenize ait bir akşam.',
                 ],
                 'images' => [
                     [1 => 'Beyaz sandalyeli, avizeli ve aynalı yemek odası'],
@@ -594,10 +594,10 @@ return [
             'lead_short' => 'İki kişi ya da 8 kişiye kadar – jakuzili bütün bir daire.',
             'hero_alt' => 'Siluetler: jakuzinin önünde pasta ve köpüklü şarapla kutlama yapan dört arkadaş, etrafta balonlar ve mumlar – PRETTY stüdyosunda',
             'intro' => [
-                'title' => 'Paketlenemeyen bir hediye',
+                'title' => 'Akılda kalacak bir doğum günü',
                 'paras' => [
-                    'Bir parfüm daha, bir restoran hediye çeki daha? Bunun yerine uzun süre konuşulacak bir gece hediye edin: 100 m²’nin üzerinde bütün bir daire, yaklaşık 37 °C’lik dev bir jakuzi ve tüm stüdyoda ambiyans ışığı.',
-                    'İster iki kişilik romantik bir gece, ister arkadaşlarla bir kutlama – stüdyo {capacity} ayırtılabilir. Burada doğum günü sahibi mutlu bir şekilde boxspring yatağa uzanana kadar kutlanır, kadeh kaldırılır ve gülünür.',
+                    'Neden bir kez de bambaşka kutlamayasınız? İster en sevdiğiniz insana bir sürpriz, ister arkadaşlarla birlikte bir akşam: Hamburg’daki WhirlStudio’da bir doğum günü özel bir deneyime dönüşüyor.',
+                    '100 m²’yi aşan alanda sizi dev bir jakuzi, rahat bir XXL koltuk, atmosferik ambiyans ışığı ve sekiz kişiye kadar yetecek kadar yer bekliyor. En sevdiğiniz içecekleri, atıştırmalıkları ve doğum günü süslerini getirin, müziğinizi açın ve tamamen istediğiniz gibi kutlayın. Sonuçta en güzel hediye, birlikte yarattığınız anılardır.',
                 ],
                 'images' => [
                     [1 => 'Çift siluetleri: kadın maytaplı bir pasta getiriyor, erkek sevinçle kollarını kaldırıyor – jakuzinin önünde, etrafta balonlar ve mumlar'],

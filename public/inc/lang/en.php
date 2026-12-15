@@ -391,8 +391,8 @@ return [
             'intro' => [
                 'title' => 'More than dinner for two',
                 'paras' => [
-                    'Roses, restaurant, bill – and by eleven the evening is over? Not this year. This time a whole apartment is yours: over 100 m², a large whirlpool at around 37 °C, your own kitchen and a box-spring bed. Nobody knocks, nobody clears the table, nobody is waiting for your seats.',
-                    'You decide what the evening looks like: with your decorations, your drinks and at your own pace. First into the warm water, then onto the sofa, later back in again – and in the morning you wake up side by side instead of hunting for a taxi home in the middle of the night.',
+                    'Roses, a nice dinner and then home? Make your Valentine’s Day something special this year. At WhirlStudio in Hamburg, a whole apartment is yours, with over 100 m², a large whirlpool at around 37 °C, atmospheric ambient lighting and a cosy box-spring bed.',
+                    'Shape your evening exactly the way you like: with your favourite drinks, romantic decorations and your own playlist. Enjoy the warm water, snuggle up on the sofa and let the evening wind down without any time pressure. And the best part? The next morning you wake up still right in the middle of your little getaway.',
                 ],
                 'images' => [
                     [1 => 'Bedroom with chandelier, candles and rose petals on the bed'],
@@ -439,8 +439,8 @@ return [
             'intro' => [
                 'title' => 'Why only two hours?',
                 'paras' => [
-                    'A private spa is usually booked for a few hours. You’ve barely warmed up and you’re already checking the time. With us you book a whole night – and the whirlpool is only part of it.',
-                    'From the evening on, over 100 m² are yours: whirlpool, living room with XXL couch, kitchen, shower room and a bedroom with a box-spring bed. Into the water, out onto the couch, back in again. And when you get tired, the bed is just a few steps away.',
+                    'You’ve barely switched off when your booked spa time is already over. At WhirlStudio it’s different: here you enjoy your private spa in Hamburg for a whole night, completely private and without other guests.',
+                    'Over 100 m² await you with a large, pleasantly warm whirlpool, a living room with an XXL couch, your own kitchen, a shower room and a separate bedroom with a box-spring bed. Whether you spend the whole evening in the water, watch a film together or simply enjoy the peace and quiet is entirely up to you. No time pressure, no fixed programme, just your personal time out.',
                 ],
                 'images' => [
                     [1 => 'Illuminated whirlpool with candle, heart balloons and fireplace on the TV in Studio VIBE'],
@@ -478,8 +478,8 @@ return [
             'intro' => [
                 'title' => 'The hen party everyone will talk about for ages',
                 'paras' => [
-                    'No packed club, no bar where you can’t hear yourselves speak. At a hen party at WhirlStudio you have over 100 m² just for you: a huge whirlpool where 6 of you fit at once, an XXL couch, large TVs and your own kitchen.',
-                    'This is the place to celebrate, laugh and raise a glass to the bride. You bring your own drinks, snacks and decorations, with no package at all. And if you fancy heading out later: Lange Reihe and the Outer Alster are within walking distance.',
+                    'The best memories are made together. Celebrate your hen party in Hamburg in a private apartment with over 100 m², a huge whirlpool for up to six people at once, an XXL couch and atmospheric lighting.',
+                    'Put on your favourite music, raise a glass to the bride and enjoy an evening all to yourselves. Simply bring your own drinks, snacks and decorations and make your hen party exactly the way it suits you. And if you fancy a trip into Hamburg’s nightlife later on, Lange Reihe and the Outer Alster are an easy walk away.',
                 ],
                 'images' => [
                     [1 => 'Silhouettes: bride with veil and friends toasting on the sofa – living room in Studio PRETTY with balloons and candles'],
@@ -518,8 +518,8 @@ return [
             'intro' => [
                 'title' => 'The moment belongs to you alone',
                 'paras' => [
-                    'A proposal in a full restaurant? A dream for some, a nightmare for many. At WhirlStudio you’re completely on your own: a whole apartment, no other guests and nobody walking round the corner at the wrong moment.',
-                    'You prepare everything just the way you imagine it – candles, roses, your playlist, the ring. And after the “yes” the evening is far from over: you raise a glass in the whirlpool, dream up your future together and wake up the next morning engaged for the very first time.',
+                    'There are moments in life you never forget. Your proposal should be one of them. At WhirlStudio in Hamburg, a whole apartment awaits you where you can experience this special moment undisturbed and in a romantic atmosphere.',
+                    'Roses, atmospheric lighting, your favourite song and of course the ring: shape the moment exactly the way you imagine it. And after the “yes” the best part of the evening begins. Raise a glass together in the warm whirlpool, dream about your future and wake up the next morning engaged for the very first time.',
                 ],
                 'images' => [
                     [1 => 'Bedroom with chandelier, rose petals and fireplace image on the TV'],
@@ -557,8 +557,8 @@ return [
             'intro' => [
                 'title' => 'Time for two, far from everyday life',
                 'paras' => [
-                    'Work, appointments, piles of laundry – in everyday life, time together often falls short. Your anniversary is the perfect occasion to change that: for one night, a whole apartment of over 100 m² is yours, with a large whirlpool at around 37 °C, ambient lighting and a box-spring bed.',
-                    'The whole night is yours – for long conversations, memories of your most beautiful moments and plans for the years ahead together. Without ever checking the clock.',
+                    'Between work, appointments and everyday obligations, there is often too little time for each other. Your anniversary is the perfect opportunity to leave everyday life behind and focus completely on each other again.',
+                    'At WhirlStudio in Hamburg, a whole apartment is yours for one night, with a warm whirlpool, atmospheric ambient lighting and a cosy box-spring bed. Remember your first moments together, toast to everything you have experienced as a couple and make new plans. An evening just for you and your story together.',
                 ],
                 'images' => [
                     [1 => 'Dining room with white chairs, chandelier and mirrors'],
@@ -594,10 +594,10 @@ return [
             'lead_short' => 'For two or up to 8 – a whole apartment with a whirlpool.',
             'hero_alt' => 'Silhouettes: four friends celebrating with cake and bubbly in front of the whirlpool, surrounded by balloons and candles – in Studio PRETTY',
             'intro' => [
-                'title' => 'A gift you can’t wrap',
+                'title' => 'A birthday to remember',
                 'paras' => [
-                    'Another perfume, another restaurant voucher? Instead, give a night people will talk about for a long time: a whole apartment of over 100 m², a huge whirlpool at around 37 °C and ambient lighting throughout the studio.',
-                    'Whether romantic for two or a celebration with friends – the studio can be booked for {capacity}. Here you celebrate, toast and laugh until the birthday girl or boy falls happily into the box-spring bed.',
+                    'Why not celebrate in a completely different way for once? Whether as a surprise for your favourite person or as an evening together with friends: at WhirlStudio in Hamburg, a birthday becomes a special experience.',
+                    'Over 100 m² await you with a huge whirlpool, a cosy XXL couch, atmospheric ambient lighting and plenty of room for up to eight people. Bring your favourite drinks, snacks and birthday decorations, put on your music and celebrate exactly the way you like. After all, the best gift is the memories you make together.',
                 ],
                 'images' => [
                     [1 => 'Couple silhouettes: she brings a cake with a sparkler, he cheers – in front of the whirlpool, surrounded by balloons and candles'],
