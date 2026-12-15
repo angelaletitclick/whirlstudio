@@ -91,6 +91,7 @@ return [
 
     'studios' => [
         'pretty' => [
+            'review'  => ['score' => '9.6'],
             'tagline' => '… for those who like it classic',
             'size'    => 'over 100 m²',
             'pool'    => 'Huge whirlpool for 6 people',
@@ -120,6 +121,7 @@ return [
             ],
         ],
         'vibe' => [
+            'review'  => ['score' => '5.0', 'label' => 'Guest favourite'],
             'tagline' => '… for those who like it different',
             'size'    => 'over 100 m²',
             'pool'    => 'Huge whirlpool for 6 people',

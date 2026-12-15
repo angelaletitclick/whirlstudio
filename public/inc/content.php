@@ -338,7 +338,8 @@ return [
                 ['Licht', 'individuelle LED-Beleuchtung, 40 LED-Kerzen'],
                 ['WLAN', ''],
             ],
-            'review' => null, // TODO: Stand 03.12.2026 Booking 6,5 (4) vs. Airbnb 5,0/5 (8, Gäste-Favorit) – Kunde entscheidet
+            // Airbnb statt Booking (Nutzer 15.12.2026): Stand 03.12.2026 Airbnb 5,0/5 aus 8 Bewertungen, „Gäste-Favorit“; Booking 6,5 aus 4.
+            'review' => ['score' => '5,0', 'label' => 'Gäste-Favorit', 'count' => 8, 'source' => 'Airbnb', 'url' => 'https://www.airbnb.de/rooms/1338914819935334675', 'date' => '03.12.2026'],
             // TODO Kunde: Booking.com-, Expedia- und Trip.com-Adresse von VIBE ergänzen
             'listings' => [
                 'https://www.airbnb.de/rooms/1338914819935334675',

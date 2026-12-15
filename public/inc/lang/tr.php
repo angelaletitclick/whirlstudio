@@ -121,6 +121,7 @@ return [
             ],
         ],
         'vibe' => [
+            'review'  => ['score' => '5,0', 'label' => 'Misafir favorisi'],
             'tagline' => '… farklı sevenler için',
             'size'    => '100 m²’nin üzerinde',
             'pool'    => '6 kişilik dev jakuzi',
