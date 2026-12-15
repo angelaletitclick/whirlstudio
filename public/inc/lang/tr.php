@@ -391,8 +391,8 @@ return [
             'intro' => [
                 'title' => 'İki kişilik bir akşam yemeğinden fazlası',
                 'paras' => [
-                    'Güller, restoran, hesap – ve akşam saat on birde bitiyor mu? Bu yıl değil. Akşam giriş yapıyorsunuz ve o andan itibaren daire sadece sizin: 100 m²’nin üzerinde alan, yaklaşık 37 °C’lik büyük bir jakuzi, kendi mutfağınız ve bir boxspring yatak. Kimse kapıyı çalmıyor, kimse masayı toplamıyor.',
-                    'Akşamın nasıl geçeceğine siz karar veriyorsunuz: kendi süsünüz, kendi içecekleriniz ve kendi temponuzla. Ertesi sabah da hiçbir yere yetişmeniz gerekmiyor – çıkış {checkout}.',
+                    'Güller, restoran, hesap – ve saat on birde akşam bitti mi? Bu yıl değil. Bu kez bütün bir daire sizin: 100 m²’yi aşan alan, yaklaşık 37 °C’lik büyük bir jakuzi, kendi mutfağınız ve bir boxspring yatak. Kimse kapıyı çalmıyor, kimse masayı toplamıyor, kimse masanızı beklemiyor.',
+                    'Akşamın nasıl geçeceğine siz karar veriyorsunuz: kendi süsleriniz, kendi içecekleriniz ve kendi temponuzla. Önce sıcak suya, sonra kanepeye, sonra yeniden suya – ve gece eve taksi aramak yerine sabah yan yana uyanıyorsunuz.',
                 ],
                 'images' => [
                     [1 => 'Avizeli, mumlu ve yatağında gül yaprakları olan yatak odası'],
@@ -403,11 +403,11 @@ return [
                 'title' => 'Sevgililer Günü’nüz için fikirler',
                 'items' => [
                     ['title' => 'Kendi pişirdiğiniz mum ışığında akşam yemeği', 'text' => 'PRETTY’de avizenin altında büyük bir yemek masası, ayrıca ocaklı ve fırınlı bir mutfak sizi bekliyor (VIBE’da ocak var). En sevdiğiniz yemeği birlikte pişirin – bardaklar ve tabaklar hazır.'],
-                    ['title' => 'Önce yemeğe çıkın, sonra suya dalın', 'text' => 'Yemeği başkası mı yapsın? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz. Giriş {checkin} – sonrasında jakuzi sizi bekliyor.'],
-                    ['title' => 'Sadece ikiniz için süslenmiş', 'text' => 'Kalp balonlar, mumlar, yatakta güller, fotoğraflarınızla bir girland: size uyan her şeyi getirin. Yalnızca jakuzi suyuna hiçbir şey koymayın – gül yaprağı bile.'],
-                    ['title' => 'Sizin köpüklü şarabınız, sizin çikolatalarınız', 'text' => 'En sevdiğiniz köpüklü şarabı, kokteyl malzemelerini ya da çilekleri getirin. İçecek menüsü ve paket ücreti yok.'],
+                    ['title' => 'Önce yemeğe çıkın, sonra suya dalın', 'text' => 'Yemeği başkası mı yapsın? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz. Sonra karnınız tok, keyfiniz yerinde geri dönüyorsunuz – ve jakuzi sizi çoktan bekliyor.'],
+                    ['title' => 'Sadece ikiniz için süslenmiş', 'text' => 'Kalp balonlar, mumlar, yatakta güller, en sevdiğiniz fotoğraflarla bir süs zinciri: size yakışanı getirin ve stüdyoyu kendinize ait bir aşk yuvasına dönüştürün.'],
+                    ['title' => 'Sizin köpüklü şarabınız, sizin çikolatalarınız', 'text' => 'En sevdiğiniz köpüklü şarabı, kokteyl malzemelerini ya da çilekleri yanınızda getirin. İçecek menüsü yok, paket yok – tam da en çok sevdiğiniz şeyin tadını çıkarıyorsunuz.'],
                     ['title' => 'Jakuzinin yanında şömine ateşi', 'text' => 'Jakuzinin hemen yanında büyük bir TV var (PRETTY’de 75″, VIBE’da 65″). Ekranda bir şömine ateşi açın, LED aydınlatmayı sevdiğiniz renge ayarlayın ve 40 LED mumu yakın.'],
-                    ['title' => 'Doyasıya uyuyun, sonra köşedeki kafede kahvaltı', 'text' => 'Çıkış {checkout}. Bizde kahvaltı yok, ama yakında kafeler var – misafir sorumlunuz önerilerini memnuniyetle paylaşır.'],
+                    ['title' => 'Doyasıya uyuyun, sonra köşedeki kafede kahvaltı', 'text' => 'Kafa dinlemiş uyanın, biraz daha sarılın – ve ardından yakındaki samimi kafelerden birine gidin. Misafir sorumlunuz önerilerini sizinle seve seve paylaşır.'],
                 ],
                 'image_alt' => 'Kalp balonlar, mumlar ve şömine ateşiyle çevrili ışıklı jakuzide kadeh tokuşturan çift silueti',
             ],
@@ -440,7 +440,7 @@ return [
                 'title' => 'Neden sadece iki saat?',
                 'paras' => [
                     'Özel spa genellikle birkaç saatliğine ayırtılır. Daha yeni ısınmışken saate bakmaya başlarsınız. Bizde bütün bir gece ayırtıyorsunuz – ve jakuzi bunun sadece bir parçası.',
-                    'Akşam giriş yapıyorsunuz (giriş {checkin}) ve 100 m²’nin üzerinde alan sizin: jakuzi, XXL koltuklu oturma odası, mutfak, duşlu banyo ve boxspring yataklı bir yatak odası. Suya girin, koltuğa uzanın, sonra yine suya. Yorulduğunuzda yatak sadece birkaç adım ötede.',
+                    'Akşamdan itibaren 100 m²’yi aşan alan sizin: jakuzi, XXL koltuklu oturma odası, mutfak, duşlu banyo ve boxspring yataklı bir yatak odası. Suya gir, kanepeye uzan, yeniden suya. Yorulduğunuzda yatak sadece birkaç adım ötede.',
                 ],
                 'images' => [
                     [1 => 'VIBE stüdyosunda mumlu, kalp balonlu ve TV’de şömine ateşi olan ışıklı jakuzi'],
@@ -450,7 +450,7 @@ return [
             'why' => [
                 'title' => 'Gece boyu özel spanız',
                 'items' => [
-                    ['title' => 'İstediğiniz kadar suya girin', 'text' => 'Süresi dolan bir zaman dilimi yok. Jakuzi yaklaşık 37 °C ve girişten çıkışa kadar sizin.'],
+                    ['title' => 'İstediğiniz kadar suya girin', 'text' => 'Dolan bir zaman dilimi yok, kapıya vuran kimse yok. Yaklaşık 37 °C’lik jakuzi akşamdan ertesi sabaha kadar sizin.'],
                     ['title' => 'Her rezervasyon için temiz su', 'text' => 'Her konaklamadan önce jakuzi dezenfekte edilir ve temiz suyla yeniden doldurulur. Asla önceki misafirlerin suyuna girmezsiniz.'],
                     ['title' => 'Tek bir oda yerine bütün bir daire', 'text' => 'Hamburg-Hohenfelde’nin tam ortasında sadece size ait 100 m²’nin üzerinde alan: oturma odası, yatak odası, mutfak ve duşlu banyo. Resepsiyon yok, başka misafir yok.'],
                     ['title' => 'İstediğiniz atmosfer', 'text' => 'Kişiye özel LED aydınlatma, 40 LED mum ve jakuzinin hemen yanında şömine ateşinin titrediği büyük bir TV.'],
@@ -479,7 +479,7 @@ return [
                 'title' => 'Herkesin uzun süre konuşacağı bekârlığa veda',
                 'paras' => [
                     'Kalabalık kulüp yok, kendi sesinizi duyamadığınız bar yok. WhirlStudio’da bekârlığa veda partisinde 100 m²’nin üzerinde alan sadece sizin: 6 kişinin aynı anda sığdığı dev bir jakuzi, XXL koltuk, büyük TV’ler ve kendi mutfağınız.',
-                    'Kutlama yapmak serbest, yalnızca lütfen gürültü yapmayın. İçecekleri, atıştırmalıkları ve süsleri paket ücreti olmadan kendiniz getiriyorsunuz. Sonradan dışarı çıkmak isteyenler için: Lange Reihe ve Dış Alster yürüme mesafesinde.',
+                    'Burada kutlanır, gülünür ve gelin için kadeh kaldırılır. İçecekleri, atıştırmalıkları ve süsleri kendiniz getiriyorsunuz, hiçbir paket olmadan. Sonradan dışarı çıkmak isteyenler için: Lange Reihe ve Dış Alster yürüme mesafesinde.',
                 ],
                 'images' => [
                     [1 => 'Siluetler: duvaklı gelin ve arkadaşları koltukta köpüklü şarapla kadeh tokuşturuyor – PRETTY stüdyosunda balonlu ve mumlu oturma odası'],
@@ -490,7 +490,7 @@ return [
                 'title' => 'Bekârlığa veda partiniz için fikirler',
                 'items' => [
                     ['title' => 'Jakuzide köpüklü karşılama', 'text' => 'Varır varmaz gelinin şerefine kadeh kaldırın – 6 kişinin aynı anda sığdığı yaklaşık 37 °C’lik jakuzide. Bardaklar hazır, köpüklü şarabı siz getirin.'],
-                    ['title' => 'Her şey gelin temalı', 'text' => 'Kuşak, balonlar, girlandlar, bir fotoğraf duvarı: gelin için planladığınız her şeyi getirin ve bütün stüdyoyu süsleyin. Yalnızca jakuzi suyuna hiçbir şey koymayın.'],
+                    ['title' => 'Her şey gelin temalı', 'text' => 'Kuşak, balonlar, süs zincirleri, bir fotoğraf duvarı: gelin için planladığınız her şeyi getirin ve bütün stüdyoyu onun sahnesine dönüştürün.'],
                     ['title' => 'XXL koltuk etrafında oyunlar', 'text' => 'Gelini ne kadar iyi tanıyorsunuz? Bilgi yarışması, tombala ya da tuvalet kâğıdından gelinlik – XXL koltukta ve etrafında hepinize yer var.'],
                     ['title' => 'Pizza, atıştırmalık ya da ev yemeği', 'text' => 'Yemek sipariş edin ya da birlikte pişirin: PRETTY’de büyük bir yemek masası, ocak ve fırın, VIBE’da ocaklı ve bar masalı bir mutfak var.'],
                     ['title' => 'Sonra şehre çıkın', 'text' => 'Lange Reihe ve Dış Alster yürüme mesafesinde, metroya yürüyerek yaklaşık 5 dakika. Döndüğünüzde jakuzi sizi bekliyor.'],
@@ -519,7 +519,7 @@ return [
                 'title' => 'Bu an sadece sizin',
                 'paras' => [
                     'Dolu bir restoranda evlilik teklifi mi? Bazıları için bir hayal, çoğu için bir kâbus. WhirlStudio’da tamamen baş başasınız: bütün bir daire, başka misafir yok ve yanlış anda köşeden çıkan kimse yok.',
-                    'Her şeyi hayal ettiğiniz gibi hazırlıyorsunuz – mumlar, güller, çalma listeniz, yüzük. Ve “evet”ten sonra öylece kalıyorsunuz: jakuzide köpüklü şarapla, ertesi sabah da acele etmeden, çıkış {checkout}.',
+                    'Her şeyi hayal ettiğiniz gibi hazırlıyorsunuz – mumlar, güller, çalma listeniz, yüzük. Ve “evet”ten sonra akşam daha bitmiyor: jakuzide kadeh kaldırıyor, geleceğinizi hayal ediyor ve ertesi sabah ilk kez nişanlı olarak uyanıyorsunuz.',
                 ],
                 'images' => [
                     [1 => 'Avizeli, gül yapraklı ve TV’de şömine görüntüsü olan yatak odası'],
@@ -529,11 +529,11 @@ return [
             'why' => [
                 'title' => 'Teklifinizi böyle planlayın',
                 'items' => [
-                    ['title' => 'Sürprizi hazırlamak', 'text' => 'Teklif sürpriz olacaksa bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+                    ['title' => 'Sürprizi hazırlamak', 'text' => 'Teklif sürpriz mi olacak? Bize önceden WhatsApp veya e-posta ile yazın – sevgilinizin büyük ana kadar hiçbir şeyden şüphelenmemesini birlikte sağlarız.'],
                     ['title' => 'Bir ışık denizi', 'text' => 'Kişiye özel LED aydınlatma ve 40 LED mum zaten hazır. Yanına güller, kalp balonlar ya da sorunuzun yazılı olduğu bir ışık zinciri getirin.'],
-                    ['title' => 'Doğru anı beklemek', 'text' => 'Mum ışığında akşam yemeğinde, XXL koltukta ya da jakuzide – bütün gece sizin. İpucu: yüzüğü suya sokmasanız iyi olur.'],
-                    ['title' => 'Güller yatağa, suya değil', 'text' => 'Yatakta gül yapraklarından bir kalp harika görünür. Lütfen jakuzi suyuna hiçbir şey koymayın, gül yaprağı bile.'],
-                    ['title' => '“Evet”ten sonra kadeh kaldırın', 'text' => 'En sevdiğiniz köpüklü şarabı getirin. Bardaklar hazır, içecek paketi yok.'],
+                    ['title' => 'Doğru anı beklemek', 'text' => 'Yemek masasında mum ışığında akşam yemeğinde, XXL koltukta ya da sıcak jakuzide – mükemmel anı bulmak için bütün gece sizin.'],
+                    ['title' => 'Güllerden bir kalp', 'text' => 'Yatakta gül yapraklarından bir kalp, çevrede mum ışığı – yatak odasına ilk bakış bile tüyleri diken diken eden bir ana dönüşür.'],
+                    ['title' => '“Evet”ten sonra kadeh kaldırın', 'text' => 'En sevdiğiniz köpüklü şarabı getirin – bardaklar sizi bekliyor, içecek paketi yok.'],
                     ['title' => 'Eve dönüş yok, taksi yok', 'text' => 'Bütün gece kalıyorsunuz. Ertesi sabah kafeler ve fırınlar yürüme mesafesinde – nişanlı olarak ilk kahvaltınız için.'],
                 ],
                 'image_alt' => 'Kalp balonlar, mumlar ve şömine ateşiyle çevrili ışıklı jakuzide kadeh tokuşturan çift silueti',
@@ -569,11 +569,11 @@ return [
                 'title' => 'Yıl dönümünüz için fikirler',
                 'items' => [
                     ['title' => 'İlk buluşmaya dönüş', 'text' => 'İlk buluşmanızdaki yemeği yeniden pişirin ya da o zaman içtiğiniz şarabı getirin. Mutfak, bardaklar ve tabaklar hazır.'],
-                    ['title' => 'Duvarda sizin hikâyeniz', 'text' => 'Birlikte geçirdiğiniz yıllardan en güzel fotoğraflarınızla bir süs zinciri asın. Süs getirebilirsiniz – yalnızca jakuzi suyuna hiçbir şey konmaz.'],
-                    ['title' => 'Mum ışığında akşam yemeği ya da restoran', 'text' => 'PRETTY’de avizenin altında büyük bir yemek masası sizi bekliyor. Dışarıda yemeyi mi tercih edersiniz? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz. Giriş: {checkin}.'],
+                    ['title' => 'Duvarda sizin hikâyeniz', 'text' => 'Birlikte geçirdiğiniz yıllardan en güzel fotoğraflarınızla bir süs zinciri asın – stüdyonun tam ortasında hikâyenizde küçük bir yürüyüş.'],
+                    ['title' => 'Mum ışığında akşam yemeği ya da restoran', 'text' => 'PRETTY’de avizenin altında büyük bir yemek masası sizi bekliyor. Dışarıda yemeyi mi tercih edersiniz? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz – sonrasında jakuzi sizi bekliyor.'],
                     ['title' => 'Önümüzdeki yıllara kadeh kaldırın', 'text' => 'En sevdiğiniz köpüklü şarabı getirin ve sıcak jakuzide kadeh tokuşturun. İçecek paketi yok.'],
                     ['title' => 'Şömine ateşi ve mum ışığı', 'text' => 'Jakuzinin yanındaki büyük TV’de şömine ateşi açın, LED aydınlatmayı sevdiğiniz renge ayarlayın ve 40 LED mumu yakın.'],
-                    ['title' => 'Sürpriz olarak', 'text' => 'Sevgilinize sürpriz mi yapmak istiyorsunuz? Bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+                    ['title' => 'Sürpriz olarak', 'text' => 'Sevgilinize sürpriz mi yapmak istiyorsunuz? Bize önceden WhatsApp veya e-posta ile yazın – sürprizin başarılı olmasını birlikte sağlarız.'],
                 ],
                 'image_alt' => 'Köşe koltuklu, sehpasında mumlar ve tavanında kalp balonlar olan oturma odası',
             ],
@@ -597,7 +597,7 @@ return [
                 'title' => 'Paketlenemeyen bir hediye',
                 'paras' => [
                     'Bir parfüm daha, bir restoran hediye çeki daha? Bunun yerine uzun süre konuşulacak bir gece hediye edin: 100 m²’nin üzerinde bütün bir daire, yaklaşık 37 °C’lik dev bir jakuzi ve tüm stüdyoda ambiyans ışığı.',
-                    'İster iki kişilik romantik bir gece, ister arkadaşlarla bir kutlama – stüdyo {capacity} ayırtılabilir. Kutlama yapmak serbest, yalnızca lütfen gürültü yapmayın.',
+                    'İster iki kişilik romantik bir gece, ister arkadaşlarla bir kutlama – stüdyo {capacity} ayırtılabilir. Burada doğum günü sahibi mutlu bir şekilde boxspring yatağa uzanana kadar kutlanır, kadeh kaldırılır ve gülünür.',
                 ],
                 'images' => [
                     [1 => 'Çift siluetleri: kadın maytaplı bir pasta getiriyor, erkek sevinçle kollarını kaldırıyor – jakuzinin önünde, etrafta balonlar ve mumlar'],
@@ -608,8 +608,8 @@ return [
                 'title' => 'Doğum gününüz için fikirler',
                 'items' => [
                     ['title' => 'Gece yarısı pasta', 'text' => 'Pastayı getirin, mutfakta saklayın ve tam saat 00:00’da mumları yakın. Tabaklar, bardaklar ve kahve makinesi hazır.'],
-                    ['title' => 'Doğum günü renklerinde stüdyo', 'text' => 'Rakam balonları, girlandlar, serpantinler: doğum günü sahibinin seveceği şekilde süsleyin. Yalnızca jakuzi suyuna hiçbir şey koymayın.'],
-                    ['title' => 'İki kişi: sürpriz gece', 'text' => 'Sadece “bir çanta hazırla” deyin – gerisini stüdyo halleder: jakuzi, boxspring yatak ve acelesiz bir sabah, çıkış {checkout}.'],
+                    ['title' => 'Doğum günü renklerinde stüdyo', 'text' => 'Rakam balonları, süs zincirleri, serpantinler: doğum günü sahibinin seveceği gibi süsleyin – stüdyoya ilk bakışta gözleri parlasın.'],
+                    ['title' => 'İki kişi: sürpriz gece', 'text' => 'Sadece “bir çanta hazırla” deyin – gerisini stüdyo halleder: jakuzi, mum ışığı, boxspring yatak ve sabah olduğunda hiç gitmek istemeyen bir doğum günü sahibi.'],
                     ['title' => 'Arkadaşlarla: özel spada kutlama', 'text' => '8 kişiye kadar, 6’sı aynı anda jakuzide. İçecekleri ve atıştırmalıkları paket ücreti olmadan kendiniz getiriyorsunuz.'],
                     ['title' => 'Kendi yaptığınız doğum günü yemeği', 'text' => 'PRETTY’de avizeli büyük bir yemek masası, ayrıca ocak ve fırın sizi bekliyor. VIBE’da ocaklı ve bar masalı bir mutfak var.'],
                     ['title' => 'Ertesi sabah', 'text' => 'Fırınlar ve kafeler yürüme mesafesinde – bir akşamdan uzun süren bir doğum günü için.'],

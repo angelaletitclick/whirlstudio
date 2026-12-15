@@ -478,8 +478,8 @@ return [
             'intro' => [
                 'title' => 'Mehr als ein Abendessen zu zweit',
                 'paras' => [
-                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Ihr checkt am Abend ein, und ab dann gehört das Apartment nur euch: über 100 m², ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab.',
-                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Und am nächsten Morgen müsst ihr nirgends hin – ausgecheckt wird {checkout}.',
+                    'Rosen, Restaurant, Rechnung – und um elf ist der Abend vorbei? Dieses Jahr nicht. Diesmal gehört euch ein ganzes Apartment: über 100 m², ein großer Whirlpool mit rund 37 °C, eine eigene Küche und ein Boxspringbett. Niemand klopft, niemand räumt ab, niemand wartet auf euren Tisch.',
+                    'Wie der Abend aussieht, entscheidet ihr: mit eurer Deko, euren Getränken und eurem Tempo. Erst ins warme Wasser, dann aufs Sofa, später wieder zurück – und am Morgen wacht ihr nebeneinander auf, statt euch nachts ein Taxi nach Hause zu suchen.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-kerzen', 'Schlafzimmer mit Kronleuchter, Kerzen und Rosenblättern auf dem Bett'],
@@ -490,11 +490,11 @@ return [
                 'title' => 'Ideen für euren Valentinstag',
                 'items' => [
                     ['title' => 'Candle-Light-Dinner, selbst gekocht', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter, dazu eine Küche mit Herd und Ofen (im VIBE mit Herd). Kocht zusammen euer Lieblingsessen – Gläser und Geschirr sind da.'],
-                    ['title' => 'Erst essen gehen, dann abtauchen', 'text' => 'Lieber bekochen lassen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in: {checkin} – danach wartet der Whirlpool auf euch.'],
-                    ['title' => 'Dekoriert für euch zwei', 'text' => 'Herzballons, Kerzen, Rosen auf dem Bett, eine Girlande mit euren Fotos: Bringt mit, was zu euch passt. Nur ins Whirlpool-Wasser kommt nichts, auch keine Rosenblätter.'],
-                    ['title' => 'Euer Sekt, eure Pralinen', 'text' => 'Bringt euren Lieblingssekt, Zutaten für Cocktails oder Erdbeeren einfach mit. Es gibt keine Getränkekarte und keine Pauschale.'],
+                    ['title' => 'Erst essen gehen, dann abtauchen', 'text' => 'Lieber bekochen lassen? Restaurants in Hohenfelde erreicht ihr zu Fuß. Danach geht es satt und glücklich zurück – und der Whirlpool wartet schon auf euch.'],
+                    ['title' => 'Dekoriert für euch zwei', 'text' => 'Herzballons, Kerzen, Rosen auf dem Bett, eine Girlande mit euren Lieblingsfotos: Bringt mit, was zu euch passt, und macht das Studio zu eurem ganz eigenen Liebesnest.'],
+                    ['title' => 'Euer Sekt, eure Pralinen', 'text' => 'Bringt euren Lieblingssekt, Zutaten für Cocktails oder Erdbeeren einfach mit. Keine Getränkekarte, keine Pauschale – ihr genießt genau das, was ihr am liebsten mögt.'],
                     ['title' => 'Kaminfeuer am Whirlpool', 'text' => 'Direkt am Whirlpool hängt ein großer TV (im PRETTY 75″, im VIBE 65″). Lasst ein Kaminfeuer laufen, stellt die LED-Beleuchtung auf eure Farbe und schaltet die 40 LED-Kerzen an.'],
-                    ['title' => 'Ausschlafen, dann Frühstück um die Ecke', 'text' => 'Ausgecheckt wird {checkout}. Frühstück gibt es bei uns nicht, dafür Cafés in der Nähe – euer Gästebetreuer verrät euch gern seine Tipps.'],
+                    ['title' => 'Ausschlafen, dann Frühstück um die Ecke', 'text' => 'In aller Ruhe aufwachen, noch ein bisschen kuscheln – und dann in eines der gemütlichen Cafés in der Nähe. Euer Gästebetreuer verrät euch gern seine Tipps.'],
                 ],
                 'image' => 'paare-silhouette',
                 'image_alt' => 'Pärchen-Silhouette stößt im beleuchteten Whirlpool an, umgeben von Herzballons, Kerzen und Kaminfeuer',
@@ -537,7 +537,7 @@ return [
                 'title' => 'Warum nur zwei Stunden?',
                 'paras' => [
                     'Ein Private Spa bucht man meist für ein paar Stunden. Kaum ist man warm geworden, schaut man schon auf die Uhr. Bei uns bucht ihr eine ganze Nacht – und der Whirlpool ist nur ein Teil davon.',
-                    'Ihr checkt am Abend ein (Check-in {checkin}) und habt über 100 m² für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
+                    'Ab dem Abend habt ihr über 100 m² für euch: Whirlpool, Wohnzimmer mit XXL-Couch, Küche, Duschbad und ein Schlafzimmer mit Boxspringbett. Rein ins Wasser, raus auf die Couch, wieder rein. Und wenn ihr müde werdet, ist das Bett nur ein paar Schritte entfernt.',
                 ],
                 'images' => [
                     ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'], // vorher ws-10 (Düsen-Nahaufnahme, Nutzer 10.12.2026: sieht nicht gut aus)
@@ -547,7 +547,7 @@ return [
             'why' => [
                 'title' => 'Euer Private Spa über Nacht',
                 'items' => [
-                    ['title' => 'Baden, so oft ihr wollt', 'text' => 'Kein Zeitfenster, das abläuft. Der Whirlpool hat rund 37 °C und gehört euch vom Check-in bis zum Check-out.'],
+                    ['title' => 'Baden, so oft ihr wollt', 'text' => 'Kein Zeitfenster, das abläuft, kein Klopfen an der Tür. Der Whirlpool mit rund 37 °C gehört euch vom Abend bis zum nächsten Morgen.'],
                     ['title' => 'Frisches Wasser für jede Buchung', 'text' => 'Vor jedem Aufenthalt wird der Whirlpool desinfiziert und neu mit Frischwasser befüllt. Ihr badet nie im Wasser der Gäste vor euch.'],
                     ['title' => 'Ein ganzes Apartment statt eines Raums', 'text' => 'Über 100 m² nur für euch, mitten in Hamburg-Hohenfelde: Wohnzimmer, Schlafzimmer, Küche und Duschbad. Keine Rezeption, keine anderen Gäste.'],
                     ['title' => 'Stimmung, wie ihr sie wollt', 'text' => 'Individuelle LED-Beleuchtung, 40 LED-Kerzen und ein großer TV direkt am Whirlpool, auf dem ein Kaminfeuer flackert.'],
@@ -588,7 +588,7 @@ return [
                 'title' => 'Der JGA, über den alle noch lange reden',
                 'paras' => [
                     'Kein überfüllter Club, keine Bar, in der ihr euer eigenes Wort nicht versteht. Beim JGA im WhirlStudio habt ihr über 100 m² nur für euch: einen riesigen Whirlpool, in dem 6 von euch gleichzeitig Platz haben, eine XXL-Couch, große TVs und eine eigene Küche.',
-                    'Feiern ist ausdrücklich erlaubt, nur bitte nicht laut. Getränke, Snacks und Deko bringt ihr selbst mit, ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
+                    'Hier wird gefeiert, gelacht und auf die Braut angestoßen. Getränke, Snacks und Deko bringt ihr selbst mit, ganz ohne Pauschale. Und wer später noch losziehen will: Die Lange Reihe und die Außenalster erreicht ihr zu Fuß.',
                 ],
                 'images' => [
                     ['pretty-jga-sofa', 'Silhouetten: Braut mit Schleier und Freundinnen stoßen auf der Couch mit Sekt an – Wohnzimmer im Studio PRETTY mit Ballons und Kerzen'],
@@ -599,7 +599,7 @@ return [
                 'title' => 'Ideen für euren JGA',
                 'items' => [
                     ['title' => 'Sektempfang im Whirlpool', 'text' => 'Stoßt gleich nach der Ankunft auf die Braut an – im Whirlpool mit rund 37 °C, in dem 6 von euch gleichzeitig Platz haben. Gläser sind da, den Sekt bringt ihr mit.'],
-                    ['title' => 'Alles im Bride-Style', 'text' => 'Schärpe, Ballons, Girlanden, eine Fotowand: Bringt mit, was ihr für die Braut geplant habt, und dekoriert das ganze Studio. Nur ins Whirlpool-Wasser kommt nichts.'],
+                    ['title' => 'Alles im Bride-Style', 'text' => 'Schärpe, Ballons, Girlanden, eine Fotowand: Bringt mit, was ihr für die Braut geplant habt, und macht das ganze Studio zu ihrer Bühne.'],
                     ['title' => 'Spiele rund um die XXL-Couch', 'text' => 'Wie gut kennt ihr die Braut? Quiz, Bingo oder ein Brautkleid aus Klopapier – auf und rund um die XXL-Couch habt ihr alle Platz.'],
                     ['title' => 'Pizza, Fingerfood oder selbst gekocht', 'text' => 'Lasst euch Essen liefern oder kocht zusammen: Im PRETTY gibt es einen großen Esstisch, Herd und Ofen, im VIBE eine Küche mit Herd und Bartisch.'],
                     ['title' => 'Später noch raus in die Stadt', 'text' => 'Die Lange Reihe und die Außenalster erreicht ihr zu Fuß, zur U-Bahn sind es ca. 5 Minuten. Und wenn ihr zurückkommt, wartet der Whirlpool.'],
@@ -639,7 +639,7 @@ return [
                 'title' => 'Der Moment gehört nur euch',
                 'paras' => [
                     'Ein Antrag im vollen Restaurant? Für manche ein Traum, für viele ein Albtraum. Im WhirlStudio seid ihr ganz unter euch: ein ganzes Apartment, keine anderen Gäste und niemand, der im falschen Moment um die Ecke kommt.',
-                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja bleibt ihr einfach da: mit Sekt im Whirlpool und am nächsten Morgen ohne Eile, denn ausgecheckt wird {checkout}.',
+                    'Ihr bereitet alles so vor, wie ihr es euch vorstellt – Kerzen, Rosen, eure Playlist, der Ring. Und nach dem Ja ist der Abend noch lange nicht vorbei: Ihr stoßt im Whirlpool an, malt euch eure Zukunft aus und wacht am nächsten Morgen zum ersten Mal als Verlobte auf.',
                 ],
                 'images' => [
                     ['vibe-schlafzimmer-deko', 'Schlafzimmer mit Kronleuchter, Rosenblättern und Kamin-Bild auf dem TV'],
@@ -649,11 +649,11 @@ return [
             'why' => [
                 'title' => 'So plant ihr euren Antrag',
                 'items' => [
-                    ['title' => 'Die Überraschung vorbereiten', 'text' => 'Soll der Antrag eine Überraschung werden, schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+                    ['title' => 'Die Überraschung vorbereiten', 'text' => 'Soll der Antrag eine Überraschung werden? Schreibt uns vorher per WhatsApp oder E-Mail – gemeinsam sorgen wir dafür, dass euer Schatz bis zum großen Moment nichts ahnt.'],
                     ['title' => 'Ein Meer aus Lichtern', 'text' => 'Individuelle LED-Beleuchtung und 40 LED-Kerzen sind schon da. Bringt dazu Rosen, Herzballons oder eine Lichterkette mit eurer Frage mit.'],
-                    ['title' => 'Den richtigen Moment abwarten', 'text' => 'Beim Candle-Light-Dinner am Esstisch, auf der XXL-Couch oder im Whirlpool – ihr habt die ganze Nacht. Tipp: Den Ring lieber nicht mit ins Wasser nehmen.'],
-                    ['title' => 'Rosen aufs Bett, nicht ins Wasser', 'text' => 'Ein Herz aus Rosenblättern auf dem Bett sieht wunderschön aus. Ins Whirlpool-Wasser kommt bitte nichts, auch keine Rosenblätter.'],
-                    ['title' => 'Anstoßen nach dem Ja', 'text' => 'Bringt euren Lieblingssekt mit. Gläser sind da, eine Getränkepauschale gibt es nicht.'],
+                    ['title' => 'Den richtigen Moment abwarten', 'text' => 'Beim Candle-Light-Dinner am Esstisch, auf der XXL-Couch oder im warmen Whirlpool – ihr habt die ganze Nacht, um den perfekten Augenblick zu finden.'],
+                    ['title' => 'Ein Herz aus Rosen', 'text' => 'Ein Herz aus Rosenblättern auf dem Bett, Kerzenschein ringsum – so wird schon der erste Blick ins Schlafzimmer zum Gänsehautmoment.'],
+                    ['title' => 'Anstoßen nach dem Ja', 'text' => 'Bringt euren Lieblingssekt mit – die Gläser stehen schon bereit, eine Getränkepauschale gibt es nicht.'],
                     ['title' => 'Kein Heimweg, kein Taxi', 'text' => 'Ihr bleibt die ganze Nacht. Am nächsten Morgen findet ihr Cafés und Bäcker zu Fuß – für das erste Frühstück als Verlobte.'],
                 ],
                 'image' => 'paare-silhouette',
@@ -688,7 +688,7 @@ return [
                 'title' => 'Ein Geschenk, das man nicht einpacken kann',
                 'paras' => [
                     'Noch ein Parfum, noch ein Restaurantgutschein? Schenkt lieber eine Nacht, über die man noch lange redet: ein ganzes Apartment mit über 100 m², einem riesigen Whirlpool mit rund 37 °C und Ambiente-Licht im ganzen Studio.',
-                    'Ob romantisch zu zweit oder als Feier mit Freunden – buchbar ist das Studio für {capacity}. Feiern ist ausdrücklich erlaubt, nur bitte nicht laut.',
+                    'Ob romantisch zu zweit oder als Feier mit Freunden – buchbar ist das Studio für {capacity}. Hier wird gefeiert, angestoßen und gelacht, bis das Geburtstagskind glücklich ins Boxspringbett fällt.',
                 ],
                 'images' => [
                     ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'], // großes Bild (Nutzer 14.12.2026: getauscht)
@@ -699,8 +699,8 @@ return [
                 'title' => 'Ideen für euren Geburtstag',
                 'items' => [
                     ['title' => 'Torte um Mitternacht', 'text' => 'Bringt die Torte mit, versteckt sie in der Küche und zündet um Punkt 0 Uhr die Kerzen an. Teller, Gläser und Kaffeemaschine sind da.'],
-                    ['title' => 'Das Studio in Geburtstagsfarben', 'text' => 'Zahlenballons, Girlanden, Luftschlangen: Dekoriert, wie es dem Geburtstagskind gefällt. Nur ins Whirlpool-Wasser kommt nichts.'],
-                    ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Boxspringbett und ein entspannter Morgen, ausgecheckt wird {checkout}.'],
+                    ['title' => 'Das Studio in Geburtstagsfarben', 'text' => 'Zahlenballons, Girlanden, Luftschlangen: Dekoriert, wie es dem Geburtstagskind gefällt – damit schon der erste Blick ins Studio für große Augen sorgt.'],
+                    ['title' => 'Zu zweit: die Überraschungsnacht', 'text' => 'Sagt nur „Pack eine Tasche“ – den Rest erledigt das Studio: Whirlpool, Kerzenlicht, Boxspringbett und am Morgen ein Geburtstagskind, das am liebsten gar nicht mehr gehen will.'],
                     ['title' => 'Mit Freunden: Feiern im Private Spa', 'text' => 'Bis zu 8 Personen, 6 davon gleichzeitig im Whirlpool. Getränke und Snacks bringt ihr selbst mit, ohne Pauschale.'],
                     ['title' => 'Geburtstagsessen selbst gemacht', 'text' => 'Im PRETTY wartet ein großer Esstisch mit Kronleuchter, dazu Herd und Ofen. Im VIBE gibt es eine Küche mit Herd und Bartisch.'],
                     ['title' => 'Am Morgen danach', 'text' => 'Bäcker und Cafés sind zu Fuß erreichbar – für einen Geburtstag, der länger dauert als ein Abend.'],
@@ -746,11 +746,11 @@ return [
                 'title' => 'Ideen für euren Jahrestag',
                 'items' => [
                     ['title' => 'Zurück zum ersten Date', 'text' => 'Kocht das Essen von eurem ersten Date nach oder bringt den Wein mit, den ihr damals getrunken habt. Küche, Gläser und Geschirr sind da.'],
-                    ['title' => 'Eure Geschichte an der Wand', 'text' => 'Hängt eine Girlande mit euren schönsten Fotos aus den gemeinsamen Jahren auf. Deko dürft ihr mitbringen – nur ins Whirlpool-Wasser kommt nichts.'],
-                    ['title' => 'Candle-Light-Dinner oder Restaurant', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter. Lieber essen gehen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in: {checkin}.'],
+                    ['title' => 'Eure Geschichte an der Wand', 'text' => 'Hängt eine Girlande mit euren schönsten Fotos aus den gemeinsamen Jahren auf – ein kleiner Spaziergang durch eure Geschichte, mitten im Studio.'],
+                    ['title' => 'Candle-Light-Dinner oder Restaurant', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter. Lieber essen gehen? Restaurants in Hohenfelde erreicht ihr zu Fuß – und danach wartet der Whirlpool auf euch.'],
                     ['title' => 'Anstoßen auf die nächsten Jahre', 'text' => 'Bringt euren Lieblingssekt mit und stoßt im warmen Whirlpool an. Eine Getränkepauschale gibt es nicht.'],
                     ['title' => 'Kaminfeuer und Kerzenlicht', 'text' => 'Lasst auf dem großen TV am Whirlpool ein Kaminfeuer laufen, stellt die LED-Beleuchtung auf eure Farbe und schaltet die 40 LED-Kerzen an.'],
-                    ['title' => 'Als Überraschung', 'text' => 'Ihr wollt euren Schatz überraschen? Schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+                    ['title' => 'Als Überraschung', 'text' => 'Ihr wollt euren Schatz überraschen? Schreibt uns vorher per WhatsApp oder E-Mail – gemeinsam sorgen wir dafür, dass die Überraschung gelingt.'],
                 ],
                 'image' => 'pretty-wohnzimmer-deko',
                 'image_alt' => 'Wohnzimmer mit Ecksofa, Kerzen auf dem Couchtisch und Herzballons an der Decke',

@@ -391,8 +391,8 @@ return [
             'intro' => [
                 'title' => 'More than dinner for two',
                 'paras' => [
-                    'Roses, restaurant, bill – and the evening is over by eleven? Not this year. You check in in the evening, and from then on the apartment is all yours: over 100 m², a large whirlpool at around 37 °C, your own kitchen and a box-spring bed. Nobody knocks, nobody clears the table.',
-                    'You decide what the evening looks like: with your decorations, your drinks and at your own pace. And the next morning you don’t have to be anywhere – check-out is {checkout}.',
+                    'Roses, restaurant, bill – and by eleven the evening is over? Not this year. This time a whole apartment is yours: over 100 m², a large whirlpool at around 37 °C, your own kitchen and a box-spring bed. Nobody knocks, nobody clears the table, nobody is waiting for your seats.',
+                    'You decide what the evening looks like: with your decorations, your drinks and at your own pace. First into the warm water, then onto the sofa, later back in again – and in the morning you wake up side by side instead of hunting for a taxi home in the middle of the night.',
                 ],
                 'images' => [
                     [1 => 'Bedroom with chandelier, candles and rose petals on the bed'],
@@ -403,11 +403,11 @@ return [
                 'title' => 'Ideas for your Valentine’s Day',
                 'items' => [
                     ['title' => 'Candlelight dinner, home-cooked', 'text' => 'In PRETTY a large dining table awaits under the chandelier, plus a kitchen with hob and oven (VIBE has a hob). Cook your favourite meal together – glasses and dishes are there.'],
-                    ['title' => 'Dinner out first, then dive in', 'text' => 'Rather be cooked for? Restaurants in Hohenfelde are within walking distance. Check-in is {checkin} – after that the whirlpool is waiting for you.'],
-                    ['title' => 'Decorated for the two of you', 'text' => 'Heart balloons, candles, roses on the bed, a garland with your photos: bring whatever suits you. Just keep everything out of the whirlpool water – even rose petals.'],
-                    ['title' => 'Your bubbly, your chocolates', 'text' => 'Simply bring your favourite sparkling wine, cocktail ingredients or strawberries. There’s no drinks menu and no drinks package.'],
+                    ['title' => 'Dinner out first, then dive in', 'text' => 'Rather have someone cook for you? You can reach restaurants in Hohenfelde on foot. Afterwards you head back full and happy – and the whirlpool is already waiting for you.'],
+                    ['title' => 'Decorated for the two of you', 'text' => 'Heart balloons, candles, roses on the bed, a garland with your favourite photos: bring whatever suits you and turn the studio into your very own love nest.'],
+                    ['title' => 'Your bubbly, your chocolates', 'text' => 'Simply bring your favourite bubbly, ingredients for cocktails or strawberries. No drinks menu, no package – you enjoy exactly what you love most.'],
                     ['title' => 'Fireplace by the whirlpool', 'text' => 'A large TV hangs right next to the whirlpool (75″ in PRETTY, 65″ in VIBE). Put a crackling fire on the screen, set the LED lighting to your colour and switch on the 40 LED candles.'],
-                    ['title' => 'Sleep in, then breakfast around the corner', 'text' => 'Check-out is {checkout}. We don’t serve breakfast, but there are cafés nearby – your host will gladly share his tips.'],
+                    ['title' => 'Sleep in, then breakfast around the corner', 'text' => 'Wake up at your leisure, cuddle a little longer – and then off to one of the cosy cafés nearby. Your host is happy to share his tips.'],
                 ],
                 'image_alt' => 'Couple silhouette toasting in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
             ],
@@ -440,7 +440,7 @@ return [
                 'title' => 'Why only two hours?',
                 'paras' => [
                     'A private spa is usually booked for a few hours. You’ve barely warmed up and you’re already checking the time. With us you book a whole night – and the whirlpool is only part of it.',
-                    'You check in in the evening (check-in {checkin}) and have over 100 m² to yourselves: whirlpool, living room with XXL couch, kitchen, shower room and a bedroom with a box-spring bed. Into the water, out onto the sofa, back in again. And when you get tired, the bed is just a few steps away.',
+                    'From the evening on, over 100 m² are yours: whirlpool, living room with XXL couch, kitchen, shower room and a bedroom with a box-spring bed. Into the water, out onto the couch, back in again. And when you get tired, the bed is just a few steps away.',
                 ],
                 'images' => [
                     [1 => 'Illuminated whirlpool with candle, heart balloons and fireplace on the TV in Studio VIBE'],
@@ -450,7 +450,7 @@ return [
             'why' => [
                 'title' => 'Your overnight private spa',
                 'items' => [
-                    ['title' => 'Bathe as often as you like', 'text' => 'No time slot ticking away. The whirlpool is around 37 °C and is yours from check-in to check-out.'],
+                    ['title' => 'Bathe as often as you like', 'text' => 'No time slot running out, no knock on the door. The whirlpool at around 37 °C is yours from the evening until the next morning.'],
                     ['title' => 'Fresh water for every booking', 'text' => 'Before every stay the whirlpool is disinfected and refilled with fresh water. You never bathe in the previous guests’ water.'],
                     ['title' => 'A whole apartment instead of one room', 'text' => 'Over 100 m² just for you, right in Hamburg-Hohenfelde: living room, bedroom, kitchen and shower room. No reception, no other guests.'],
                     ['title' => 'The mood you want', 'text' => 'Individual LED lighting, 40 LED candles and a large TV right by the whirlpool showing a flickering fireplace.'],
@@ -479,7 +479,7 @@ return [
                 'title' => 'The hen party everyone will talk about for ages',
                 'paras' => [
                     'No packed club, no bar where you can’t hear yourselves speak. At a hen party at WhirlStudio you have over 100 m² just for you: a huge whirlpool where 6 of you fit at once, an XXL couch, large TVs and your own kitchen.',
-                    'Celebrating is explicitly allowed – just please keep the noise down. You bring your own drinks, snacks and decorations, with no drinks package. And if anyone wants to head out later: the Lange Reihe and the Outer Alster are within walking distance.',
+                    'This is the place to celebrate, laugh and raise a glass to the bride. You bring your own drinks, snacks and decorations, with no package at all. And if you fancy heading out later: Lange Reihe and the Outer Alster are within walking distance.',
                 ],
                 'images' => [
                     [1 => 'Silhouettes: bride with veil and friends toasting on the sofa – living room in Studio PRETTY with balloons and candles'],
@@ -490,7 +490,7 @@ return [
                 'title' => 'Ideas for your hen party',
                 'items' => [
                     ['title' => 'Bubbly reception in the whirlpool', 'text' => 'Toast the bride right after arrival – in the whirlpool at around 37 °C, where 6 of you fit at once. Glasses are there, you bring the bubbly.'],
-                    ['title' => 'Everything in bride style', 'text' => 'Sash, balloons, garlands, a photo wall: bring whatever you’ve planned for the bride and decorate the whole studio. Just keep everything out of the whirlpool water.'],
+                    ['title' => 'Everything in bride style', 'text' => 'Sash, balloons, garlands, a photo wall: bring whatever you’ve planned for the bride and turn the whole studio into her stage.'],
                     ['title' => 'Games around the XXL couch', 'text' => 'How well do you know the bride? Quiz, bingo or a wedding dress made of toilet paper – on and around the XXL couch there’s room for all of you.'],
                     ['title' => 'Pizza, finger food or home-cooked', 'text' => 'Order food in or cook together: PRETTY has a large dining table, hob and oven, VIBE a kitchen with hob and bar table.'],
                     ['title' => 'Head into town later', 'text' => 'The Lange Reihe and the Outer Alster are within walking distance, the underground is approx. 5 minutes away. And when you come back, the whirlpool is waiting.'],
@@ -519,7 +519,7 @@ return [
                 'title' => 'The moment belongs to you alone',
                 'paras' => [
                     'A proposal in a full restaurant? A dream for some, a nightmare for many. At WhirlStudio you’re completely on your own: a whole apartment, no other guests and nobody walking round the corner at the wrong moment.',
-                    'You prepare everything just the way you imagine it – candles, roses, your playlist, the ring. And after the “yes” you simply stay: with bubbly in the whirlpool and no rush the next morning, check-out is {checkout}.',
+                    'You prepare everything just the way you imagine it – candles, roses, your playlist, the ring. And after the “yes” the evening is far from over: you raise a glass in the whirlpool, dream up your future together and wake up the next morning engaged for the very first time.',
                 ],
                 'images' => [
                     [1 => 'Bedroom with chandelier, rose petals and fireplace image on the TV'],
@@ -529,11 +529,11 @@ return [
             'why' => [
                 'title' => 'How to plan your proposal',
                 'items' => [
-                    ['title' => 'Preparing the surprise', 'text' => 'If the proposal is meant to be a surprise, message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
+                    ['title' => 'Preparing the surprise', 'text' => 'Should the proposal be a surprise? Message us beforehand via WhatsApp or email – together we’ll make sure your partner suspects nothing until the big moment.'],
                     ['title' => 'A sea of lights', 'text' => 'Individual LED lighting and 40 LED candles are already there. Add roses, heart balloons or fairy lights spelling out your question.'],
-                    ['title' => 'Waiting for the right moment', 'text' => 'At a candlelight dinner at the dining table, on the XXL couch or in the whirlpool – you have the whole night. Tip: better not take the ring into the water.'],
-                    ['title' => 'Roses on the bed, not in the water', 'text' => 'A heart of rose petals on the bed looks beautiful. Please don’t put anything into the whirlpool water, not even rose petals.'],
-                    ['title' => 'A toast after the “yes”', 'text' => 'Bring your favourite bubbly. Glasses are there, and there’s no drinks package.'],
+                    ['title' => 'Waiting for the right moment', 'text' => 'At a candlelight dinner at the dining table, on the XXL couch or in the warm whirlpool – you have the whole night to find the perfect moment.'],
+                    ['title' => 'A heart of roses', 'text' => 'A heart of rose petals on the bed, candlelight all around – even the first glance into the bedroom becomes a goosebumps moment.'],
+                    ['title' => 'A toast after the “yes”', 'text' => 'Bring your favourite bubbly – the glasses are already waiting, and there’s no drinks package.'],
                     ['title' => 'No journey home, no taxi', 'text' => 'You stay the whole night. The next morning you’ll find cafés and bakeries within walking distance – for your first breakfast as an engaged couple.'],
                 ],
                 'image_alt' => 'Couple silhouette toasting in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
@@ -569,11 +569,11 @@ return [
                 'title' => 'Ideas for your anniversary',
                 'items' => [
                     ['title' => 'Back to your first date', 'text' => 'Cook the meal from your first date or bring the wine you drank back then. Kitchen, glasses and dishes are there.'],
-                    ['title' => 'Your story on the wall', 'text' => 'Hang up a garland with your favourite photos from your years together. You’re welcome to bring decorations – just nothing into the whirlpool water.'],
-                    ['title' => 'Candlelight dinner or restaurant', 'text' => 'In PRETTY, a large dining table awaits under the chandelier. Rather eat out? In Hohenfelde you can reach restaurants on foot. Check-in: {checkin}.'],
+                    ['title' => 'Your story on the wall', 'text' => 'Hang up a garland with your favourite photos from your years together – a little stroll through your story, right in the middle of the studio.'],
+                    ['title' => 'Candlelight dinner or restaurant', 'text' => 'In PRETTY, a large dining table awaits under the chandelier. Rather eat out? You can reach restaurants in Hohenfelde on foot – and afterwards the whirlpool is waiting for you.'],
                     ['title' => 'A toast to the years ahead', 'text' => 'Bring your favourite bubbly and raise a glass in the warm whirlpool. There’s no drinks package.'],
                     ['title' => 'Fireplace and candlelight', 'text' => 'Play a fireplace on the big TV by the whirlpool, set the LED lighting to your colour and switch on the 40 LED candles.'],
-                    ['title' => 'As a surprise', 'text' => 'Want to surprise your partner? Message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
+                    ['title' => 'As a surprise', 'text' => 'Want to surprise your partner? Message us beforehand via WhatsApp or email – together we’ll make sure the surprise works out.'],
                 ],
                 'image_alt' => 'Living room with corner sofa, candles on the coffee table and heart balloons on the ceiling',
             ],
@@ -597,7 +597,7 @@ return [
                 'title' => 'A gift you can’t wrap',
                 'paras' => [
                     'Another perfume, another restaurant voucher? Instead, give a night people will talk about for a long time: a whole apartment of over 100 m², a huge whirlpool at around 37 °C and ambient lighting throughout the studio.',
-                    'Romantic for two or a celebration with friends – the studio can be booked for {capacity}. Celebrating is explicitly allowed – just please keep the noise down.',
+                    'Whether romantic for two or a celebration with friends – the studio can be booked for {capacity}. Here you celebrate, toast and laugh until the birthday girl or boy falls happily into the box-spring bed.',
                 ],
                 'images' => [
                     [1 => 'Couple silhouettes: she brings a cake with a sparkler, he cheers – in front of the whirlpool, surrounded by balloons and candles'],
@@ -608,8 +608,8 @@ return [
                 'title' => 'Ideas for your birthday',
                 'items' => [
                     ['title' => 'Cake at midnight', 'text' => 'Bring the cake, hide it in the kitchen and light the candles at exactly midnight. Plates, glasses and a coffee machine are there.'],
-                    ['title' => 'The studio in birthday colours', 'text' => 'Number balloons, garlands, streamers: decorate the way the birthday person likes it. Just keep everything out of the whirlpool water.'],
-                    ['title' => 'For two: the surprise night', 'text' => 'Just say “pack a bag” – the studio does the rest: whirlpool, box-spring bed and a relaxed morning, with check-out {checkout}.'],
+                    ['title' => 'The studio in birthday colours', 'text' => 'Number balloons, garlands, streamers: decorate however the birthday girl or boy likes – so that the very first look into the studio makes their eyes light up.'],
+                    ['title' => 'For two: the surprise night', 'text' => 'Just say “pack a bag” – the studio takes care of the rest: whirlpool, candlelight, a box-spring bed and in the morning a birthday girl or boy who’d rather not leave at all.'],
                     ['title' => 'With friends: celebrating in the private spa', 'text' => 'Up to 8 people, 6 of them in the whirlpool at once. You bring your own drinks and snacks, with no drinks package.'],
                     ['title' => 'A home-made birthday dinner', 'text' => 'In PRETTY a large dining table with chandelier awaits, plus hob and oven. VIBE has a kitchen with hob and bar table.'],
                     ['title' => 'The morning after', 'text' => 'Bakeries and cafés are within walking distance – for a birthday that lasts longer than one evening.'],
