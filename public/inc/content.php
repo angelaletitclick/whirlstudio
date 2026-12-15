@@ -461,7 +461,7 @@ return [
         // Nur Fakten aus dieser Datei (Ausstattung, Zeiten, Regeln), Preise aus Smoobu (geprüft 10.12.2026).
         // TODO Kunde: Texte freigeben, vor dem Livegang Valentinspreise in Smoobu erneut prüfen. Ziel laut Fahrplan: live bis 10.01.2027.
         'valentinstag-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'menu'     => true,
             'audience' => ['paare'],
             'nav'      => 'Valentinstag',
@@ -520,7 +520,7 @@ return [
         // Bewusst ohne Preisvergleich mit anderen Anbietern (Fahrplan: „3 Std. für 500 €“): fremde Preise stehen nicht in content.php
         // und vergleichende Werbung muss nachprüfbar sein (UWG § 6). TODO Kunde: Vergleich mit Quelle liefern, falls gewünscht.
         'private-spa-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'menu'     => false,
             'audience' => ['paare', 'gruppen'],
             'nav'      => 'Private Spa über Nacht',
@@ -569,7 +569,7 @@ return [
         // ENTWURF 14.12.2026 (Nutzer: Seiten für JGA, Heiratsantrag und Geburtstag anlegen). Nur Fakten aus dieser Datei.
         // TODO Kunde: Texte freigeben. Ziel laut Fahrplan: JGA bis Ende Januar, Antrag und Geburtstag im Februar 2027.
         'junggesellinnenabschied-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'chip'     => 'Junggesellinnenabschied', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['gruppen'],
@@ -620,7 +620,7 @@ return [
 
         // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
         'heiratsantrag-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'chip'     => 'Antrag', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['paare'],
@@ -669,7 +669,7 @@ return [
 
         // ENTWURF 14.12.2026. TODO Kunde: Texte freigeben.
         'geburtstag-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'chip'     => 'Geburtstag', // Kapsel auf /paare bzw. /gruppen wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['paare', 'gruppen'],
@@ -717,7 +717,7 @@ return [
 
         // ENTWURF 15.12.2026 (Nutzer: „Jahrestag klingt gut“). Nur Fakten aus dieser Datei. TODO Kunde: Texte freigeben.
         'jahrestag-hamburg' => [
-            'live'     => false,
+            'live'     => true,
             'chip'     => 'Jahrestag', // Kapsel auf /paare wird zum Link, sobald live
             'menu'     => false,
             'audience' => ['paare'],
