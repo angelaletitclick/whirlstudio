@@ -149,6 +149,7 @@ return [
 
     'trust' => [
         'title' => 'Auch auf Booking.com',
+        'title_airbnb' => 'Auch auf Airbnb',
     ],
 
     // Hero-Fakten (Start- und Zielgruppenseiten): die drei Unterschiede zu Private Spas im Stundentakt.

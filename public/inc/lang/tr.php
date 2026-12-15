@@ -38,7 +38,7 @@ return [
     ],
 
     'reels' => ['title' => 'Instagram’da WhirlStudio'],
-    'trust' => ['title' => 'Booking.com’da da'],
+    'trust' => ['title' => 'Booking.com’da da', 'title_airbnb' => 'Airbnb’de de'],
 
     'hero_facts' => ['Bütün gece, çıkış saat 10:00’a kadar', 'Sadece size ait 100 m²’den fazla alan', 'Kendi içecekleriniz ve süsleriniz serbest'],
 

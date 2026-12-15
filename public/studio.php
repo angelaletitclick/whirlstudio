@@ -96,4 +96,4 @@ page_start([
 
 <?php part('closing', ['image' => $s['gallery'][0][0] ?? 'pool-herz' /* = bisheriges Abschlussbild (Reihenfolge 03.12.2026 gedreht) */, 'alt' => $s['gallery'][0][1] ?? '', 'book' => '#kalender', 'eyebrow' => t('studio') . ' ' . $s['name'], 'title' => $C['occasions']['default']['title']]); ?>
 
-<?php page_end(['path' => '/' . $slug]); ?>
+<?php page_end(['path' => '/' . $slug, 'trust' => $slug]); ?>

@@ -37,7 +37,7 @@ return [
     ],
 
     'reels' => ['title' => 'WhirlStudio on Instagram'],
-    'trust' => ['title' => 'Also on Booking.com'],
+    'trust' => ['title' => 'Also on Booking.com', 'title_airbnb' => 'Also on Airbnb'],
 
     'hero_facts' => ['The whole night, check-out by 10 am', 'Over 100 m² just for you', 'Your own drinks & decorations welcome'],
 

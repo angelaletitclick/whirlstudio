@@ -8,7 +8,10 @@ $a = $C['address'];
 
 <footer class="site-footer" id="kontakt">
   <div class="wrap">
-    <?php $tr = $C['studios']['pretty']['review']; ?>
+    <?php /* Footer-Bewertung: PRETTY (Booking), auf /vibe die von VIBE (Airbnb, Nutzer 15.12.2026) */
+    $trS = $C['studios'][$meta['trust'] ?? 'pretty'] ?? $C['studios']['pretty'];
+    $tr = $trS['review'] ?: $C['studios']['pretty']['review'];
+    $trAir = $tr['source'] === 'Airbnb'; ?>
     <?php if (!$landing): ?>
     <div class="site-footer__grid<?= !empty($C['partners']) ? ' site-footer__grid--5' : '' ?>">
       <div>
@@ -55,11 +58,11 @@ $a = $C['address'];
     <?php endif; ?>
     <?php /* Booking-Bewertung (PRETTY) auf allen Seiten (Nutzer 03.12.2026) */ ?>
     <?php if ($tr): ?>
-    <a class="trust" href="<?= e($tr['url']) ?>" target="_blank" rel="noopener">
-      <span class="trust__logo" aria-hidden="true">Booking<span>.com</span></span>
+    <a class="trust<?= $trAir ? ' trust--airbnb' : '' ?>" href="<?= e($tr['url']) ?>" target="_blank" rel="noopener">
+      <span class="trust__logo" aria-hidden="true"><?php if ($trAir): ?>airbnb<?php else: ?>Booking<span>.com</span><?php endif; ?></span>
       <span class="trust__score"><?= e($tr['score']) ?></span>
-      <span class="trust__txt"><strong><?= e($C['trust']['title']) ?>: <?= e($tr['label']) ?></strong>
-        <span><?= e(t('trust_meta', ['n' => (int) $tr['count'], 'studio' => 'PRETTY', 'date' => $tr['date']])) ?></span></span>
+      <span class="trust__txt"><strong><?= e($C['trust'][$trAir ? 'title_airbnb' : 'title']) ?>: <?= e($tr['label']) ?></strong>
+        <span><?= e(t('trust_meta', ['n' => (int) $tr['count'], 'studio' => $trS['review'] ? $trS['name'] : 'PRETTY', 'date' => $tr['date']])) ?></span></span>
     </a>
     <?php endif; ?>
     <div class="site-footer__legal">
