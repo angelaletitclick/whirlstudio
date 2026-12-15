@@ -545,6 +545,45 @@ return [
             'closing' => 'Kendi jakuzinizle “evet”iniz',
         ],
 
+        'jahrestag-hamburg' => [
+            'nav'      => 'Yıl dönümü',
+            'title'    => 'Hamburg’da yıl dönümü – kendi jakuzinizle konaklama | WhirlStudio',
+            'description' => 'Hamburg’da yıl dönümü ya da evlilik yıl dönümü: kendi jakuzisi olan bütün bir daire, mum ışığı ve bütün gece ikiniz için. Gecelik {price_week}’dan başlayan fiyatlarla.',
+            'eyebrow'  => 'Yıl dönümü · Hamburg',
+            'h1'       => 'Hamburg’da yıl dönümünüzü kutlayın – kendi jakuzinizle',
+            'lead'     => 'Bir yıl, beş ya da yirmi: yıl dönümünüzü veya evlilik yıl dönümünüzü sadece ikinizin olduğu yerde kutlayın – kendi jakuzinizle, mum ışığında ve bütün gece sizin.',
+            'lead_short' => 'İki kişilik yıl dönümünüz – jakuziyle ve bütün gece sizin.',
+            'hero_alt' => 'Mumlu ve kalp balonlu jakuzi, önünde köpüklü şarap ve çilekli küçük bir masa',
+            'intro' => [
+                'title' => 'Gündelik hayattan uzak, baş başa zaman',
+                'paras' => [
+                    'İş, randevular, çamaşır yığını – gündelik hayatta baş başa geçen zaman çoğu zaman kısa kalır. Yıl dönümünüz bunu değiştirmek için mükemmel bir fırsat: bir gece boyunca 100 m²’yi aşan bütün bir daire, yaklaşık 37 °C’lik büyük bir jakuzi, ambiyans ışığı ve bir boxspring yatak sizin.',
+                    'Akşam giriş yapıyor, kapıyı arkanızdan kapatıyor ve nihayet birbirinize zaman ayırıyorsunuz. Ertesi sabah doyasıya uyuyabilirsiniz – çıkış {checkout}.',
+                ],
+                'images' => [
+                    [1 => 'Beyaz sandalyeli, avizeli ve aynalı yemek odası'],
+                    [1 => 'Boxspring yataklı, koltuklu ve gül yapraklarından kalpli yatak odası'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Yıl dönümünüz için fikirler',
+                'items' => [
+                    ['title' => 'İlk buluşmaya dönüş', 'text' => 'İlk buluşmanızdaki yemeği yeniden pişirin ya da o zaman içtiğiniz şarabı getirin. Mutfak, bardaklar ve tabaklar hazır.'],
+                    ['title' => 'Duvarda sizin hikâyeniz', 'text' => 'Birlikte geçirdiğiniz yıllardan en güzel fotoğraflarınızla bir süs zinciri asın. Süs getirebilirsiniz – yalnızca jakuzi suyuna hiçbir şey konmaz.'],
+                    ['title' => 'Mum ışığında akşam yemeği ya da restoran', 'text' => 'PRETTY’de avizenin altında büyük bir yemek masası sizi bekliyor. Dışarıda yemeyi mi tercih edersiniz? Hohenfelde’deki restoranlara yürüyerek ulaşabilirsiniz. Giriş: {checkin}.'],
+                    ['title' => 'Önümüzdeki yıllara kadeh kaldırın', 'text' => 'En sevdiğiniz köpüklü şarabı getirin ve sıcak jakuzide kadeh tokuşturun. İçecek paketi yok.'],
+                    ['title' => 'Şömine ateşi ve mum ışığı', 'text' => 'Jakuzinin yanındaki büyük TV’de şömine ateşi açın, LED aydınlatmayı sevdiğiniz renge ayarlayın ve 40 LED mumu yakın.'],
+                    ['title' => 'Sürpriz olarak', 'text' => 'Sevgilinize sürpriz mi yapmak istiyorsunuz? Bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+                ],
+                'image_alt' => 'Köşe koltuklu, sehpasında mumlar ve tavanında kalp balonlar olan oturma odası',
+            ],
+            'faq_extra' => [
+                ['q' => 'Yıl dönümü için bir gece ne kadar?', 'a' => '2 kişi için hafta içi bir gece {price_week}, cumadan pazara hafta sonu 2 gece için {price_weekend}. Tüm fiyatlara %7 KDV ve Hamburg turist vergisi dahildir.'],
+                ['q' => 'Stüdyoyu sürpriz olarak hazırlayabilir miyim?', 'a' => 'Bize önceden WhatsApp veya e-posta ile yazın. İsterseniz yüz yüze karşılama olmadan da giriş yapılabilir – neyin mümkün olduğunu birlikte konuşuruz.'],
+            ],
+            'closing' => 'Yıl dönümünüzü kendi jakuzinizle kutlayın',
+        ],
+
         'geburtstag-hamburg' => [
             'nav'      => 'Doğum günü',
             'title'    => 'Hamburg’da doğum günü kutlayın – jakuzili özel spa | WhirlStudio',

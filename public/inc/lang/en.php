@@ -545,6 +545,45 @@ return [
             'closing' => 'Your “yes” with your own whirlpool',
         ],
 
+        'jahrestag-hamburg' => [
+            'nav'      => 'Anniversary',
+            'title'    => 'Anniversary in Hamburg – an overnight stay with your own whirlpool | WhirlStudio',
+            'description' => 'Anniversary or wedding anniversary in Hamburg: a whole apartment with your own whirlpool, candlelight and the whole night for the two of you. From {price_week} per night.',
+            'eyebrow'  => 'Anniversary · Hamburg',
+            'h1'       => 'Celebrate your anniversary in Hamburg – with your own whirlpool',
+            'lead'     => 'One year, five or twenty: celebrate your anniversary or wedding anniversary where it’s just the two of you – with your own whirlpool, candlelight and the whole night to yourselves.',
+            'lead_short' => 'Your anniversary for two – with a whirlpool and the whole night.',
+            'hero_alt' => 'Whirlpool with candles and a heart balloon, in front of it a small table with bubbly and strawberries',
+            'intro' => [
+                'title' => 'Time for two, far from everyday life',
+                'paras' => [
+                    'Work, appointments, piles of laundry – in everyday life, time together often falls short. Your anniversary is the perfect occasion to change that: for one night, a whole apartment of over 100 m² is yours, with a large whirlpool at around 37 °C, ambient lighting and a box-spring bed.',
+                    'You check in in the evening, close the door behind you and finally have time for each other. The next morning you can sleep in – check-out is {checkout}.',
+                ],
+                'images' => [
+                    [1 => 'Dining room with white chairs, chandelier and mirrors'],
+                    [1 => 'Bedroom with box-spring bed, armchair and a heart of rose petals'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Ideas for your anniversary',
+                'items' => [
+                    ['title' => 'Back to your first date', 'text' => 'Cook the meal from your first date or bring the wine you drank back then. Kitchen, glasses and dishes are there.'],
+                    ['title' => 'Your story on the wall', 'text' => 'Hang up a garland with your favourite photos from your years together. You’re welcome to bring decorations – just nothing into the whirlpool water.'],
+                    ['title' => 'Candlelight dinner or restaurant', 'text' => 'In PRETTY, a large dining table awaits under the chandelier. Rather eat out? In Hohenfelde you can reach restaurants on foot. Check-in: {checkin}.'],
+                    ['title' => 'A toast to the years ahead', 'text' => 'Bring your favourite bubbly and raise a glass in the warm whirlpool. There’s no drinks package.'],
+                    ['title' => 'Fireplace and candlelight', 'text' => 'Play a fireplace on the big TV by the whirlpool, set the LED lighting to your colour and switch on the 40 LED candles.'],
+                    ['title' => 'As a surprise', 'text' => 'Want to surprise your partner? Message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
+                ],
+                'image_alt' => 'Living room with corner sofa, candles on the coffee table and heart balloons on the ceiling',
+            ],
+            'faq_extra' => [
+                ['q' => 'How much does a night for our anniversary cost?', 'a' => 'For 2 people, one night during the week costs {price_week}, the weekend from Friday to Sunday {price_weekend} for 2 nights. All prices incl. 7% VAT and the Hamburg tourist tax.'],
+                ['q' => 'Can I prepare the studio as a surprise?', 'a' => 'Message us beforehand via WhatsApp or email. On request, arrival is also possible without a personal check-in – we’ll work out together what’s possible.'],
+            ],
+            'closing' => 'Celebrate your anniversary with your own whirlpool',
+        ],
+
         'geburtstag-hamburg' => [
             'nav'      => 'Birthday',
             'title'    => 'Celebrate your birthday in Hamburg – private spa with whirlpool | WhirlStudio',

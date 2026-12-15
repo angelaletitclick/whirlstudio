@@ -714,6 +714,54 @@ return [
             ],
             'closing' => 'Feiert euren Geburtstag mit eigenem Whirlpool',
         ],
+
+        // ENTWURF 15.12.2026 (Nutzer: „Jahrestag klingt gut“). Nur Fakten aus dieser Datei. TODO Kunde: Texte freigeben.
+        'jahrestag-hamburg' => [
+            'live'     => false,
+            'chip'     => 'Jahrestag', // Kapsel auf /paare wird zum Link, sobald live
+            'menu'     => false,
+            'audience' => ['paare'],
+            'nav'      => 'Jahrestag',
+            'title'    => 'Jahrestag in Hamburg – Übernachtung mit eigenem Whirlpool | WhirlStudio',
+            'description' => 'Jahrestag oder Hochzeitstag in Hamburg: ein ganzes Apartment mit eigenem Whirlpool, Kerzenlicht und der ganzen Nacht für euch zwei. Ab {price_week} pro Nacht.',
+            'eyebrow'  => 'Jahrestag · Hamburg',
+            'h1'       => 'Jahrestag in Hamburg feiern – mit eigenem Whirlpool',
+            'lead'     => 'Ein Jahr, fünf oder zwanzig: Feiert euren Jahrestag oder Hochzeitstag dort, wo nur ihr zwei seid – mit eigenem Whirlpool, Kerzenlicht und der ganzen Nacht für euch.',
+            'lead_short' => 'Euer Jahrestag zu zweit – mit Whirlpool und der ganzen Nacht.',
+            'hero'     => 'romantik-pool',
+            'hero_m'   => 'romantik-hochkant',
+            'hero_alt' => 'Whirlpool mit Kerzen und Herzballon, davor ein Tischchen mit Sekt und Erdbeeren',
+            'intro' => [
+                'title' => 'Zeit zu zweit, ganz ohne Alltag',
+                'paras' => [
+                    'Arbeit, Termine, Wäscheberg – im Alltag kommt die Zweisamkeit oft zu kurz. Euer Jahrestag ist der perfekte Anlass, das zu ändern: Eine Nacht lang gehört euch ein ganzes Apartment mit über 100 m², einem großen Whirlpool mit rund 37 °C, Ambiente-Licht und einem Boxspringbett.',
+                    'Ihr checkt am Abend ein, macht die Tür hinter euch zu und habt endlich Zeit füreinander. Am nächsten Morgen dürft ihr ausschlafen – ausgecheckt wird {checkout}.',
+                ],
+                'images' => [
+                    ['pretty-esszimmer', 'Esszimmer mit weißen Stühlen, Kronleuchter und Spiegeln'],
+                    ['pretty-schlafzimmer', 'Schlafzimmer mit Boxspringbett, Sessel und Herz aus Rosenblättern'],
+                ],
+            ],
+            'why' => [
+                'title' => 'Ideen für euren Jahrestag',
+                'items' => [
+                    ['title' => 'Zurück zum ersten Date', 'text' => 'Kocht das Essen von eurem ersten Date nach oder bringt den Wein mit, den ihr damals getrunken habt. Küche, Gläser und Geschirr sind da.'],
+                    ['title' => 'Eure Geschichte an der Wand', 'text' => 'Hängt eine Girlande mit euren schönsten Fotos aus den gemeinsamen Jahren auf. Deko dürft ihr mitbringen – nur ins Whirlpool-Wasser kommt nichts.'],
+                    ['title' => 'Candle-Light-Dinner oder Restaurant', 'text' => 'Im PRETTY wartet ein großer Esstisch unter dem Kronleuchter. Lieber essen gehen? In Hohenfelde erreicht ihr Restaurants zu Fuß. Check-in: {checkin}.'],
+                    ['title' => 'Anstoßen auf die nächsten Jahre', 'text' => 'Bringt euren Lieblingssekt mit und stoßt im warmen Whirlpool an. Eine Getränkepauschale gibt es nicht.'],
+                    ['title' => 'Kaminfeuer und Kerzenlicht', 'text' => 'Lasst auf dem großen TV am Whirlpool ein Kaminfeuer laufen, stellt die LED-Beleuchtung auf eure Farbe und schaltet die 40 LED-Kerzen an.'],
+                    ['title' => 'Als Überraschung', 'text' => 'Ihr wollt euren Schatz überraschen? Schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+                ],
+                'image' => 'pretty-wohnzimmer-deko',
+                'image_alt' => 'Wohnzimmer mit Ecksofa, Kerzen auf dem Couchtisch und Herzballons an der Decke',
+            ],
+            'faq' => ['mitbringen', 'inklusive', 'ankunft', 'storno'],
+            'faq_extra' => [
+                ['q' => 'Was kostet eine Nacht zum Jahrestag?', 'a' => 'Für 2 Personen kostet eine Nacht unter der Woche {price_week}, das Wochenende von Freitag bis Sonntag {price_weekend} für 2 Nächte. Alle Preise inkl. 7 % MwSt. und Hamburger Touristensteuer.'],
+                ['q' => 'Kann ich das Studio als Überraschung vorbereiten?', 'a' => 'Schreibt uns vorher per WhatsApp oder E-Mail. Auf Wunsch geht die Ankunft auch ohne persönlichen Check-in – wir klären gemeinsam, was möglich ist.'],
+            ],
+            'closing' => 'Feiert euren Jahrestag mit eigenem Whirlpool',
+        ],
     ],
 
 
