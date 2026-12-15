@@ -209,7 +209,7 @@ return [
 
     'occasions' => [
         'default'      => ['title' => 'Your night with your own whirlpool', 'lead' => 'An overnight stay in a private spa – right in the heart of Hamburg.'],
-        'geburtstag'   => ['title' => 'The perfect birthday gift', 'lead' => 'Surprise your favourite person with a night with their own whirlpool.'],
+        'geburtstag'   => ['title' => 'The perfect birthday gift', 'lead' => 'Surprise your favourite person with a night with a private whirlpool.'],
         'jahrestag'    => ['title' => 'Your anniversary with your own whirlpool', 'lead' => 'Togetherness and relaxation – right in the heart of Hamburg.'],
         'antrag'       => ['title' => 'A proposal you’ll never forget', 'lead' => 'A romantic hideaway with your own whirlpool – right in the heart of Hamburg.'],
         'auszeit'      => ['title' => 'A night just for the two of you', 'lead' => 'A spontaneous break from the kids with your own whirlpool – right in the heart of Hamburg.'],
@@ -311,7 +311,7 @@ return [
         'usp1_t'        => 'Your own whirlpool',
         'usp1'          => 'Disinfected and freshly filled for every guest',
         'usp2_t'        => 'Just for you',
-        'usp2'          => 'Holiday apartment instead of hotel, {capacity}',
+        'usp2'          => 'Holiday apartment instead of a hotel, {capacity}',
         'usp3_t'        => 'Right in Hamburg',
         'next_title'    => 'What happens next',
         'next_text'     => 'After booking',
@@ -440,7 +440,7 @@ return [
                 'title' => 'Why only two hours?',
                 'paras' => [
                     'You’ve barely switched off when your booked spa time is already over. At WhirlStudio it’s different: here you enjoy your private spa in Hamburg for a whole night, completely private and without other guests.',
-                    'Over 100 m² await you with a large, pleasantly warm whirlpool, a living room with an XXL couch, your own kitchen, a shower room and a separate bedroom with a box-spring bed. Whether you spend the whole evening in the water, watch a film together or simply enjoy the peace and quiet is entirely up to you. No time pressure, no fixed programme, just your personal time out.',
+                    'Over 100 m² await you: a large, pleasantly warm whirlpool, a living room with an XXL couch, your own kitchen, a shower room and a separate bedroom with a box-spring bed. Whether you spend the whole evening in the water, watch a film together or simply enjoy the peace and quiet is entirely up to you. No time pressure, no fixed programme, just your personal time out.',
                 ],
                 'images' => [
                     [1 => 'Illuminated whirlpool with candle, heart balloons and fireplace on the TV in Studio VIBE'],
@@ -455,7 +455,7 @@ return [
                     ['title' => 'A whole apartment instead of one room', 'text' => 'Over 100 m² just for you, right in Hamburg-Hohenfelde: living room, bedroom, kitchen and shower room. No reception, no other guests.'],
                     ['title' => 'The mood you want', 'text' => 'Individual LED lighting, 40 LED candles and a large TV right by the whirlpool showing a flickering fireplace.'],
                     ['title' => 'For two or with friends', 'text' => 'The studios can be booked for {capacity}. Perfect for a spa date for two as well as a wellness evening with your favourite people.'],
-                    ['title' => 'Bring snacks and drinks', 'text' => 'No drinks menu, no drinks package. Glasses, dishes and a coffee machine are ready, coffee and tea are included.'],
+                    ['title' => 'Bring snacks and drinks', 'text' => 'No drinks menu, no drinks package. Glasses, dishes and a coffee machine are ready, and coffee and tea are included.'],
                 ],
                 'image_alt' => 'Whirlpool with blue lighting, candle and heart balloons in Studio PRETTY',
             ],
@@ -478,7 +478,7 @@ return [
             'intro' => [
                 'title' => 'The hen party everyone will talk about for ages',
                 'paras' => [
-                    'The best memories are made together. Celebrate your hen party in Hamburg in a private apartment with over 100 m², a huge whirlpool for up to six people at once, an XXL couch and atmospheric lighting.',
+                    'The best memories are made together. Celebrate your hen party in Hamburg in a private apartment with over 100 m², a huge whirlpool for up to 6 people at once, an XXL couch and atmospheric lighting.',
                     'Put on your favourite music, raise a glass to the bride and enjoy an evening all to yourselves. Simply bring your own drinks, snacks and decorations and make your hen party exactly the way it suits you. And if you fancy a trip into Hamburg’s nightlife later on, Lange Reihe and the Outer Alster are an easy walk away.',
                 ],
                 'images' => [
@@ -493,7 +493,7 @@ return [
                     ['title' => 'Everything in bride style', 'text' => 'Sash, balloons, garlands, a photo wall: bring whatever you’ve planned for the bride and turn the whole studio into her stage.'],
                     ['title' => 'Games around the XXL couch', 'text' => 'How well do you know the bride? Quiz, bingo or a wedding dress made of toilet paper – on and around the XXL couch there’s room for all of you.'],
                     ['title' => 'Pizza, finger food or home-cooked', 'text' => 'Order food in or cook together: PRETTY has a large dining table, hob and oven, VIBE a kitchen with hob and bar table.'],
-                    ['title' => 'Head into town later', 'text' => 'The Lange Reihe and the Outer Alster are within walking distance, the underground is approx. 5 minutes away. And when you come back, the whirlpool is waiting.'],
+                    ['title' => 'Head into town later', 'text' => 'The Lange Reihe and the Outer Alster are within walking distance; the underground is approx. 5 minutes away. And when you come back, the whirlpool is waiting.'],
                     ['title' => 'Or make it the whole weekend', 'text' => 'Two nights from Friday to Sunday for {price_group_weekend}, for up to 8 people – with a whole Saturday for Hamburg in between.'],
                 ],
                 'image_alt' => 'Four women’s silhouettes toasting with bubbly in the illuminated whirlpool, surrounded by heart balloons, candles and a fireplace',
@@ -572,7 +572,7 @@ return [
                     ['title' => 'Your story on the wall', 'text' => 'Hang up a garland with your favourite photos from your years together – a little stroll through your story, right in the middle of the studio.'],
                     ['title' => 'Candlelight dinner or restaurant', 'text' => 'In PRETTY, a large dining table awaits under the chandelier. Rather eat out? You can reach restaurants in Hohenfelde on foot – and afterwards the whirlpool is waiting for you.'],
                     ['title' => 'A toast to the years ahead', 'text' => 'Bring your favourite bubbly and raise a glass in the warm whirlpool. There’s no drinks package.'],
-                    ['title' => 'Fireplace and candlelight', 'text' => 'Play a fireplace on the big TV by the whirlpool, set the LED lighting to your colour and switch on the 40 LED candles.'],
+                    ['title' => 'Fireplace and candlelight', 'text' => 'Put a crackling fire on the big TV by the whirlpool, set the LED lighting to your colour and switch on the 40 LED candles.'],
                     ['title' => 'As a surprise', 'text' => 'Want to surprise your partner? Message us beforehand via WhatsApp or email – together we’ll make sure the surprise works out.'],
                 ],
                 'image_alt' => 'Living room with corner sofa, candles on the coffee table and heart balloons on the ceiling',
@@ -597,7 +597,7 @@ return [
                 'title' => 'A birthday to remember',
                 'paras' => [
                     'Why not celebrate in a completely different way for once? Whether as a surprise for your favourite person or as an evening together with friends: at WhirlStudio in Hamburg, a birthday becomes a special experience.',
-                    'Over 100 m² await you with a huge whirlpool, a cosy XXL couch, atmospheric ambient lighting and plenty of room for up to eight people. Bring your favourite drinks, snacks and birthday decorations, put on your music and celebrate exactly the way you like. After all, the best gift is the memories you make together.',
+                    'Over 100 m² await you: a huge whirlpool, a cosy XXL couch, atmospheric ambient lighting and plenty of room for up to 8 people. Bring your favourite drinks, snacks and birthday decorations, put on your music and celebrate exactly the way you like. After all, the best gift is the memories you make together.',
                 ],
                 'images' => [
                     [1 => 'Couple silhouettes: she brings a cake with a sparkler, he cheers – in front of the whirlpool, surrounded by balloons and candles'],

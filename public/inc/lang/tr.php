@@ -478,7 +478,7 @@ return [
             'intro' => [
                 'title' => 'Herkesin uzun süre konuşacağı bekârlığa veda',
                 'paras' => [
-                    'En güzel anılar birlikte yaşanır. Hamburg’daki bekârlığa veda partinizi 100 m²’yi aşan, aynı anda altı kişiye kadar yer olan dev bir jakuzisi, XXL koltuğu ve atmosferik aydınlatması olan özel bir dairede kutlayın.',
+                    'En güzel anılar birlikte yaşanır. Hamburg’daki bekârlığa veda partinizi 100 m²’yi aşan, aynı anda 6 kişiye kadar yer olan dev bir jakuzisi, XXL koltuğu ve atmosferik aydınlatması olan özel bir dairede kutlayın.',
                     'En sevdiğiniz müziği açın, gelin için kadeh kaldırın ve tamamen kendi aranızda bir akşamın tadını çıkarın. İçecekleri, atıştırmalıkları ve süsleri kendiniz getirin ve bekârlığa veda partinizi size uyduğu gibi düzenleyin. Sonrasında Hamburg’un gece hayatına kısa bir uğrama isterseniz Lange Reihe ve Dış Alster rahat yürüme mesafesinde.',
                 ],
                 'images' => [
@@ -597,7 +597,7 @@ return [
                 'title' => 'Akılda kalacak bir doğum günü',
                 'paras' => [
                     'Neden bir kez de bambaşka kutlamayasınız? İster en sevdiğiniz insana bir sürpriz, ister arkadaşlarla birlikte bir akşam: Hamburg’daki WhirlStudio’da bir doğum günü özel bir deneyime dönüşüyor.',
-                    '100 m²’yi aşan alanda sizi dev bir jakuzi, rahat bir XXL koltuk, atmosferik ambiyans ışığı ve sekiz kişiye kadar yetecek kadar yer bekliyor. En sevdiğiniz içecekleri, atıştırmalıkları ve doğum günü süslerini getirin, müziğinizi açın ve tamamen istediğiniz gibi kutlayın. Sonuçta en güzel hediye, birlikte yarattığınız anılardır.',
+                    '100 m²’yi aşan alanda sizi dev bir jakuzi, rahat bir XXL koltuk, atmosferik ambiyans ışığı ve 8 kişiye kadar yetecek kadar yer bekliyor. En sevdiğiniz içecekleri, atıştırmalıkları ve doğum günü süslerini getirin, müziğinizi açın ve tamamen istediğiniz gibi kutlayın. Sonuçta en güzel hediye, birlikte yarattığınız anılardır.',
                 ],
                 'images' => [
                     [1 => 'Çift siluetleri: kadın maytaplı bir pasta getiriyor, erkek sevinçle kollarını kaldırıyor – jakuzinin önünde, etrafta balonlar ve mumlar'],

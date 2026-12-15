@@ -537,7 +537,7 @@ return [
                 'title' => 'Warum nur zwei Stunden?',
                 'paras' => [
                     'Kaum habt ihr richtig abgeschaltet, ist die gebuchte Spa-Zeit schon wieder vorbei. Im WhirlStudio ist das anders: Hier genießt ihr euer Private Spa in Hamburg eine ganze Nacht lang, ganz privat und ohne andere Gäste.',
-                    'Auf über 100 m² erwartet euch ein großer, angenehm warmer Whirlpool, ein Wohnzimmer mit XXL-Couch, eine eigene Küche, ein Duschbad und ein separates Schlafzimmer mit Boxspringbett. Ob ihr den ganzen Abend im Wasser verbringt, gemeinsam einen Film schaut oder einfach die Ruhe genießt, entscheidet allein ihr. Kein Zeitdruck, kein festes Programm, nur eure persönliche Auszeit.',
+                    'Auf über 100 m² erwarten euch ein großer, angenehm warmer Whirlpool, ein Wohnzimmer mit XXL-Couch, eine eigene Küche, ein Duschbad und ein separates Schlafzimmer mit Boxspringbett. Ob ihr den ganzen Abend im Wasser verbringt, gemeinsam einen Film schaut oder einfach die Ruhe genießt, entscheidet allein ihr. Kein Zeitdruck, kein festes Programm, nur eure persönliche Auszeit.',
                 ],
                 'images' => [
                     ['vibe-pool-kerze', 'Beleuchteter Whirlpool mit Kerze, Herzballons und Kaminfeuer auf dem TV im Studio VIBE'], // vorher ws-10 (Düsen-Nahaufnahme, Nutzer 10.12.2026: sieht nicht gut aus)
@@ -587,7 +587,7 @@ return [
             'intro' => [
                 'title' => 'Der JGA, über den alle noch lange reden',
                 'paras' => [
-                    'Die besten Erinnerungen entstehen gemeinsam. Feiert euren Junggesellinnenabschied in Hamburg in einem privaten Apartment mit über 100 m², einem riesigen Whirlpool für bis zu sechs Personen gleichzeitig, einer XXL-Couch und stimmungsvoller Beleuchtung.',
+                    'Die besten Erinnerungen entstehen gemeinsam. Feiert euren Junggesellinnenabschied in Hamburg in einem privaten Apartment mit über 100 m², einem riesigen Whirlpool für bis zu 6 Personen gleichzeitig, einer XXL-Couch und stimmungsvoller Beleuchtung.',
                     'Dreht eure Lieblingsmusik auf, stoßt auf die Braut an und genießt einen Abend ganz unter euch. Getränke, Snacks und Deko bringt ihr einfach selbst mit und gestaltet euren JGA so, wie er zu euch passt. Und wenn euch später noch nach einem Abstecher ins Hamburger Nachtleben ist, erreicht ihr die Lange Reihe und die Außenalster bequem zu Fuß.',
                 ],
                 'images' => [
@@ -688,7 +688,7 @@ return [
                 'title' => 'Ein Geburtstag, der in Erinnerung bleibt',
                 'paras' => [
                     'Warum nicht einmal ganz anders feiern? Ob als Überraschung für euren Lieblingsmenschen oder als gemeinsamer Abend mit Freunden: Im WhirlStudio in Hamburg wird aus einem Geburtstag ein besonderes Erlebnis.',
-                    'Auf über 100 m² erwarten euch ein riesiger Whirlpool, eine gemütliche XXL-Couch, stimmungsvolles Ambiente-Licht und ausreichend Platz für bis zu acht Personen. Bringt eure Lieblingsgetränke, Snacks und Geburtstagsdeko mit, legt eure Musik auf und feiert ganz nach euren Vorstellungen. Das schönste Geschenk sind schließlich die Erinnerungen, die ihr gemeinsam schafft.',
+                    'Auf über 100 m² erwarten euch ein riesiger Whirlpool, eine gemütliche XXL-Couch, stimmungsvolles Ambiente-Licht und ausreichend Platz für bis zu 8 Personen. Bringt eure Lieblingsgetränke, Snacks und Geburtstagsdeko mit, legt eure Musik auf und feiert ganz nach euren Vorstellungen. Das schönste Geschenk sind schließlich die Erinnerungen, die ihr gemeinsam schafft.',
                 ],
                 'images' => [
                     ['paare-geburtstag', 'Pärchen-Silhouetten: Sie bringt eine Torte mit Wunderkerze, er jubelt – vor dem Whirlpool, umgeben von Ballons und Kerzen'], // großes Bild (Nutzer 14.12.2026: getauscht)
