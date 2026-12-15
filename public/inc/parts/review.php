@@ -1,5 +1,5 @@
 <?php /** $r = Bewertungs-Array, $studio? = Name */ if (empty($r)) return; ?>
-<a class="review" href="<?= e($r['url']) ?>" target="_blank" rel="noopener">
+<a class="review<?= $r['source'] === 'Airbnb' ? ' review--airbnb' : '' ?>" href="<?= e($r['url']) ?>" target="_blank" rel="noopener">
   <span class="review__score"><?= e($r['score']) ?></span>
   <span class="review__txt">
     <span class="review__stars"><?= str_repeat(icon('star'), 5) ?></span>

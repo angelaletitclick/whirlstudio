@@ -301,6 +301,7 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .review:hover { transform: translateY(-2px); }
 .review__score { display: grid; place-items: center; min-width: 60px; height: 60px; background: #003580; color: #fff; font-size: var(--fs-3); border-radius: var(--r-s) var(--r-s) var(--r-s) 0; }
 .review__txt { display: grid; gap: 2px; }
+.review--airbnb .review__score { background: #ff385c; } /* Airbnb-Bewertung (VIBE) in Airbnb-Rot */
 .review__stars { display: flex; gap: 2px; color: #febb02; }
 .review__stars .i { width: 15px; height: 15px; }
 
