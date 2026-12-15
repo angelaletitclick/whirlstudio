@@ -286,8 +286,6 @@ a:hover > .link .i, .link:hover .i, a:hover .link .i { transform: translateX(4px
 .card .link { color: #fff; }
 /* Anlass-Karten (Startseite): so viele nebeneinander wie passen, niedriger als die Studio-Karten */
 @media (min-width: 760px) { .cards--occ { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); } }
-/* Drei Spalten: Bleibt in der letzten Reihe eine zweite Karte übrig, steht sie rechts, die Mitte bleibt leer (Nutzer 15.12.2026) */
-@media (min-width: 1040px) { .cards--occ { grid-template-columns: repeat(3, 1fr); } .cards--occ > .card:last-child:nth-child(3n+2) { grid-column: 3; } }
 .cards--occ .card__img img { aspect-ratio: 4 / 5; }
 .cards--occ .card__t { font-size: var(--fs-3); hyphens: auto; }
 .cards--occ .card::after { background: linear-gradient(180deg, transparent 30%, rgba(30,8,26,.92)); }
