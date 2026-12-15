@@ -558,7 +558,7 @@ return [
                 'title' => 'Time for two, far from everyday life',
                 'paras' => [
                     'Work, appointments, piles of laundry – in everyday life, time together often falls short. Your anniversary is the perfect occasion to change that: for one night, a whole apartment of over 100 m² is yours, with a large whirlpool at around 37 °C, ambient lighting and a box-spring bed.',
-                    'You check in in the evening, close the door behind you and finally have time for each other. The next morning you can sleep in – check-out is {checkout}.',
+                    'The whole night is yours – for long conversations, memories of your most beautiful moments and plans for the years ahead together. Without ever checking the clock.',
                 ],
                 'images' => [
                     [1 => 'Dining room with white chairs, chandelier and mirrors'],

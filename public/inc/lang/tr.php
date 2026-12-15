@@ -558,7 +558,7 @@ return [
                 'title' => 'Gündelik hayattan uzak, baş başa zaman',
                 'paras' => [
                     'İş, randevular, çamaşır yığını – gündelik hayatta baş başa geçen zaman çoğu zaman kısa kalır. Yıl dönümünüz bunu değiştirmek için mükemmel bir fırsat: bir gece boyunca 100 m²’yi aşan bütün bir daire, yaklaşık 37 °C’lik büyük bir jakuzi, ambiyans ışığı ve bir boxspring yatak sizin.',
-                    'Akşam giriş yapıyor, kapıyı arkanızdan kapatıyor ve nihayet birbirinize zaman ayırıyorsunuz. Ertesi sabah doyasıya uyuyabilirsiniz – çıkış {checkout}.',
+                    'Bütün gece sizin – uzun sohbetler, en güzel anlarınızın anıları ve önümüzdeki ortak yıllarınız için planlar için. Saate hiç bakmadan.',
                 ],
                 'images' => [
                     [1 => 'Beyaz sandalyeli, avizeli ve aynalı yemek odası'],

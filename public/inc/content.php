@@ -735,7 +735,7 @@ return [
                 'title' => 'Zeit zu zweit, ganz ohne Alltag',
                 'paras' => [
                     'Arbeit, Termine, Wäscheberg – im Alltag kommt die Zweisamkeit oft zu kurz. Euer Jahrestag ist der perfekte Anlass, das zu ändern: Eine Nacht lang gehört euch ein ganzes Apartment mit über 100 m², einem großen Whirlpool mit rund 37 °C, Ambiente-Licht und einem Boxspringbett.',
-                    'Ihr checkt am Abend ein, macht die Tür hinter euch zu und habt endlich Zeit füreinander. Am nächsten Morgen dürft ihr ausschlafen – ausgecheckt wird {checkout}.',
+                    'Die ganze Nacht gehört euch – für lange Gespräche, Erinnerungen an eure schönsten Momente und Pläne für die nächsten gemeinsamen Jahre. Ganz ohne Blick auf die Uhr.',
                 ],
                 'images' => [
                     ['pretty-esszimmer', 'Esszimmer mit weißen Stühlen, Kronleuchter und Spiegeln'],
