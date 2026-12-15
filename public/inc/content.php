@@ -469,8 +469,8 @@ return [
             'description' => 'Valentinstag 2027 in Hamburg: ein ganzes Apartment mit eigenem Whirlpool, vom Abend bis zum nächsten Morgen. Valentinsnacht 14.02. für {price_week}, Wochenende 12.–14.02. für {price_weekend}.',
             'eyebrow'  => 'Valentinstag 2027 · Hamburg',
             'h1'       => 'Euer romantischer Valentinstag in Hamburg',
-            'lead'     => 'Euer eigenes Apartment, ein warmer Whirlpool und eine romantische Nacht ganz für euch allein.',
-            'lead_short' => 'Euer Apartment, ein warmer Whirlpool und eine Nacht nur für euch.',
+            'lead'     => 'Euer eigenes Apartment, ein warmer Whirlpool und eine Nacht nur für euch.',
+            'lead_short' => 'Euer eigenes Apartment, ein warmer Whirlpool und eine Nacht nur für euch.',
             'hero'     => 'vibe-paar-herz', // vorher paare-hero (gleiches Titelbild wie /paare)
             'hero_m'   => 'vibe-paar-herz-m',
             'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
@@ -528,8 +528,8 @@ return [
             'description' => 'Private Spa in Hamburg für eine ganze Nacht statt ein paar Stunden: eigener Whirlpool, über 100 m² nur für euch, Check-out {checkout}. Ab {price_week} für 2 Personen.',
             'eyebrow'  => 'Private Spa · Hamburg',
             'h1'       => 'Euer Private Spa in Hamburg für die ganze Nacht',
-            'lead'     => 'Über 100 m² pure Privatsphäre, ein eigener Whirlpool und eine ganze Nacht zum Entspannen. Gönnt euch Wellness ohne Zeitdruck.',
-            'lead_short' => 'Über 100 m² Privatsphäre und eigener Whirlpool, die ganze Nacht.',
+            'lead'     => 'Über 100 m² pure Privatsphäre mit eigenem Whirlpool zum Abschalten und Genießen.',
+            'lead_short' => 'Über 100 m² pure Privatsphäre mit eigenem Whirlpool zum Abschalten und Genießen.',
             'hero'     => 'vibe-pool-deko',
             'hero_m'   => 'vibe-pool-deko-m',
             'hero_alt' => 'Whirlpool mit Herzballon, Kerzen und Kamin-Bild auf dem TV im Studio VIBE',
@@ -578,8 +578,8 @@ return [
             'description' => 'JGA in Hamburg: ein ganzes Apartment mit riesigem Whirlpool für bis zu 8 Personen, eigene Getränke und Deko erlaubt. Ab {price_group} pro Nacht für die ganze Gruppe.',
             'eyebrow'  => 'Junggesellinnenabschied · Hamburg',
             'h1'       => 'Euer unvergesslicher Junggesellinnenabschied in Hamburg',
-            'lead'     => 'Die Braut, ihre Mädels und ein ganzes Apartment mit riesigem Whirlpool. Feiert mit bis zu 8 Personen bis zum nächsten Morgen.',
-            'lead_short' => 'Ein ganzes Apartment mit Whirlpool für bis zu 8 Personen.',
+            'lead'     => 'Feiert mit bis zu 8 Mädels im eigenen Apartment mit Whirlpool.',
+            'lead_short' => 'Feiert mit bis zu 8 Mädels im eigenen Apartment mit Whirlpool.',
             'hero'     => 'pretty-jga-tanz', // vorher hero-party
             'hero_m'   => 'pretty-jga-tanz-m',
             'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
@@ -629,9 +629,8 @@ return [
             'description' => 'Heiratsantrag in Hamburg ohne Publikum: ein ganzes Apartment mit Whirlpool, Kerzenlicht und eurer Deko – die ganze Nacht nur für euch zwei. Ab {price_week} pro Nacht.',
             'eyebrow'  => 'Heiratsantrag · Hamburg',
             'h1'       => 'Die perfekte Location für euren Heiratsantrag in Hamburg',
-            // Untertitel bewusst mit „du“ (Nutzer 15.12.2026: passt so), Ausnahme von der ihr/euch-Regel.
-            'lead'     => 'Überrasche deinen Lieblingsmenschen mit einem privaten Whirlpool, romantischem Ambiente und dem perfekten Rahmen für die wichtigste Frage deines Lebens.',
-            'lead_short' => 'Der perfekte Rahmen für die wichtigste Frage deines Lebens.',
+            'lead'     => 'Romantisches Ambiente, ein privater Whirlpool und ein Moment, der nur euch gehört.',
+            'lead_short' => 'Romantisches Ambiente, ein privater Whirlpool und ein Moment, der nur euch gehört.',
             'hero'     => 'pretty-antrag', // vorher romantik-pool
             'hero_m'   => 'vibe-antrag-m', // Hochformat aus dem VIBE-Motiv, beim PRETTY-Motiv passen nicht beide Figuren hinein
             'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
@@ -679,8 +678,8 @@ return [
             'description' => 'Geburtstag in Hamburg mal anders: ein ganzes Apartment mit eigenem Whirlpool, zu zweit oder mit bis zu 8 Personen. Eigene Getränke, Torte und Deko erlaubt. Ab {price_week} pro Nacht.',
             'eyebrow'  => 'Geburtstag · Hamburg',
             'h1'       => 'Geburtstag feiern in Hamburg mit eigenem Whirlpool',
-            'lead'     => 'Zu zweit oder mit bis zu 8 Personen in eurem eigenen Spa-Apartment. Eure Musik, eure Drinks und eine ganze Nacht voller gemeinsamer Erinnerungen.',
-            'lead_short' => 'Zu zweit oder mit bis zu 8 Personen, mit eigenem Whirlpool.',
+            'lead'     => 'Ob romantisch zu zweit oder mit bis zu 8 Personen, feiert ganz nach euren Vorstellungen.',
+            'lead_short' => 'Ob romantisch zu zweit oder mit bis zu 8 Personen, feiert ganz nach euren Vorstellungen.',
             'hero'     => 'pretty-geburtstag-gruppe', // vorher paare-geburtstag (jetzt in der Einleitung)
             'hero_m'   => 'pretty-geburtstag-gruppe-m',
             'hero_dim' => true, // weiße Silhouetten: Titelbild stärker abdunkeln
@@ -727,8 +726,8 @@ return [
             'description' => 'Jahrestag oder Hochzeitstag in Hamburg: ein ganzes Apartment mit eigenem Whirlpool, Kerzenlicht und der ganzen Nacht für euch zwei. Ab {price_week} pro Nacht.',
             'eyebrow'  => 'Jahrestag · Hamburg',
             'h1'       => 'Euer romantischer Jahrestag in Hamburg',
-            'lead'     => 'Feiert euren Jahrestag oder Hochzeitstag mit einem privaten Whirlpool, romantischem Ambiente und einer ganzen Nacht ungestörter Zweisamkeit.',
-            'lead_short' => 'Eigener Whirlpool und eine ganze Nacht nur für euch zwei.',
+            'lead'     => 'Genießt euren eigenen Whirlpool und eine Nacht voller ungestörter Zweisamkeit.',
+            'lead_short' => 'Genießt euren eigenen Whirlpool und eine Nacht voller ungestörter Zweisamkeit.',
             'hero'     => 'romantik-pool',
             'hero_m'   => 'romantik-hochkant',
             'hero_alt' => 'Whirlpool mit Kerzen und Herzballon, davor ein Tischchen mit Sekt und Erdbeeren',

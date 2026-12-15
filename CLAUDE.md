@@ -12,7 +12,7 @@ PHP-Website ohne Framework und ohne Build-Schritt. Hosting: IONOS-Webspace (Apac
 - Keine externen Fonts oder CDNs. Die Schriften liegen unter `public/assets/fonts`.
 - Genau zwei Schriften (Barlow Condensed für Überschriften, wie im Logo; DM Sans für Text; seit 18.11.2026; je `latin` + `latin-ext` für Türkisch, Kyrillisch gibt es für beide nicht, Russisch fällt auf Systemschriften zurück) und fünf Größen (`--fs-1` … `--fs-3`, `--fs-0`, `--fs-s` in `base.css`). Keine neuen Größen einführen.
 - Keine Zugangsdaten im Repo.
-- Anrede überall „ihr/euch“, auch in der Datenschutzerklärung (einzige Ausnahme: Hero-Untertitel der Heiratsantrag-Seite mit „du“, Nutzer 15.12.2026); Flächen als „m²“, nie „qm“ (Nutzer 14.12.2026).
+- Anrede überall „ihr/euch“, auch in der Datenschutzerklärung; Flächen als „m²“, nie „qm“ (Nutzer 14.12.2026).
 - Sprachen (Nutzer 03.12.2026): Deutsch (ohne Präfix), Englisch `/en/`, Türkisch `/tr/`, Russisch `/ru/`. `content.php` bleibt die deutsche Quelle; `inc/lang/<code>.php` überschreibt nur Texte (gleiche Schlüssel, Listen gleich lang und gleich sortiert). Neuer Text = deutsch in `content.php` UND in allen drei Sprachdateien. Oberflächentexte der Templates stehen in `$C['ui']` und laufen über `t()` (bzw. `th()` mit HTML-Platzhaltern); Raumnamen über `room()`. Interne Links immer über `url()`, Sprachwechsel über `lang_url()`. Tracking-Labels und `data-view` bleiben deutsch (`$C_DE`). Rechtstexte (Impressum, Datenschutz, AGB) gibt es nur auf Deutsch, mit Hinweis in der jeweiligen Sprache.
 - Sprachwahl: nur Umschalter mit Flagge oben rechts (`assets/flags/*.svg`), kein Dialog beim ersten Besuch (entfernt auf Nutzerwunsch 08.12.2026). Wahl in `localStorage` `ws_lang` (in `datenschutz.php` erwähnt).
 
